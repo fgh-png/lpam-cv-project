@@ -1,0 +1,506 @@
+{
+  "scope": "Exploratory regional pilot only",
+  "rows": [
+    {
+      "context": false,
+      "taper": false,
+      "margin": 0,
+      "core_size": [
+        239,
+        42
+      ],
+      "context_size": [
+        239,
+        42,
+        3
+      ],
+      "max_perimeter_displacement": 15.370947125568783,
+      "max_perimeter_rgb_change": 0.7931742036477504,
+      "nonpositive_jacobian_fraction": 0.013747758517632994,
+      "minimum_jacobian": -2.1948778246550416,
+      "pair": 1,
+      "mode": "original",
+      "box": [
+        551,
+        789,
+        1005,
+        1046
+      ],
+      "patch_metrics": [
+        0.18283257573154538,
+        18.48093011209383,
+        0.31847925440682223,
+        0.28313107159012507
+      ],
+      "seconds_including_score": 1.7244786
+    },
+    {
+      "context": true,
+      "taper": false,
+      "margin": 12,
+      "core_size": [
+        239,
+        42
+      ],
+      "context_size": [
+        263,
+        66,
+        3
+      ],
+      "max_perimeter_displacement": 12.803893323914602,
+      "max_perimeter_rgb_change": 0.5742415539909593,
+      "nonpositive_jacobian_fraction": 0.005578800557880056,
+      "minimum_jacobian": -1.076585688215262,
+      "pair": 1,
+      "mode": "context",
+      "box": [
+        551,
+        789,
+        1005,
+        1046
+      ],
+      "patch_metrics": [
+        0.18324398695468158,
+        18.87468602938402,
+        0.3405488583259742,
+        0.2749432236768854
+      ],
+      "seconds_including_score": 1.3513983
+    },
+    {
+      "context": false,
+      "taper": true,
+      "margin": 0,
+      "core_size": [
+        239,
+        42
+      ],
+      "context_size": [
+        239,
+        42,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.010958358238692966,
+      "minimum_jacobian": -2.1225902564755006,
+      "pair": 1,
+      "mode": "taper",
+      "box": [
+        551,
+        789,
+        1005,
+        1046
+      ],
+      "patch_metrics": [
+        0.1996870774807985,
+        17.748486733437936,
+        0.23803872544048346,
+        0.3193855024015968
+      ],
+      "seconds_including_score": 1.0698527
+    },
+    {
+      "context": true,
+      "taper": true,
+      "margin": 12,
+      "core_size": [
+        239,
+        42
+      ],
+      "context_size": [
+        263,
+        66,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.0036859932257421795,
+      "minimum_jacobian": -1.076585688215262,
+      "pair": 1,
+      "mode": "both",
+      "box": [
+        551,
+        789,
+        1005,
+        1046
+      ],
+      "patch_metrics": [
+        0.19751314543473372,
+        17.72836837083321,
+        0.2506012460455494,
+        0.3085695640878734
+      ],
+      "seconds_including_score": 1.2817184
+    },
+    {
+      "context": false,
+      "taper": false,
+      "margin": 0,
+      "core_size": [
+        210,
+        50
+      ],
+      "context_size": [
+        210,
+        50,
+        3
+      ],
+      "max_perimeter_displacement": 6.210800540428319,
+      "max_perimeter_rgb_change": 0.7868475516743861,
+      "nonpositive_jacobian_fraction": 0.015142857142857144,
+      "minimum_jacobian": -1.988928440262942,
+      "pair": 10,
+      "mode": "original",
+      "box": [
+        252,
+        461,
+        478,
+        527
+      ],
+      "patch_metrics": [
+        0.22800544895662056,
+        16.15222850992556,
+        0.17012134445330043,
+        0.3816009976902537
+      ],
+      "seconds_including_score": 1.4409195
+    },
+    {
+      "context": true,
+      "taper": false,
+      "margin": 13,
+      "core_size": [
+        210,
+        50
+      ],
+      "context_size": [
+        236,
+        76,
+        3
+      ],
+      "max_perimeter_displacement": 7.917248287669152,
+      "max_perimeter_rgb_change": 0.6428902648190816,
+      "nonpositive_jacobian_fraction": 0.0034285714285714284,
+      "minimum_jacobian": -0.4582425925021363,
+      "pair": 10,
+      "mode": "context",
+      "box": [
+        252,
+        461,
+        478,
+        527
+      ],
+      "patch_metrics": [
+        0.22672256050683734,
+        16.217787198521382,
+        0.182626769187627,
+        0.3700724527989306
+      ],
+      "seconds_including_score": 1.2224979
+    },
+    {
+      "context": false,
+      "taper": true,
+      "margin": 0,
+      "core_size": [
+        210,
+        50
+      ],
+      "context_size": [
+        210,
+        50,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.015047619047619048,
+      "minimum_jacobian": -1.988928440262942,
+      "pair": 10,
+      "mode": "taper",
+      "box": [
+        252,
+        461,
+        478,
+        527
+      ],
+      "patch_metrics": [
+        0.23494397141599177,
+        15.945308387163827,
+        0.15727709718487065,
+        0.3856889323909778
+      ],
+      "seconds_including_score": 1.0324488
+    },
+    {
+      "context": true,
+      "taper": true,
+      "margin": 13,
+      "core_size": [
+        210,
+        50
+      ],
+      "context_size": [
+        236,
+        76,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.012761904761904763,
+      "minimum_jacobian": -0.6055203312235475,
+      "pair": 10,
+      "mode": "both",
+      "box": [
+        252,
+        461,
+        478,
+        527
+      ],
+      "patch_metrics": [
+        0.23187962423178157,
+        16.040329317772233,
+        0.1706103874038784,
+        0.37491643782697714
+      ],
+      "seconds_including_score": 1.1776932
+    },
+    {
+      "context": false,
+      "taper": false,
+      "margin": 0,
+      "core_size": [
+        236,
+        25
+      ],
+      "context_size": [
+        236,
+        25,
+        3
+      ],
+      "max_perimeter_displacement": 78.56724054948968,
+      "max_perimeter_rgb_change": 0.8280405946669759,
+      "nonpositive_jacobian_fraction": 0.035084745762711866,
+      "minimum_jacobian": -6.903679499321949,
+      "pair": 18,
+      "mode": "original",
+      "box": [
+        294,
+        529,
+        345,
+        369
+      ],
+      "patch_metrics": [
+        0.17675009359081081,
+        16.727339709745184,
+        0.5392812716405655,
+        0.20851617880229664
+      ],
+      "seconds_including_score": 0.8727424
+    },
+    {
+      "context": true,
+      "taper": false,
+      "margin": 12,
+      "core_size": [
+        236,
+        25
+      ],
+      "context_size": [
+        260,
+        49,
+        3
+      ],
+      "max_perimeter_displacement": 6.210800540428319,
+      "max_perimeter_rgb_change": 0.8396277981485284,
+      "nonpositive_jacobian_fraction": 0.03559322033898305,
+      "minimum_jacobian": -4.919336438079304,
+      "pair": 18,
+      "mode": "context",
+      "box": [
+        294,
+        529,
+        345,
+        369
+      ],
+      "patch_metrics": [
+        0.14016900422601153,
+        18.62469317897064,
+        0.6667291293052363,
+        0.13387996866242516
+      ],
+      "seconds_including_score": 0.8748473
+    },
+    {
+      "context": false,
+      "taper": true,
+      "margin": 0,
+      "core_size": [
+        236,
+        25
+      ],
+      "context_size": [
+        236,
+        25,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.026779661016949154,
+      "minimum_jacobian": -6.055275311617285,
+      "pair": 18,
+      "mode": "taper",
+      "box": [
+        294,
+        529,
+        345,
+        369
+      ],
+      "patch_metrics": [
+        0.2408947260442133,
+        14.34493972132158,
+        0.10494476245652315,
+        0.43941680216152834
+      ],
+      "seconds_including_score": 0.6775475
+    },
+    {
+      "context": true,
+      "taper": true,
+      "margin": 12,
+      "core_size": [
+        236,
+        25
+      ],
+      "context_size": [
+        260,
+        49,
+        3
+      ],
+      "max_perimeter_displacement": 0,
+      "max_perimeter_rgb_change": 0,
+      "nonpositive_jacobian_fraction": 0.02406779661016949,
+      "minimum_jacobian": -1.6407259417355775,
+      "pair": 18,
+      "mode": "both",
+      "box": [
+        294,
+        529,
+        345,
+        369
+      ],
+      "patch_metrics": [
+        0.19749845815643402,
+        16.029407032457318,
+        0.3622908893310433,
+        0.267932462305377
+      ],
+      "seconds_including_score": 0.9708694
+    },
+    {
+      "context": true,
+      "taper": "ownership",
+      "margin": 12,
+      "core_size": [
+        239,
+        42
+      ],
+      "context_size": [
+        263,
+        66,
+        3
+      ],
+      "max_perimeter_displacement": 12.8038931,
+      "max_perimeter_rgb_change": 0.5742416880258158,
+      "max_owned_perimeter_displacement": 0,
+      "nonpositive_jacobian_fraction": 0.007272365012950787,
+      "minimum_jacobian": -1.07658601,
+      "boundary_label_changes": 0,
+      "pair": 1,
+      "mode": "context_ownership",
+      "box": [
+        551,
+        789,
+        1005,
+        1046
+      ],
+      "patch_metrics": [
+        0.1833269446565666,
+        18.86437117280799,
+        0.34004292959265736,
+        0.2752238476735737
+      ],
+      "seconds_including_score": 2.0159584
+    },
+    {
+      "context": true,
+      "taper": "ownership",
+      "margin": 13,
+      "core_size": [
+        210,
+        50
+      ],
+      "context_size": [
+        236,
+        76,
+        3
+      ],
+      "max_perimeter_displacement": 3.87906,
+      "max_perimeter_rgb_change": 0.064352309779313,
+      "max_owned_perimeter_displacement": 0,
+      "nonpositive_jacobian_fraction": 0.012761904761904763,
+      "minimum_jacobian": -0.605520129,
+      "boundary_label_changes": 0,
+      "pair": 10,
+      "mode": "context_ownership",
+      "box": [
+        252,
+        461,
+        478,
+        527
+      ],
+      "patch_metrics": [
+        0.2325574282789661,
+        16.017320259221478,
+        0.16856757350241713,
+        0.3771740311967156
+      ],
+      "seconds_including_score": 1.3873897
+    },
+    {
+      "context": true,
+      "taper": "ownership",
+      "margin": 12,
+      "core_size": [
+        236,
+        25
+      ],
+      "context_size": [
+        260,
+        49,
+        3
+      ],
+      "max_perimeter_displacement": 6.21080065,
+      "max_perimeter_rgb_change": 0.8396259154107468,
+      "max_owned_perimeter_displacement": 0,
+      "nonpositive_jacobian_fraction": 0.03559322033898305,
+      "minimum_jacobian": -4.91933632,
+      "boundary_label_changes": 0,
+      "pair": 18,
+      "mode": "context_ownership",
+      "box": [
+        294,
+        529,
+        345,
+        369
+      ],
+      "patch_metrics": [
+        0.14027994510841543,
+        18.613741507129525,
+        0.6659725518142444,
+        0.13425968470795296
+      ],
+      "seconds_including_score": 0.936503
+    }
+  ]
+}

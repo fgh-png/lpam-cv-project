@@ -1,0 +1,37 @@
+{
+  "upstream_commit": "c82c91a7817035a49c74783590cb534676480092",
+  "purpose": "Audit of hard-coded upstream defaults. This file does not override upstream MATLAB functions.",
+  "main_m": {
+    "minPtNum": 4,
+    "iterNum": 2000,
+    "thDist": 0.01
+  },
+  "siftMatch_m": {
+    "MatchThreshold": 10
+  },
+  "seamImproving_m": {
+    "quality_window_size": 21,
+    "early_return_max_to_mean_ratio": 1.5,
+    "artifact_threshold": "MATLAB graythresh (Otsu)",
+    "closing_square_size": 10,
+    "actual_realignment_regions": "Bounding boxes of connected components after morphological closing; already variable-sized, not uniformly fixed patches."
+  },
+  "realignmentviaSIFTflow_m": {
+    "cellsize": 3,
+    "gridspacing": 1,
+    "alpha": 510,
+    "d": 10200,
+    "gamma": 1.275,
+    "nlevels": 4,
+    "wsize": 2,
+    "topwsize": 10,
+    "nTopIterations": 60,
+    "nIterations": 30,
+    "sigmoid_beta": 8
+  },
+  "seamBlending_m": {
+    "quality_window_size": 21,
+    "score_names_by_actual_formula": ["mean_rgb_l2", "patch_psnr", "patch_ssim", "zncc_distance"],
+    "warning": "The upstream first-score comment says RMSE, but its formula averages per-pixel RGB L2 distances."
+  }
+}

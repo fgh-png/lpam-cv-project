@@ -1,0 +1,30 @@
+{
+  "paper": "Leveraging Local Patch Alignment to Seam-cutting for Large Parallax Image Stitching",
+  "venue": "ICCV 2025",
+  "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liao_Leveraging_Local_Patch_Alignment_to_Seam-cutting_for_Large_Parallax_Image_ICCV_2025_paper.pdf",
+  "datasets": {"Parallax": 35, "SEAGULL": 24, "Our dataset": 20},
+  "local_dataset_evidence": "The 20 bundled scenes visually correspond in order to Figure 4. This is visual identification, not an author-provided checksum manifest.",
+  "tables": {"1": "REW alignment, four seam-cutting methods", "2": "Five alignment methods, Euclidean baseline seam", "3": "REW alignment, beta and quality-window ablations", "4": "Seam-cutting time and LPAM time separately; initial alignment excluded"},
+  "primary_local_target": "Table 2, Homo and +LPAM, Our dataset (20 pairs)",
+  "quality_detector_window": 21,
+  "metric_window": 21,
+  "beta": 8,
+  "evaluation": "Each method's own seam; average patch metrics along the seam (equations 6-9). Pair-level arithmetic dataset mean is our declared aggregation convention; no paper aggregation script is supplied.",
+  "code_metric_names": ["mean_rgb_l2", "patch_psnr", "patch_ssim", "zncc_distance"],
+  "code_details": {"range": "im2double, [0,1]", "outside_overlap": "zero inside cropped windows", "border_windows": "clip at canvas boundary", "ssim": "MATLAB SSIM per RGB channel, arithmetic mean", "zncc": "sample std, mean centered product, (1-correlation)/2", "special_values": "Inf to 100; NaN to 0 as upstream", "rmse_caveat": "First upstream score is mean per-pixel RGB L2, not conventional sqrt(mean squared error). Do not silently relabel or change it to force table matching."},
+  "historical_frontend": {"reference_commit": "9b4a4c7243e016308bf5d01f912511070031a12b", "replacement_commit": "babe3eece45f30025d80cecfc34a8230e9a7d464", "version": "VLFeat 0.9.21", "peakthresh": 0, "edgethresh": 500, "matching": "vl_ubcmatch defaults, no duplicate-removal step"},
+  "targets_table2_homo": {
+    "Parallax": {"initial": [0.103,28.17,0.692,0.157], "lpam": [0.092,28.78,0.725,0.133]},
+    "SEAGULL": {"initial": [0.123,25.79,0.622,0.192], "lpam": [0.107,28.50,0.673,0.165]},
+    "Our dataset": {"initial": [0.104,25.71,0.706,0.134], "lpam": [0.094,26.22,0.742,0.114]}
+  },
+  "targets_table1_rew_euclidean": {
+    "Parallax": {"initial": [0.088,31.01,0.750,0.119], "lpam": [0.078,31.85,0.782,0.100]},
+    "SEAGULL": {"initial": [0.106,26.20,0.638,0.163], "lpam": [0.096,28.84,0.697,0.137]},
+    "Our dataset": {"initial": [0.079,28.50,0.756,0.114], "lpam": [0.075,28.76,0.778,0.104]}
+  },
+  "printed_precision_tolerance": [0.0005,0.005,0.0005,0.0005],
+  "matching_rule": "All four unmodified-baseline metrics, before and after, must match printed precision with compatible dataset, alignment, frontend and metric definitions. Improvements do not count as reproducing the baseline.",
+  "study_status": "Exploratory. All 20 original outcomes were inspected before guard design; no claim of unseen-test generalization.",
+  "guard_v1": {"quality": "Reject if fixed original-seam mean 1-SSIM increases", "boundary": "Reject if mean RGB jump across box perimeter exceeds 1.05 * original + 0.0001", "modes": ["audit","quality","boundary","combined"], "thresholds": "Prespecified before batch; no threshold sweep", "limitations": "Quality gate directly optimizes a consistency proxy. Boundary jump is a texture-sensitive heuristic, not ground-truth geometric correctness."}
+}

@@ -1,0 +1,10 @@
+results/
+third_party/
+*.log
+*.asv
+*.mexw64
+papers/
+dist/
+__pycache__/
+*.pyc
+analysis/alignment_diagnosis/*.mat

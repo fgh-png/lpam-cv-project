@@ -1,0 +1,199 @@
+{
+  "paper_target": "Table 2, Homo and +LPAM, Our dataset (20 pairs)",
+  "matlab_frontend": {
+    "completed": 20,
+    "expected": 20,
+    "metrics": {
+      "initial": {
+        "mean": [
+          0.0947994107478416,
+          26.714044689413072,
+          0.7065023684176683,
+          0.15080611896416693
+        ],
+        "target": [
+          0.104,
+          25.71,
+          0.706,
+          0.134
+        ],
+        "signed_gap": [
+          -0.0092005892521584,
+          1.004044689413071,
+          0.0005023684176683751,
+          0.016806118964166922
+        ],
+        "within_printed_precision": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "lpam": {
+        "mean": [
+          0.09036118262641697,
+          27.188903053789396,
+          0.7364300243630645,
+          0.1306274288328265
+        ],
+        "target": [
+          0.094,
+          26.22,
+          0.742,
+          0.114
+        ],
+        "signed_gap": [
+          -0.003638817373583028,
+          0.968903053789397,
+          -0.005569975636935509,
+          0.016627428832826488
+        ],
+        "within_printed_precision": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "numeric_match": false,
+    "claim": "Numeric match only; dataset identification, metric-definition caveat and protocol audit still apply."
+  },
+  "paper_vlfeat_frontend": {
+    "completed": 20,
+    "expected": 20,
+    "metrics": {
+      "initial": {
+        "mean": [
+          0.10718016873736677,
+          25.96604240231893,
+          0.6879193986524716,
+          0.1424245058425935
+        ],
+        "target": [
+          0.104,
+          25.71,
+          0.706,
+          0.134
+        ],
+        "signed_gap": [
+          0.003180168737366776,
+          0.25604240231892916,
+          -0.018080601347528313,
+          0.008424505842593494
+        ],
+        "within_printed_precision": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "lpam": {
+        "mean": [
+          0.0978486263996732,
+          26.40257996415894,
+          0.7204621472004705,
+          0.12483906243589207
+        ],
+        "target": [
+          0.094,
+          26.22,
+          0.742,
+          0.114
+        ],
+        "signed_gap": [
+          0.003848626399673205,
+          0.18257996415893984,
+          -0.021537852799529467,
+          0.010839062435892069
+        ],
+        "within_printed_precision": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "numeric_match": false,
+    "claim": "Numeric match only; dataset identification, metric-definition caveat and protocol audit still apply."
+  },
+  "guard_completed": 20,
+  "study_scope": "Exploratory. All 20 original outcomes were inspected before guard design; no claim of unseen-test generalization.",
+  "ablations": {
+    "audit": {
+      "mean_metrics": [
+        0.09036118262641697,
+        27.188903053789396,
+        0.7364300243630645,
+        0.1306274288328265
+      ],
+      "fixed_initial_seam_ssim": 0.7388500127080418,
+      "accepted": 54,
+      "proposed": 54,
+      "own_seam_ssim_regressions_vs_initial": [
+        1,
+        10,
+        11
+      ],
+      "fixed_initial_seam_ssim_regressions_vs_initial": [],
+      "audit_clone_max_error": 0,
+      "audit_clone_mask_errors": 0,
+      "mean_seconds_including_diagnostics": 6.006497065
+    },
+    "quality": {
+      "mean_metrics": [
+        0.09064362667980344,
+        27.173728838260395,
+        0.7361741597493215,
+        0.1306086396147717
+      ],
+      "fixed_initial_seam_ssim": 0.739370277240046,
+      "accepted": 50,
+      "proposed": 54,
+      "own_seam_ssim_regressions_vs_initial": [
+        1,
+        10,
+        11
+      ],
+      "fixed_initial_seam_ssim_regressions_vs_initial": [],
+      "audit_clone_max_error": 0,
+      "audit_clone_mask_errors": 0,
+      "mean_seconds_including_diagnostics": 5.99434103
+    },
+    "boundary": {
+      "mean_metrics": [
+        0.09404577087036634,
+        26.964560842349165,
+        0.7264366689202102,
+        0.1422270272366964
+      ],
+      "fixed_initial_seam_ssim": 0.7229352719481601,
+      "accepted": 23,
+      "proposed": 54,
+      "own_seam_ssim_regressions_vs_initial": [],
+      "fixed_initial_seam_ssim_regressions_vs_initial": [],
+      "audit_clone_max_error": 0,
+      "audit_clone_mask_errors": 0,
+      "mean_seconds_including_diagnostics": 5.896791735
+    },
+    "combined": {
+      "mean_metrics": [
+        0.09404577087036634,
+        26.964560842349165,
+        0.7264366689202102,
+        0.1422270272366964
+      ],
+      "fixed_initial_seam_ssim": 0.7229352719481601,
+      "accepted": 23,
+      "proposed": 54,
+      "own_seam_ssim_regressions_vs_initial": [],
+      "fixed_initial_seam_ssim_regressions_vs_initial": [],
+      "audit_clone_max_error": 0,
+      "audit_clone_mask_errors": 0,
+      "mean_seconds_including_diagnostics": 5.880461375
+    }
+  }
+}
