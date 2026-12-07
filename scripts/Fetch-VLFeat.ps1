@@ -17,7 +17,11 @@ $actualHash = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowe
 if ($actualHash -ne $expectedHash) { throw "Archive differs from the dependency used in this project: $actualHash" }
 $destination = Join-Path $thirdParty 'vlfeat-0.9.21'
 if (-not (Test-Path -LiteralPath $destination)) {
-    & tar.exe -xzf $archive -C $thirdParty
+    # The optional toolbox/doc symlink cannot be created by ordinary Windows
+    # users. It is documentation only; exclude it, keeping every executable.
+    & tar.exe -xzf $archive -C $thirdParty --exclude=vlfeat-0.9.21/toolbox/doc
     if ($LASTEXITCODE -ne 0) { throw 'VLFeat extraction failed.' }
 }
+if (-not (Test-Path -LiteralPath (Join-Path $destination 'toolbox/vl_setup.m'))) { throw 'VLFeat setup is missing.' }
+if (-not (Test-Path -LiteralPath (Join-Path $destination 'toolbox/mex/mexw64/vl_sift.mexw64'))) { throw 'Windows VLFeat SIFT binary is missing.' }
 Write-Output "VLFeat 0.9.21 verified and available: $destination"
