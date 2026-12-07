@@ -1,0 +1,3 @@
+# Preserve exact bytes, including frozen JSON manifests with historical CRLF.
+# Git text conversion would invalidate recorded SHA256 provenance.
+* -text

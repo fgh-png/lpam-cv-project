@@ -1,0 +1,91 @@
+{
+  "scope": "Post-hoc diagnostics, no method or official metric changes",
+  "groups": {
+    "lpam": {
+      "mean_official_ssim": 0.7555851827968896,
+      "mean_high_overlap_ssim": 0.7504250640507018,
+      "outside_centers": 40,
+      "empty_overlap_windows": 0
+    },
+    "seam_only": {
+      "mean_official_ssim": 0.7816194337240827,
+      "mean_high_overlap_ssim": 0.7815708480936604,
+      "outside_centers": 23,
+      "empty_overlap_windows": 0
+    },
+    "legacy": {
+      "mean_official_ssim": 0.7725722281502877,
+      "mean_high_overlap_ssim": 0.7708372050499274,
+      "outside_centers": 0,
+      "empty_overlap_windows": 0
+    },
+    "visible": {
+      "mean_official_ssim": 0.7797279806711106,
+      "mean_high_overlap_ssim": 0.7795652404055196,
+      "outside_centers": 23,
+      "empty_overlap_windows": 0
+    },
+    "topology": {
+      "mean_official_ssim": 0.7629893756771744,
+      "mean_high_overlap_ssim": 0.7585259843979937,
+      "outside_centers": 0,
+      "empty_overlap_windows": 0
+    },
+    "combined": {
+      "mean_official_ssim": 0.7797279806711106,
+      "mean_high_overlap_ssim": 0.7795652404055196,
+      "outside_centers": 23,
+      "empty_overlap_windows": 0
+    }
+  },
+  "psnr015_sensitivity": [
+    {
+      "source": "015",
+      "mode": "lpam",
+      "samples": 960,
+      "infinite_samples": 113,
+      "finite_above100": 7,
+      "finite_above200": 7,
+      "maximum_finite_psnr": 338.54648125513825,
+      "median_finite_psnr": 24.078266273227417,
+      "official_mean_psnr": 38.50551237387497,
+      "all_samples_capped_at100_mean_psnr": 36.83811159177136
+    },
+    {
+      "source": "015",
+      "mode": "legacy",
+      "samples": 927,
+      "infinite_samples": 121,
+      "finite_above100": 0,
+      "finite_above200": 0,
+      "maximum_finite_psnr": 64.02485221468962,
+      "median_finite_psnr": 26.003082792104244,
+      "official_mean_psnr": 37.98775127479842,
+      "all_samples_capped_at100_mean_psnr": 37.98775127479842
+    },
+    {
+      "source": "015",
+      "mode": "visible",
+      "samples": 928,
+      "infinite_samples": 121,
+      "finite_above100": 7,
+      "finite_above200": 7,
+      "maximum_finite_psnr": 323.89265274065406,
+      "median_finite_psnr": 26.031170004225714,
+      "official_mean_psnr": 41.21718564288126,
+      "all_samples_capped_at100_mean_psnr": 39.52949565051226
+    },
+    {
+      "source": "015",
+      "mode": "seam_only",
+      "samples": 928,
+      "infinite_samples": 121,
+      "finite_above100": 57,
+      "finite_above200": 52,
+      "maximum_finite_psnr": 325.45017958087925,
+      "median_finite_psnr": 26.147435892016844,
+      "official_mean_psnr": 55.57337272893365,
+      "all_samples_capped_at100_mean_psnr": 42.93484957439768
+    }
+  ]
+}

@@ -1,81 +1,73 @@
-# Proposed local improvement
+# Main method: visibility-aware local support selection
 
-## Evidence and problem
+The course main method is fixed as **visibility**, release `course-main-v1`.
+Public entry: `run_project(left,right,output_dir,'visibility')`.
+It retains the prospectively designated primary method from the frozen
+fresh-input protocol, without changing its algorithm after validation.
+No variant met every strict development condition; the course main choice
+is a documented quality/geometry tradeoff, not a reversal of that finding.
 
-LPAM uses a fixed 21-pixel quality detector, merges detected components, and
-estimates SIFT Flow inside their rectangular bounding boxes. Its original
-correction boxes are already variable in size. Renaming this operation
-"adaptive patches" is not a contribution. The paper also already ablates
-quality-window sizes and sigmoid beta.
+## Problem and contribution
 
-Two local limitations motivate our proposal:
+LPAM already uses variable correction boxes and ablates quality-window size.
+We claim neither as new. Our extension evaluates no change, original-size
+correction and valid expansions of8/16/32/64 pixels from the SAME incoming
+panorama state. SIFT Flow, the21x21 quality window and local graph cut remain.
 
-1. A thin correction box can omit useful neighboring correspondences. Its
-   flow search and clamped sampling cannot use surrounding content.
-2. The directional sigmoid is not an exact boundary condition: at beta=8,
-   its endpoints are about 0.018 and 0.982. It does not force zero displacement
-   around the whole write-back perimeter. Large residual motion can create
-   new discontinuities. The paper's Figure 6 discusses related failures.
+Seam SSIM can select a distorted correction (development20). Uniform geometry
+penalties can suppress useful changes in pixels hidden by the seam
+(development9). An already distorted hidden pixel can become visible without
+increasing map distortion. We therefore account for source ownership.
 
-Repeated objects, occlusions and moving people are additional limitations.
-The proposed local adjustment cannot promise to solve all of them. SSIM
-improvement is not proof of object integrity or correct geometry.
+## Fixed algorithm
 
-## Proposal: context alignment with source-ownership boundary constraints
+1. Keep the original detector/merged regions and use a fixed core-plus64 ROI.
+2. Evaluate no-change, original-size and valid expansion alternatives. Positive
+   expansions retain source-owned zero-displacement taper and cut perimeter
+   labels. Every candidate starts from the same incoming images/maps.
+3. Compose backward coordinate maps through committed warps. Derive singular
+   values and determinant of the cumulative map derivative.
+4. Use capped excess log scale plus negative/near-zero determinant cost:
+   scale limit2, determinant epsilon0.001, topology coefficient2, scale cap4.
+5. Charge positive per-pixel risk increase. Newly exposed source-A pixels
+   incur their existing candidate risk too. Pixels visible before OR after
+   the candidate have weight1; hidden pixels have weight0.1. Average over the
+   SAME fixed initial-valid ROI denominator, avoiding candidate-size dilution.
+6. Maximize `SSIM gain - 0.1 * added weighted geometry cost`, with no-change
+   utility0 and nondecreasing seam SSIM. This is sequential greedy selection,
+   not a global optimum or perceptual-quality oracle.
 
-Keep the quality detector, SIFT Flow backend, initial registration and local
-graph cut. Separate the region used to **estimate flow** from the region
-actually **written back**:
+Implementation: `matlab/geometry_visibility_lpam.m`. Parameters:
+`configs/main_method_v1.json`, `geometry_selection_v1.json`,
+`geometry_visibility_v2.json`. No training, neural network, blanket previous
+rectangle protection or new hard topology veto is introduced.
 
-1. Extract the original correction box R. Expand the estimation context by
-   m=max(12,ceil(0.25 min(height(R),width(R)))), clipped to the canvas.
-2. Estimate SIFT Flow on the expanded pair, then crop its displacement field
-   to R. Keep the original beta=8 directional weighting.
-3. Let E be perimeter pixels belonging to source A in the existing seam mask.
-   The local graph cut should retain the original boundary labels. Source B
-   is not warped; A displacement therefore only needs an identity constraint
-   at perimeter pixels that will actually be composited from A.
-4. Compute d(x)=distance(x,E), q=clip(d/b,0,1), and g=3q²−2q³, where
-   b=max(1,min(10,floor((min(height(R),width(R))−1)/4))). If E is empty, g=1.
-   Multiply the weighted displacement by g. Write only R and recompute its
-   local seam with the original boundary terminals.
+## Controls and ablations
 
-At E, displacement is exactly zero and the smoothstep derivative is zero.
-This constrains the displacement field; it is not a guarantee against
-interior foldovers or all visible seams. Check actual post-cut ownership,
-valid image support, Jacobian determinants and full-panorama boundary jumps.
-Intersecting or overlapping correction boxes also require sequential testing.
+| Method | Purpose |
+|---|---|
+| lpam | Original LPAM corrected-frame assembly |
+| seam_only | Finite support competition by seam SSIM alone |
+| legacy | Uniform geometry penalty, topology coefficient2 |
+| visibility | Main: ownership weighting plus exposure accounting |
+| topology | Uniform weighting, topology coefficient10 |
+| combined | Ownership/exposure plus topology coefficient10 |
 
-This is a course-project design hypothesis, not a claim of literature-wide
-novelty. Distance tapering itself is a standard construction; the proposed
-contribution is its source-ownership constraint combined with separate
-estimation context in the LPAM local correction stage.
+Visibility includes weighting and exposure accounting; these subcomponents
+have not been separately ablated. All20 development pairs use identical
+VLFeat alignments per input. Five later inputs were frozen before outputs.
 
-## Implementation and evidence limits
+## Evidence and limits
 
-`matlab/realign_context_boundary.m` implements the regional prototype.
-`run_patch_pilot.m` compares original, context, all-edge taper and both.
-`run_ownership_pilot.m` adds context plus source-ownership taper.
+See [experiments](VISIBILITY_TOPOLOGY_RESULTS.md),
+[score support](SCORE_SUPPORT_AUDIT_V2.md),
+and [delivery verification](DELIVERY_VERIFICATION.md).
+Visibility keeps almost all seam-only development gain and reduces distortion
+relative to seam-only; it permits more scaling than the conservative legacy
+penalty. Source015 car duplication remains. Our complete-overlap expansion
+gate blocks partially invalid cores; this is our prototype constraint and
+is not attributed to the paper.
 
-The original branch is checked against upstream flow output to 1e-10.
-The all-edge version checks zero perimeter displacement and unchanged edge
-RGB samples. The ownership version checks zero displacement at A-owned
-perimeter pixels. These checks establish implementation properties only.
-
-Pilot scenes 1, 10 and 18 were already inspected, and the largest detected
-box is selected deterministically in each scene. They are exploratory,
-not held-out examples. Regional seam scores cannot be averaged into a paper
-dataset score. See `PILOT_RESULTS.md` for results including negative cases.
-
-## Required ablations before a performance claim
-
-- Full-panorama original LPAM, context only, ownership only, and both.
-- All-edge taper as a negative-control variant; old acceptance gate retained
-  as a documented unsuccessful attempt.
-- Same cached VLFeat alignment, fixed 21×21 final scoring and native inputs.
-- Report all four consistency metrics, fixed-support scoring, seam continuity,
-  invalid support, foldovers, straight-line deformation and runtime.
-- Freeze parameters before testing independent image pairs. Context and taper
-  widths may be examined on development data, not selected on the test mean.
-- If context only remains best, report that result. Do not promote a more
-  complicated combined method solely because it sounds more innovative.
+No literature-wide novelty, exact paper-table match, ground-truth panorama
+quality or uniform visual improvement is claimed. The earlier context proposal
+is retained as [exploratory history](EXPLORATORY_CONTEXT_PROPOSAL.md).

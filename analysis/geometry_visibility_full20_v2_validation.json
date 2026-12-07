@@ -1,0 +1,108 @@
+{
+  "expected": 20,
+  "checks": [
+    {
+      "pair": 1,
+      "source": "development1",
+      "status": "passed"
+    },
+    {
+      "pair": 2,
+      "source": "development2",
+      "status": "passed"
+    },
+    {
+      "pair": 3,
+      "source": "development3",
+      "status": "passed"
+    },
+    {
+      "pair": 4,
+      "source": "development4",
+      "status": "passed"
+    },
+    {
+      "pair": 5,
+      "source": "development5",
+      "status": "passed"
+    },
+    {
+      "pair": 6,
+      "source": "development6",
+      "status": "passed"
+    },
+    {
+      "pair": 7,
+      "source": "development7",
+      "status": "passed"
+    },
+    {
+      "pair": 8,
+      "source": "development8",
+      "status": "passed"
+    },
+    {
+      "pair": 9,
+      "source": "development9",
+      "status": "passed"
+    },
+    {
+      "pair": 10,
+      "source": "development10",
+      "status": "passed"
+    },
+    {
+      "pair": 11,
+      "source": "development11",
+      "status": "passed"
+    },
+    {
+      "pair": 12,
+      "source": "development12",
+      "status": "passed"
+    },
+    {
+      "pair": 13,
+      "source": "development13",
+      "status": "passed"
+    },
+    {
+      "pair": 14,
+      "source": "development14",
+      "status": "passed"
+    },
+    {
+      "pair": 15,
+      "source": "development15",
+      "status": "passed"
+    },
+    {
+      "pair": 16,
+      "source": "development16",
+      "status": "passed"
+    },
+    {
+      "pair": 17,
+      "source": "development17",
+      "status": "passed"
+    },
+    {
+      "pair": 18,
+      "source": "development18",
+      "status": "passed"
+    },
+    {
+      "pair": 19,
+      "source": "development19",
+      "status": "passed"
+    },
+    {
+      "pair": 20,
+      "source": "development20",
+      "status": "passed"
+    }
+  ],
+  "upstream_unchanged_files": 141,
+  "all_provenance_hashes_passed": true,
+  "scope": "Provenance and legacy parity; numerical mask/utility checks in summary. Not a superiority test."
+}

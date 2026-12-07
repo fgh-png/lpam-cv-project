@@ -1,0 +1,47 @@
+[
+  {
+    "pair": 1,
+    "geometry": {
+      "map_fold_fraction": 0.0003680699332873246,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 239085
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 2,
+    "geometry": {
+      "map_fold_fraction": 0.0028038405777279316,
+      "map_displacement_p95": 1.2938653387792194,
+      "evaluated_pixels": 292456
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 3,
+    "geometry": {
+      "map_fold_fraction": 0.00085327634191660216,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 501596
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 4,
+    "geometry": {
+      "map_fold_fraction": 3.5326165174681346E-5,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 764306
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 5,
+    "geometry": {
+      "map_fold_fraction": 0.00050688709371591418,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 532663
+    },
+    "parity_passed": true
+  }
+]

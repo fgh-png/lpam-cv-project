@@ -1,187 +1,185 @@
-# LPAM Reproduction and Local Alignment Extensions
+# LPAM: visibility-aware local support selection
 
-A computer vision course project reproducing **Leveraging Local Patch
-Alignment to Seam-cutting for Large Parallax Image Stitching** (ICCV 2025),
-and investigating local improvements without replacing its SIFT Flow model.
-
-**Status:** the 20-pair baseline runs successfully; published table values
-are not yet exactly reproduced. Proposed extensions are exploratory regional
-prototypes, not a demonstrated full-panorama improvement.
+A computer vision course project based on **Leveraging Local Patch Alignment
+to Seam-cutting for Large Parallax Image Stitching**, ICCV2025.
+The fixed main method selects local correction supports using seam consistency
+and visibility-aware geometric cost. It preserves SIFT Flow and graph cuts;
+there is no neural network or training stage.
 
 [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Liao_Leveraging_Local_Patch_Alignment_to_Seam-cutting_for_Large_Parallax_Image_ICCV_2025_paper.pdf)
-· [Official implementation](https://github.com/tlliao/LPAM_seam-cutting)
-· [Our proposal](docs/INNOVATION.md)
-· [Experiment audit](docs/EXPERIMENT_AUDIT.md)
-· [Registration audit](docs/REGISTRATION_ENVIRONMENT.md)
+| [Official source](https://github.com/tlliao/LPAM_seam-cutting)
+| [Method](docs/INNOVATION.md)
+| [Experiments](docs/VISIBILITY_TOPOLOGY_RESULTS.md)
+| [Delivery verification](docs/DELIVERY_VERIFICATION.md)
 
-## Research question
+**Main release:** `visibility`, lambda0.1, hidden-pixel weight0.1 and topology
+coefficient2. Parameters are fixed in [main_method_v1.json](configs/main_method_v1.json).
+This is a quality/geometry tradeoff. No variant passed every strict internal
+development condition; exact published baseline values and uniform perceptual
+superiority are not established. Clean-checkout replay and repeated timing
+are being completed on the delivery branch; consult the verification record.
 
-Can a larger correspondence-estimation context and source-ownership-aware
-boundary constraints improve LPAM's local correction while avoiding new
-discontinuities? The original detector, SIFT Flow and local graph cut remain
-the basis. The quality/evaluation window remains 21×21.
+## Main result and retained failure
 
-The original method already has variable correction boxes and window-size
-ablations. We do not claim those operations as a new contribution.
+![Development20: structure tradeoff](assets/release/structure_tradeoff.jpg)
+
+![Fresh015: car duplication remains](assets/release/failure015.jpg)
+
+The main method reduces the severe development20 car-window/mirror distortion.
+Fresh015 still has duplicated car contours. Both are retained in the analysis.
+Its partially invalid core blocks every positive rectangular expansion under
+our complete-overlap gate. Changing the penalty weight cannot fix that gate.
 
 ## Requirements: software
 
-Tested on Windows x64, MATLAB **R2024b Update 10**, with Image Processing
-Toolbox and Computer Vision Toolbox 24.2. The upstream Windows MEX binaries
-for dense SIFT, SIFT Flow and graph cut pass execution checks. Rebuilding them
-from source has not yet been verified. A selected MSVC compiler alone does
-not establish binary provenance.
+- Windows x64, MATLAB **R2024b Update10**.
+- Image Processing Toolbox and Computer Vision Toolbox24.2.
+- Pinned upstream LPAM, including the supplied Windows MEX files, and
+  **VLFeat0.9.21**. Source rebuild of the MEX files has not been verified.
+- Python3.10+ for fetching/analysis: `python -m pip install -r requirements-analysis.txt`.
 
-Historical feature extraction requires **VLFeat 0.9.21**. No CUDA GPU or rented
-GPU server is required for this classical-vision implementation.
-Optional analysis scripts require Python 3.10+:
-
-```powershell
-python -m pip install -r requirements-analysis.txt
-```
+No CUDA GPU or rented GPU server is required. MATLAB/toolbox licenses are not
+distributed. Respect all [third-party notices](docs/THIRD_PARTY_NOTICES.md).
 
 ## Pretrained models
 
-**Not applicable.** LPAM has no neural-network training or learned checkpoint.
-Algorithm parameters are documented in [reference_parameters.json](configs/reference_parameters.json).
-Third-party MEX binaries are executable dependencies, not trained weights.
+**Not applicable.** This classical method has no learned checkpoint.
+Executable MEX dependencies are not trained weights. Algorithm parameters,
+source hashes and test references are included instead.
 
 ## Preparation for testing
 
-Run commands from the root of this project repository. Download pinned
-upstream code and its 20 image pairs, then the historical VLFeat dependency:
+Run from this repository root:
 
 ```powershell
 powershell -File scripts/Fetch-Upstream.ps1
 powershell -File scripts/Fetch-VLFeat.ps1
+python scripts/fetch_visibility_fresh_inputs.py
 ```
 
-Upstream commit: `c82c91a7817035a49c74783590cb534676480092`.
-File hashes are recorded in [source_manifest.json](source_manifest.json).
-The 20 scenes visually correspond to paper Figure 4; an author-provided
-input manifest and preprocessing specification are still needed for exact
-dataset confirmation. These are not all 79 paper image pairs.
+LPAM commit: `c82c91a7817035a49c74783590cb534676480092`.
+VLFeat archive SHA256 is verified by its fetch script; all141 upstream files
+are checked against [source_manifest.json](source_manifest.json).
+Fetch scripts preserve existing directories. Source and data are downloaded
+into `third_party/`, excluded from Git. Fresh inputs are public Parallax
+sources015/017/019/021/023, verified against frozen input hashes.
 
-The fetch scripts preserve existing source directories and verify the VLFeat
-archive used here. Retain all [third-party notices](docs/THIRD_PARTY_NOTICES.md).
-MATLAB and toolbox licenses are not included.
+## Stitch your own image pair
 
-## Run and reproduce
-
-In MATLAB, with this repository as the working folder:
+In MATLAB:
 
 ```matlab
 addpath('matlab');
-check_environment;
-run_baseline('10',0,'example_pair10'); % current upstream MATLAB-SIFT frontend
-run_paper_frontend_batch;            % historical VLFeat frontend, all 20 pairs
-audit_metric_protocol('paper_vlfeat');
-fingerprint_environment;
+run_project('left.jpg','right.jpg','results/my_panorama');
 ```
 
-For the original 20-pair MATLAB-SIFT batch, run `run_reference_batch`.
-`max_width=0` preserves native resolution. Existing named experiments are
-retained or rejected rather than overwritten; use a fresh run name.
-
-MATLAB can also be invoked with `matlab -batch "addpath('matlab'); check_environment"`
-if it is on PATH. The PowerShell launcher accepts an explicit installation:
-
-```powershell
-powershell -File scripts/Invoke-LPAM.ps1 -Mode Check -MatlabPath "D:/MATLAB/R2024b/bin/matlab.exe"
-python scripts/report_protocol_study.py
-python scripts/validate_outputs.py --prefix paper_vlfeat
-```
-
-The report generator also reads the earlier gate study when available; it
-does not fabricate missing experimental groups. Full results and aligned
-intermediate images are saved under `results/`, which is excluded from Git.
-
-## Results and reproduction limits
-
-Target: **Table 2, Homo / Our dataset, 20 pairs**. Pair-level arithmetic means:
-
-| Method / stage | RGB L2 ↓ | PSNR ↑ | SSIM ↑ | ZNCC distance ↓ |
-|---|---:|---:|---:|---:|
-| Paper: initial | 0.104 | 25.71 | 0.706 | 0.134 |
-| Historical VLFeat: initial | 0.10718 | 25.96604 | 0.68792 | 0.14242 |
-| Paper: +LPAM | 0.094 | 26.22 | 0.742 | 0.114 |
-| Historical VLFeat: +LPAM | 0.09785 | 26.40258 | 0.72046 | 0.12484 |
-
-The paper labels the first score RMSE; the released scorer actually computes
-mean per-pixel RGB Euclidean distance. Standard RMSE is logged separately.
-Scores measure local source-image consistency around each method's seam,
-not agreement with a ground-truth panorama. Higher PSNR alone is not evidence
-of better overall geometry or a faithful paper reproduction.
-
-The author's post-publication change from VLFeat to MATLAB SIFT changes the
-alignment. Restoring VLFeat does not close the table gap. All 20 historical H
-matrices reproduce exactly. Raising only the RANSAC budget from 2000 to
-20000 changes eight pairs and decreases initial SSIM to 0.67407; that
-diagnostic variant is not substituted for the strict baseline.
-
-The upstream demo also assembles old warped frames with the corrected masks.
-We retain that literal result separately and evaluate the corrected images
-returned by Algorithm 1. This integration correction is not our innovation.
-
-## Local extension pilot
-
-The prototype separates estimation context from write-back support, and
-tests displacement tapering at source-A-owned boundary pixels.
-See [design and limitations](docs/INNOVATION.md) and [pilot results](docs/PILOT_RESULTS.md).
-
-![Exploratory regional comparison](assets/patch_pilot.png)
-
-These three previously inspected scenes and selected regions are development
-examples, not an independent test set. Edge identity is a checked property;
-it does not guarantee correct geometry. The first acceptance-gate attempt
-also failed to improve overall mean quality and is retained as a negative
-result. Full-panorama ablations and independent evaluation are still needed.
-
-With the historical baseline cached, the regional experiments are:
+The default method is `visibility`. Output: `panorama.png`, both source masks
+and `run.json` containing parameters, registration, metrics and phase timings.
+An existing output directory is never overwritten. Native resolution is kept.
+Use a new output directory for each method:
 
 ```matlab
-run_patch_pilot;      % original/context/all-edge taper/both, selected regions
-run_ownership_pilot;  % source-ownership boundary variant on the same regions
+run_project('left.jpg','right.jpg','results/lpam','lpam');
+run_project('left.jpg','right.jpg','results/seam_only','seam_only');
 ```
 
-The earlier 20-pair gate study uses MATLAB-SIFT caches (`run_reference_batch`
-first), followed by `run_guard_study`. It is not the VLFeat extension study.
+## Reproduce the complete comparison
 
-## Repository structure
+From a fresh MATLAB process and clean source directory:
 
-| Path | Purpose |
+```matlab
+restoredefaultpath;
+addpath('matlab');
+run_release_validation('all');
+benchmark_release(3);
+```
+
+Validation recomputes alignment, the initial seam and all six methods for
+all20 development pairs and five frozen fresh pairs. It does not load old
+registration/panorama caches. Every result is compared with expected metrics
+(tolerance1e-8), decoded image pixels and masks. Reference H matrices are
+only checked after recomputing registration, never used for inference.
+
+The benchmark measures serial local correction on all20 pairs, with warmups,
+three repetitions and cyclic method order. It includes candidate scoring and
+required geometry, excludes registration/initial seam/final scoring/IO, and
+checks every timed output. It is not an end-to-end latency or paper Table4
+reproduction. Results go to `results/`, excluded from Git.
+
+## Controls and ablations
+
+| Method argument | Role |
 |---|---|
-| `matlab/` | Baseline wrappers, diagnostic experiments and local prototypes |
-| `scripts/` | Dependency fetch, analysis and artifact validation |
-| `configs/` | Parameters and machine-readable paper protocol |
-| `docs/` | Proposal, experimental audit, environment findings and notices |
-| `analysis/` | Selected metric summaries and research notes |
-| `assets/` | Small experiment previews |
-| `third_party/` | Downloaded dependencies; excluded from Git |
-| `results/` | Local run artifacts; excluded from Git |
+| `lpam` | Original LPAM, using its corrected image outputs |
+| `seam_only` | Support competition by seam SSIM |
+| `legacy` | Uniform geometry penalty |
+| `visibility` | Main: visibility weighting plus exposure accounting |
+| `topology` | Stronger topology penalty only |
+| `combined` | Visibility plus stronger topology penalty |
 
-## Remaining work
+The visibility module contains weighting and exposure accounting; these two
+subcomponents have not been separately ablated. Original-size and no-change
+alternatives remain available. The21x21 evaluation window is unchanged.
 
-- Integrate context/ownership correction over every region in a panorama.
-- Run context × ownership full-image ablations with fixed VLFeat alignment.
-- Check foldovers, boundary label consistency, valid support and geometry.
-- Freeze development parameters and test on independent image pairs.
-- Obtain the author's reference initial alignment and per-pair scores.
-- Complete the English PDF report and actual member contribution statement.
+## Results
 
-See the [completeness audit](docs/EXPERIMENT_AUDIT.md) for evidence and gaps.
+| Method |20 development pairs: SSIM |5 fresh pairs: SSIM |
+|---|---:|---:|
+| LPAM |0.72046 |0.75559 |
+| Seam-only |0.73946 |0.78162 |
+| Legacy penalty |0.73710 |0.77257 |
+| **Visibility (main)** |**0.73936** |**0.77973** |
+| Topology-only |0.73324 |0.76299 |
+| Combined |0.73861 |0.77973 |
 
-## Citation and attribution
+On the fresh pairs, visibility improves SSIM over legacy on four and ties on
+one. Against seam-only, common local-support scale-risk fraction falls from
+8.230% to5.027%, and negative-map fraction from0.975% to0.447%. Scaling remains
+higher than legacy's3.682%. These are paired map diagnostics, not whole-image
+damage rates or scene ground truth. No method is presented as uniformly best.
+
+All20 pairs are development data. The fresh list, code and parameters were
+frozen before method outputs; no test-time tuning or outcome-based replacement
+was performed. All cases and [failures](docs/VISIBILITY_TOPOLOGY_RESULTS.md)
+are retained. If these inputs guide another revision, use other fresh inputs
+for that revision's validation.
+
+## Scoring and reproduction limits
+
+The official scores are local consistency around each final seam, not PSNR
+against a ground-truth panorama. The first score is mean RGB L2, despite the
+paper's RMSE label. The original scorer's infinite-PSNR replacement is kept.
+Near-zero finite errors can exceed300dB; a large PSNR difference must not be
+interpreted as a comparable perceptual gain. A [30-output support audit](docs/SCORE_SUPPORT_AUDIT_V2.md)
+retains the main SSIM trend on high-overlap windows.
+
+Our baseline Table2/Homo20 subset is SSIM0.72046 versus published0.742.
+The initial alignment gap remains unresolved; source integrity and repeatable
+H do not establish identical author preprocessing. Do not claim full paper
+reproduction, all79 paper inputs, or literature-wide novelty.
+
+## Project files
+
+`matlab/`: public entry and algorithms. `configs/`: fixed parameters and test
+references. `scripts/`: fetch/analysis/checks. `docs/`: method, evidence and
+limits. `analysis/`: selected verification records. `assets/release/`: main
+comparison and retained failure. `third_party/` and `results/` are local only.
+
+The earlier [context proposal](docs/EXPLORATORY_CONTEXT_PROPOSAL.md) is exploratory
+history. [Experimental completeness](docs/EXPERIMENT_AUDIT.md) distinguishes
+completed evidence from the still-pending English report and member details.
+
+## Attribution
 
 ```bibtex
 @InProceedings{Liao_2025_ICCV,
-  author = {Liao, Tianli and Zhao, Chenyang and Li, Lei and Cao, Heling},
-  title = {Leveraging Local Patch Alignment to Seam-cutting for Large Parallax Image Stitching},
-  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision},
-  year = {2025},
-  pages = {27262--27271}
+  author={Liao, Tianli and Zhao, Chenyang and Li, Lei and Cao, Heling},
+  title={Leveraging Local Patch Alignment to Seam-cutting for Large Parallax Image Stitching},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
+  year={2025}, pages={27262--27271}
 }
 ```
 
-This is an independent student project. Upstream LPAM, SIFT Flow, graph-cut
-and VLFeat components retain their respective licenses and attribution.
+Independent student project; upstream and component licenses are retained.
+Public validation images: https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html .
+No course-report PDF is generated here.

@@ -1,0 +1,26 @@
+{
+  "frozen_hashes_passed": true,
+  "checks": [
+    {
+      "source": "001",
+      "status": "passed"
+    },
+    {
+      "source": "005",
+      "status": "passed"
+    },
+    {
+      "source": "009",
+      "status": "passed"
+    },
+    {
+      "source": "011",
+      "status": "passed"
+    },
+    {
+      "source": "013",
+      "status": "passed"
+    }
+  ],
+  "scope": "Frozen bytes/inputs, paired masks and greedy scoring invariants; no superiority claim."
+}

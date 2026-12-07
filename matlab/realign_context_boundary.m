@@ -1,4 +1,4 @@
-function [out1,out2,stats]=realign_context_boundary(im1,im2,box,mask,context,taper)
+function [out1,out2,stats,flow]=realign_context_boundary(im1,im2,box,mask,context,taper)
 % Course-project hypothesis: expand flow-estimation context, then constrain
 % displacement to zero on the original write-back perimeter. Same SIFT Flow.
 % box=[y1 y2 x1 x2] in full aligned-image coordinates; mask is core source A.
@@ -43,6 +43,8 @@ for ch=1:3,out1(:,:,ch)=interp2(c1(:,:,ch),sx,sy,'bicubic');end
 out2=im2(box(1):box(2),box(3):box(4),:);
 [uxx,uxy]=gradient(ux);[uyx,uyy]=gradient(uy);
 J=(1+uxx).*(1+uyy)-uxy.*uyx;
+flow=struct('ux',ux,'uy',uy,'jacobian',J, ...
+    'gradient_norm',sqrt(uxx.^2+uxy.^2+uyx.^2+uyy.^2));
 original=im1(box(1):box(2),box(3):box(4),:);
 delta=abs(out1-original);edge3=repmat(edge,1,1,3);
 stats=struct('context',context,'taper',taper,'margin',margin, ...

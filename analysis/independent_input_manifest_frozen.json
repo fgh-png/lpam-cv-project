@@ -1,0 +1,480 @@
+{
+  "plan": {
+    "source_page": "https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html",
+    "candidate_order": [
+      "001",
+      "003",
+      "005",
+      "007",
+      "009",
+      "011",
+      "013",
+      "015"
+    ],
+    "target_pairs": 5,
+    "input_review_exclusions": {
+      "003": "Scene previously inspected in LPAM paper seam illustration; exclude before any new algorithm output",
+      "007": "Scene previously inspected in LPAM paper failure illustration and used to motivate the design; exclude before any new algorithm output"
+    },
+    "selection": "First five downloadable two-image pairs in this fixed order that pass input-only duplicate/scene checks against all 20 development pairs; record exclusions and acquisition failures. Never select based on method scores.",
+    "duplicate_check": "SHA256 and 64-bit grayscale DCT pHash Hamming <=8 per image, plus input-only scene review before algorithm outputs.",
+    "algorithm": "adaptive_support_v1.json, unchanged from development experiments",
+    "purpose": "Small independent input validation, not the full 35-pair paper Parallax benchmark",
+    "status": "Plan specified before downloading candidate algorithm outputs; no independent outputs observed"
+  },
+  "status": "input_review_complete",
+  "selected": [
+    {
+      "source": "001",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/001_left.jpg",
+        "third_party/independent_parallax/inputs/001_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "fdf835d1dc54d6416f1d48f6726d9f008fe45d8f6ed6467e21e4d57e0345205c",
+          "size": [
+            1830,
+            1080
+          ],
+          "source_file": "001/001.JPG"
+        },
+        {
+          "sha256": "15562249ddbc544f217cc2b729b839cf7a214e100dcdda9d986c6314f138ea28",
+          "size": [
+            1830,
+            1080
+          ],
+          "source_file": "001/002.JPG"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 18,
+          "development_file": "6_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "20_l.jpg"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "source": "005",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/005_left.jpg",
+        "third_party/independent_parallax/inputs/005_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "68f2efa974eeaec8a2721265de7a6b87fbf78ee8840ed8145843bf8001feb03c",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "005/005.jpg"
+        },
+        {
+          "sha256": "d8b11a767b6c4a0ba91c60bbae1418f1e62d7a96517b8117420c4f8fa8965950",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "005/006.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 22,
+          "development_file": "15_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "5_l.jpg"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "source": "009",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/009_left.jpg",
+        "third_party/independent_parallax/inputs/009_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "f62682902ddb887546f169b53405821b356f749dea788ba43108e9bedfde63fe",
+          "size": [
+            1000,
+            674
+          ],
+          "source_file": "009/009.jpg"
+        },
+        {
+          "sha256": "f26c601491674ac345152824f55a11794c3952b8890750618bc4bd7e455ee31d",
+          "size": [
+            1000,
+            674
+          ],
+          "source_file": "009/010.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 24,
+          "development_file": "10_r.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "5_r.jpg"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "source": "011",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/011_left.jpg",
+        "third_party/independent_parallax/inputs/011_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "bd80a6afacec6c8fbcbecffa59f3dab39acdbe633065dc46a821fddcd48b1b13",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "011/011.jpg"
+        },
+        {
+          "sha256": "b367c1c355a692bba1ed351504a5630c460e0b9e722230d04a84686bcfa0d1d7",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "011/012.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 22,
+          "development_file": "10_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "11_r.jpg"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "source": "013",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/013_left.jpg",
+        "third_party/independent_parallax/inputs/013_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "9bb127c5f9f6eb20ff51fa5edc4aab4091c9e1d37b0fb565f4b106801d85551e",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "013/013.jpg"
+        },
+        {
+          "sha256": "5830295cad177ed496ae9a4cad5b16d8312924edfa5336439a0a7ec5b2948d96",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "013/014.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 26,
+          "development_file": "14_r.jpg"
+        },
+        {
+          "hamming": 24,
+          "development_file": "11_r.jpg"
+        }
+      ],
+      "id": 5
+    }
+  ],
+  "records": [
+    {
+      "source": "001",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/001_left.jpg",
+        "third_party/independent_parallax/inputs/001_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "fdf835d1dc54d6416f1d48f6726d9f008fe45d8f6ed6467e21e4d57e0345205c",
+          "size": [
+            1830,
+            1080
+          ],
+          "source_file": "001/001.JPG"
+        },
+        {
+          "sha256": "15562249ddbc544f217cc2b729b839cf7a214e100dcdda9d986c6314f138ea28",
+          "size": [
+            1830,
+            1080
+          ],
+          "source_file": "001/002.JPG"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 18,
+          "development_file": "6_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "20_l.jpg"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "source": "003",
+      "status": "excluded_prior_paper_scene",
+      "inputs": [
+        "third_party/independent_parallax/inputs/003_left.jpg",
+        "third_party/independent_parallax/inputs/003_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "ac47ec4b7be95d8852a00ce25fc89d8793b44a2c3df10ea94099adb7c1069956",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "003/003.jpg"
+        },
+        {
+          "sha256": "36fb6324e63d1eb1066dbb7b8688c1f0e09c0450daf3335a97a8b01e28b09be4",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "003/004.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 24,
+          "development_file": "17_l.JPG"
+        },
+        {
+          "hamming": 22,
+          "development_file": "1_r.jpg"
+        }
+      ],
+      "reason": "Scene previously inspected in LPAM paper seam illustration; exclude before any new algorithm output"
+    },
+    {
+      "source": "005",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/005_left.jpg",
+        "third_party/independent_parallax/inputs/005_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "68f2efa974eeaec8a2721265de7a6b87fbf78ee8840ed8145843bf8001feb03c",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "005/005.jpg"
+        },
+        {
+          "sha256": "d8b11a767b6c4a0ba91c60bbae1418f1e62d7a96517b8117420c4f8fa8965950",
+          "size": [
+            1280,
+            720
+          ],
+          "source_file": "005/006.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 22,
+          "development_file": "15_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "5_l.jpg"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "source": "007",
+      "status": "excluded_prior_paper_scene",
+      "inputs": [
+        "third_party/independent_parallax/inputs/007_left.jpg",
+        "third_party/independent_parallax/inputs/007_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "cb38e345ad6452335f2929068f9d80a7c1afe517b18a310f7d309fa0dc130a6d",
+          "size": [
+            1000,
+            620
+          ],
+          "source_file": "007/007.jpg"
+        },
+        {
+          "sha256": "5121870c69b89ff1d06142bd38135c8acdb4056dc63851e452a017d3ad8eb875",
+          "size": [
+            1000,
+            620
+          ],
+          "source_file": "007/008.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 24,
+          "development_file": "2_r.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "11_r.jpg"
+        }
+      ],
+      "reason": "Scene previously inspected in LPAM paper failure illustration and used to motivate the design; exclude before any new algorithm output"
+    },
+    {
+      "source": "009",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/009_left.jpg",
+        "third_party/independent_parallax/inputs/009_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "f62682902ddb887546f169b53405821b356f749dea788ba43108e9bedfde63fe",
+          "size": [
+            1000,
+            674
+          ],
+          "source_file": "009/009.jpg"
+        },
+        {
+          "sha256": "f26c601491674ac345152824f55a11794c3952b8890750618bc4bd7e455ee31d",
+          "size": [
+            1000,
+            674
+          ],
+          "source_file": "009/010.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 24,
+          "development_file": "10_r.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "5_r.jpg"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "source": "011",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/011_left.jpg",
+        "third_party/independent_parallax/inputs/011_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "bd80a6afacec6c8fbcbecffa59f3dab39acdbe633065dc46a821fddcd48b1b13",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "011/011.jpg"
+        },
+        {
+          "sha256": "b367c1c355a692bba1ed351504a5630c460e0b9e722230d04a84686bcfa0d1d7",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "011/012.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 22,
+          "development_file": "10_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "development_file": "11_r.jpg"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "source": "013",
+      "status": "input_review_candidate",
+      "inputs": [
+        "third_party/independent_parallax/inputs/013_left.jpg",
+        "third_party/independent_parallax/inputs/013_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "9bb127c5f9f6eb20ff51fa5edc4aab4091c9e1d37b0fb565f4b106801d85551e",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "013/013.jpg"
+        },
+        {
+          "sha256": "5830295cad177ed496ae9a4cad5b16d8312924edfa5336439a0a7ec5b2948d96",
+          "size": [
+            1000,
+            662
+          ],
+          "source_file": "013/014.jpg"
+        }
+      ],
+      "nearest_development_matches": [
+        {
+          "hamming": 26,
+          "development_file": "14_r.jpg"
+        },
+        {
+          "hamming": 24,
+          "development_file": "11_r.jpg"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "source": "015",
+      "status": "unavailable_or_incomplete"
+    }
+  ],
+  "review_note": "Input-only contact sheet reviewed; no same scene identified among the 20 development pairs. Previously viewed paper scenes 003/007 excluded before method outputs. No independent scores observed.",
+  "evaluation_method": "aggressive_expansion_v1.json; original input acquisition plan predates this method choice"
+}

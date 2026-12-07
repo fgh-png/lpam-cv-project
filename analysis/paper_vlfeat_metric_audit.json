@@ -1,0 +1,342 @@
+[
+  {
+    "pair": 1,
+    "initial": {
+      "seam_pixels": 1336,
+      "standard_patch_rmse": 0.066214024102402888,
+      "mean_rgb_l2": 0.091900056314674752,
+      "mean_patch_overlap_fraction": 0.97251754993414541,
+      "patches_with_under_half_overlap": 16
+    },
+    "corrected": {
+      "seam_pixels": 1441,
+      "standard_patch_rmse": 0.063533541127858667,
+      "mean_rgb_l2": 0.0880128061764531,
+      "mean_patch_overlap_fraction": 0.97452008793339229,
+      "patches_with_under_half_overlap": 16
+    }
+  },
+  {
+    "pair": 2,
+    "initial": {
+      "seam_pixels": 1395,
+      "standard_patch_rmse": 0.055582056022710644,
+      "mean_rgb_l2": 0.070736123064319451,
+      "mean_patch_overlap_fraction": 0.961028616942595,
+      "patches_with_under_half_overlap": 14
+    },
+    "corrected": {
+      "seam_pixels": 1441,
+      "standard_patch_rmse": 0.051182292363009342,
+      "mean_rgb_l2": 0.064247539688212,
+      "mean_patch_overlap_fraction": 0.96331282917978611,
+      "patches_with_under_half_overlap": 9
+    }
+  },
+  {
+    "pair": 3,
+    "initial": {
+      "seam_pixels": 996,
+      "standard_patch_rmse": 0.0819751954711874,
+      "mean_rgb_l2": 0.10352733533386284,
+      "mean_patch_overlap_fraction": 0.99434472584214406,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 1025,
+      "standard_patch_rmse": 0.0844997020084546,
+      "mean_rgb_l2": 0.10692502136579389,
+      "mean_patch_overlap_fraction": 0.99377025606990776,
+      "patches_with_under_half_overlap": 1
+    }
+  },
+  {
+    "pair": 4,
+    "initial": {
+      "seam_pixels": 1086,
+      "standard_patch_rmse": 0.047578684525296719,
+      "mean_rgb_l2": 0.0645133351563816,
+      "mean_patch_overlap_fraction": 0.97870861051602964,
+      "patches_with_under_half_overlap": 16
+    },
+    "corrected": {
+      "seam_pixels": 1134,
+      "standard_patch_rmse": 0.044597292011586118,
+      "mean_rgb_l2": 0.061560955123943925,
+      "mean_patch_overlap_fraction": 0.97960983335133,
+      "patches_with_under_half_overlap": 16
+    }
+  },
+  {
+    "pair": 5,
+    "initial": {
+      "seam_pixels": 1145,
+      "standard_patch_rmse": 0.058478025323143147,
+      "mean_rgb_l2": 0.084050983591742248,
+      "mean_patch_overlap_fraction": 0.99448652823574868,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 1214,
+      "standard_patch_rmse": 0.05027628085348089,
+      "mean_rgb_l2": 0.0709907557318536,
+      "mean_patch_overlap_fraction": 0.99459256519741368,
+      "patches_with_under_half_overlap": 0
+    }
+  },
+  {
+    "pair": 6,
+    "initial": {
+      "seam_pixels": 925,
+      "standard_patch_rmse": 0.15551219942936609,
+      "mean_rgb_l2": 0.18459641041806191,
+      "mean_patch_overlap_fraction": 0.97743212600355456,
+      "patches_with_under_half_overlap": 15
+    },
+    "corrected": {
+      "seam_pixels": 938,
+      "standard_patch_rmse": 0.11126626262843149,
+      "mean_rgb_l2": 0.12551888020835028,
+      "mean_patch_overlap_fraction": 0.99287333981211534,
+      "patches_with_under_half_overlap": 1
+    }
+  },
+  {
+    "pair": 7,
+    "initial": {
+      "seam_pixels": 1119,
+      "standard_patch_rmse": 0.1463528248503036,
+      "mean_rgb_l2": 0.21889555875818925,
+      "mean_patch_overlap_fraction": 0.98149870612528534,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 1245,
+      "standard_patch_rmse": 0.11409583583079942,
+      "mean_rgb_l2": 0.16911653341780911,
+      "mean_patch_overlap_fraction": 0.98337112622826861,
+      "patches_with_under_half_overlap": 0
+    }
+  },
+  {
+    "pair": 8,
+    "initial": {
+      "seam_pixels": 1111,
+      "standard_patch_rmse": 0.12044080713851267,
+      "mean_rgb_l2": 0.16693688295551257,
+      "mean_patch_overlap_fraction": 0.96838867560225417,
+      "patches_with_under_half_overlap": 9
+    },
+    "corrected": {
+      "seam_pixels": 1467,
+      "standard_patch_rmse": 0.13818787390396367,
+      "mean_rgb_l2": 0.19010720336850162,
+      "mean_patch_overlap_fraction": 0.99016766443000748,
+      "patches_with_under_half_overlap": 1
+    }
+  },
+  {
+    "pair": 9,
+    "initial": {
+      "seam_pixels": 561,
+      "standard_patch_rmse": 0.042263582219937944,
+      "mean_rgb_l2": 0.041415520322723234,
+      "mean_patch_overlap_fraction": 0.96676044155035756,
+      "patches_with_under_half_overlap": 9
+    },
+    "corrected": {
+      "seam_pixels": 548,
+      "standard_patch_rmse": 0.03814624231512425,
+      "mean_rgb_l2": 0.03641184224905749,
+      "mean_patch_overlap_fraction": 0.97357531820514076,
+      "patches_with_under_half_overlap": 7
+    }
+  },
+  {
+    "pair": 10,
+    "initial": {
+      "seam_pixels": 447,
+      "standard_patch_rmse": 0.099836089297857464,
+      "mean_rgb_l2": 0.13761427968375631,
+      "mean_patch_overlap_fraction": 0.96773653533001569,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 561,
+      "standard_patch_rmse": 0.10655278789712716,
+      "mean_rgb_l2": 0.14670010359715685,
+      "mean_patch_overlap_fraction": 0.9732620320855615,
+      "patches_with_under_half_overlap": 0
+    }
+  },
+  {
+    "pair": 11,
+    "initial": {
+      "seam_pixels": 865,
+      "standard_patch_rmse": 0.06510600019017683,
+      "mean_rgb_l2": 0.084226131591424669,
+      "mean_patch_overlap_fraction": 0.97452044645056057,
+      "patches_with_under_half_overlap": 13
+    },
+    "corrected": {
+      "seam_pixels": 878,
+      "standard_patch_rmse": 0.0667050984324049,
+      "mean_rgb_l2": 0.086264858545098314,
+      "mean_patch_overlap_fraction": 0.97489770635505113,
+      "patches_with_under_half_overlap": 13
+    }
+  },
+  {
+    "pair": 12,
+    "initial": {
+      "seam_pixels": 933,
+      "standard_patch_rmse": 0.062254961889854951,
+      "mean_rgb_l2": 0.089930109901127486,
+      "mean_patch_overlap_fraction": 0.99361044882404537,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 938,
+      "standard_patch_rmse": 0.050175899579851191,
+      "mean_rgb_l2": 0.077123509067960214,
+      "mean_patch_overlap_fraction": 0.992237548893047,
+      "patches_with_under_half_overlap": 0
+    }
+  },
+  {
+    "pair": 13,
+    "initial": {
+      "seam_pixels": 24,
+      "standard_patch_rmse": 0.16676636658055313,
+      "mean_rgb_l2": 0.18122036859396298,
+      "mean_patch_overlap_fraction": 0.42639833711262282,
+      "patches_with_under_half_overlap": 17
+    },
+    "corrected": {
+      "seam_pixels": 24,
+      "standard_patch_rmse": 0.16676636658055313,
+      "mean_rgb_l2": 0.18122036859396298,
+      "mean_patch_overlap_fraction": 0.42639833711262282,
+      "patches_with_under_half_overlap": 17
+    }
+  },
+  {
+    "pair": 14,
+    "initial": {
+      "seam_pixels": 1217,
+      "standard_patch_rmse": 0.058558701471900995,
+      "mean_rgb_l2": 0.065328341758982209,
+      "mean_patch_overlap_fraction": 0.976247305276534,
+      "patches_with_under_half_overlap": 17
+    },
+    "corrected": {
+      "seam_pixels": 1246,
+      "standard_patch_rmse": 0.043779604498711426,
+      "mean_rgb_l2": 0.052747071810951784,
+      "mean_patch_overlap_fraction": 0.976852913450024,
+      "patches_with_under_half_overlap": 15
+    }
+  },
+  {
+    "pair": 15,
+    "initial": {
+      "seam_pixels": 2860,
+      "standard_patch_rmse": 0.01754910371692479,
+      "mean_rgb_l2": 0.0220557980561205,
+      "mean_patch_overlap_fraction": 0.98821888791802948,
+      "patches_with_under_half_overlap": 8
+    },
+    "corrected": {
+      "seam_pixels": 2909,
+      "standard_patch_rmse": 0.010630513514013064,
+      "mean_rgb_l2": 0.01423163224902077,
+      "mean_patch_overlap_fraction": 0.988417332226045,
+      "patches_with_under_half_overlap": 8
+    }
+  },
+  {
+    "pair": 16,
+    "initial": {
+      "seam_pixels": 1344,
+      "standard_patch_rmse": 0.078096210601131047,
+      "mean_rgb_l2": 0.095128712119803657,
+      "mean_patch_overlap_fraction": 0.96653979051938232,
+      "patches_with_under_half_overlap": 7
+    },
+    "corrected": {
+      "seam_pixels": 1276,
+      "standard_patch_rmse": 0.06960978672124421,
+      "mean_rgb_l2": 0.0874738389559377,
+      "mean_patch_overlap_fraction": 0.9734786286510424,
+      "patches_with_under_half_overlap": 8
+    }
+  },
+  {
+    "pair": 17,
+    "initial": {
+      "seam_pixels": 913,
+      "standard_patch_rmse": 0.083646986963785266,
+      "mean_rgb_l2": 0.10587542872323158,
+      "mean_patch_overlap_fraction": 0.99471478989551287,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 1038,
+      "standard_patch_rmse": 0.073416411835397141,
+      "mean_rgb_l2": 0.095576614377038224,
+      "mean_patch_overlap_fraction": 0.994414079054872,
+      "patches_with_under_half_overlap": 0
+    }
+  },
+  {
+    "pair": 18,
+    "initial": {
+      "seam_pixels": 629,
+      "standard_patch_rmse": 0.0925737149267165,
+      "mean_rgb_l2": 0.11663650239514896,
+      "mean_patch_overlap_fraction": 0.98927498927498914,
+      "patches_with_under_half_overlap": 0
+    },
+    "corrected": {
+      "seam_pixels": 657,
+      "standard_patch_rmse": 0.076784666332103124,
+      "mean_rgb_l2": 0.095044813062637012,
+      "mean_patch_overlap_fraction": 0.98726431211754107,
+      "patches_with_under_half_overlap": 1
+    }
+  },
+  {
+    "pair": 19,
+    "initial": {
+      "seam_pixels": 604,
+      "standard_patch_rmse": 0.087130000102231459,
+      "mean_rgb_l2": 0.127032369829859,
+      "mean_patch_overlap_fraction": 0.97634064663392961,
+      "patches_with_under_half_overlap": 15
+    },
+    "corrected": {
+      "seam_pixels": 664,
+      "standard_patch_rmse": 0.0864280115343008,
+      "mean_rgb_l2": 0.12557574896800716,
+      "mean_patch_overlap_fraction": 0.97847854001038181,
+      "patches_with_under_half_overlap": 15
+    }
+  },
+  {
+    "pair": 20,
+    "initial": {
+      "seam_pixels": 713,
+      "standard_patch_rmse": 0.074323381164387775,
+      "mean_rgb_l2": 0.091983126178450447,
+      "mean_patch_overlap_fraction": 0.98546320310396562,
+      "patches_with_under_half_overlap": 6
+    },
+    "corrected": {
+      "seam_pixels": 726,
+      "standard_patch_rmse": 0.066509935929357042,
+      "mean_rgb_l2": 0.08212243143571811,
+      "mean_patch_overlap_fraction": 0.98572350387483121,
+      "patches_with_under_half_overlap": 6
+    }
+  }
+]

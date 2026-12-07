@@ -1,0 +1,33 @@
+{
+  "expected": 5,
+  "checks": [
+    {
+      "pair": 1,
+      "source": "015",
+      "status": "passed"
+    },
+    {
+      "pair": 2,
+      "source": "017",
+      "status": "passed"
+    },
+    {
+      "pair": 3,
+      "source": "019",
+      "status": "passed"
+    },
+    {
+      "pair": 4,
+      "source": "021",
+      "status": "passed"
+    },
+    {
+      "pair": 5,
+      "source": "023",
+      "status": "passed"
+    }
+  ],
+  "upstream_unchanged_files": 141,
+  "all_provenance_hashes_passed": true,
+  "scope": "Provenance and legacy parity; numerical mask/utility checks in summary. Not a superiority test."
+}

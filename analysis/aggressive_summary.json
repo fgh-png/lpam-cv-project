@@ -1,0 +1,285 @@
+{
+  "completed": 20,
+  "expected": 20,
+  "scope": "Inspected development data; greedy own-seam SSIM selection is not independent visual validation.",
+  "groups": {
+    "fixed16": {
+      "mean_metrics": [
+        0.09750195534410608,
+        26.46681751631892,
+        0.7251030568055469,
+        0.11981993843245269
+      ],
+      "fixed_original_seam_ssim": 0.73323730647154,
+      "selected_margin_histogram": {
+        "-1": 0,
+        "0": 17,
+        "8": 0,
+        "16": 37,
+        "32": 0,
+        "64": 0
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 0,
+        "16": 17,
+        "32": 0,
+        "64": 0
+      },
+      "losses_vs_lpam": [
+        1,
+        14
+      ],
+      "wins_vs_best0": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        15,
+        16,
+        17,
+        20
+      ],
+      "losses_vs_best0": [
+        1,
+        8,
+        10,
+        14,
+        19
+      ],
+      "mean_selected_local_fold_fraction": 0.017008105186097806,
+      "mean_seconds_with_selection": 4.675556439999999
+    },
+    "fixed32": {
+      "mean_metrics": [
+        0.09716290116977622,
+        26.47424893400939,
+        0.7219688999529917,
+        0.12234406666912137
+      ],
+      "fixed_original_seam_ssim": 0.7339199530134584,
+      "selected_margin_histogram": {
+        "-1": 0,
+        "0": 23,
+        "8": 0,
+        "16": 0,
+        "32": 31,
+        "64": 0
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 0,
+        "16": 0,
+        "32": 23,
+        "64": 0
+      },
+      "losses_vs_lpam": [
+        1,
+        4,
+        9,
+        12,
+        20
+      ],
+      "wins_vs_best0": [
+        2,
+        3,
+        6,
+        11,
+        15,
+        16,
+        17
+      ],
+      "losses_vs_best0": [
+        1,
+        4,
+        8,
+        9,
+        10,
+        12,
+        14,
+        19,
+        20
+      ],
+      "mean_selected_local_fold_fraction": 0.015897459549665587,
+      "mean_seconds_with_selection": 4.7905400049999995
+    },
+    "fixed64": {
+      "mean_metrics": [
+        0.09728900416709478,
+        26.421884275129862,
+        0.7238760022893004,
+        0.12046786660672323
+      ],
+      "fixed_original_seam_ssim": 0.737272839816431,
+      "selected_margin_histogram": {
+        "-1": 0,
+        "0": 27,
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 27
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 27
+      },
+      "losses_vs_lpam": [
+        1,
+        2,
+        12,
+        14,
+        16
+      ],
+      "wins_vs_best0": [
+        3,
+        4,
+        6,
+        15,
+        17,
+        20
+      ],
+      "losses_vs_best0": [
+        1,
+        2,
+        8,
+        10,
+        11,
+        12,
+        14,
+        16,
+        19
+      ],
+      "mean_selected_local_fold_fraction": 0.014678176927177242,
+      "mean_seconds_with_selection": 5.523873979999999
+    },
+    "best0": {
+      "mean_metrics": [
+        0.09589090076937837,
+        26.59863396765842,
+        0.7277670475601179,
+        0.11917547647896454
+      ],
+      "fixed_original_seam_ssim": 0.7278336239127964,
+      "selected_margin_histogram": {
+        "-1": 12,
+        "0": 42,
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 0,
+        "16": 0,
+        "32": 0,
+        "64": 0
+      },
+      "losses_vs_lpam": [],
+      "wins_vs_best0": [],
+      "losses_vs_best0": [],
+      "mean_selected_local_fold_fraction": 0.01678942425007976,
+      "mean_seconds_with_selection": 3.70531443
+    },
+    "best32": {
+      "mean_metrics": [
+        0.0942822244460694,
+        26.7964946028549,
+        0.7367279919046134,
+        0.11253085234276697
+      ],
+      "fixed_original_seam_ssim": 0.7316498007069765,
+      "selected_margin_histogram": {
+        "-1": 8,
+        "0": 15,
+        "8": 8,
+        "16": 9,
+        "32": 14,
+        "64": 0
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 17,
+        "16": 17,
+        "32": 23,
+        "64": 0
+      },
+      "losses_vs_lpam": [],
+      "wins_vs_best0": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "losses_vs_best0": [],
+      "mean_selected_local_fold_fraction": 0.01755603956031077,
+      "mean_seconds_with_selection": 6.37348225
+    },
+    "best64": {
+      "mean_metrics": [
+        0.09358418210434755,
+        26.841396183250954,
+        0.7394635395402483,
+        0.11166562577660258
+      ],
+      "fixed_original_seam_ssim": 0.7348458042735908,
+      "selected_margin_histogram": {
+        "-1": 7,
+        "0": 16,
+        "8": 8,
+        "16": 5,
+        "32": 8,
+        "64": 10
+      },
+      "invalid_candidates_by_margin": {
+        "0": 0,
+        "8": 17,
+        "16": 17,
+        "32": 23,
+        "64": 27
+      },
+      "losses_vs_lpam": [],
+      "wins_vs_best0": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "losses_vs_best0": [],
+      "mean_selected_local_fold_fraction": 0.017344026478708745,
+      "mean_seconds_with_selection": 8.12784942
+    }
+  },
+  "lpam_reference_mean_metrics": [
+    0.0978486263996732,
+    26.40257996415894,
+    0.7204621472004705,
+    0.12483906243589207
+  ]
+}

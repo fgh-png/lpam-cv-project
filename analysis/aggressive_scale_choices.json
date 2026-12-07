@@ -1,0 +1,882 @@
+{
+  "completed_pairs": 20,
+  "best64_vs_best32": {
+    "mean_delta": 0.002735547635634883,
+    "wins": [
+      1,
+      14,
+      17,
+      20,
+      4,
+      6
+    ],
+    "losses": []
+  },
+  "regions": [
+    {
+      "pair": 1,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.009126097445151804,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 1,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0004073560460753356,
+      "selected_vs_current_ssim": 0.0026019047860446065
+    },
+    {
+      "pair": 1,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.00763304040570445,
+      "selected_vs_current_ssim": 0.005724887916066179
+    },
+    {
+      "pair": 1,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0016392411678496366,
+      "selected_vs_current_ssim": 0.006747087125601459
+    },
+    {
+      "pair": 1,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.009126097445151804,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 1,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0004073560460753356,
+      "selected_vs_current_ssim": 0.0026019047860446065
+    },
+    {
+      "pair": 1,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.00763304040570445,
+      "selected_vs_current_ssim": 0.005724887916066179
+    },
+    {
+      "pair": 1,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.007944243308150911,
+      "selected_vs_current_ssim": 0.013052089265902733
+    },
+    {
+      "pair": 10,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.06900873717397371,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 10,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.06900873717397371,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 11,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.012878661053786322,
+      "selected_vs_current_ssim": 0.0013731246902383143
+    },
+    {
+      "pair": 11,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.012878661053786322,
+      "selected_vs_current_ssim": 0.0013731246902383143
+    },
+    {
+      "pair": 12,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.001613558332605236,
+      "selected_vs_current_ssim": 0.1143064040374755
+    },
+    {
+      "pair": 12,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.001200468758060902
+    },
+    {
+      "pair": 12,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.001613558332605236,
+      "selected_vs_current_ssim": 0.1143064040374755
+    },
+    {
+      "pair": 12,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.001200468758060902
+    },
+    {
+      "pair": 14,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.0025221581014364114,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 14,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.0037915161106879536,
+      "selected_vs_current_ssim": 0.00011144949078423227
+    },
+    {
+      "pair": 14,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.0004017023407032472,
+      "selected_vs_current_ssim": 0.01261905132811425
+    },
+    {
+      "pair": 14,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.005955002283170252,
+      "selected_vs_current_ssim": 0.06051759215816799
+    },
+    {
+      "pair": 14,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.0025221581014364114,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 14,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.0037915161106879536,
+      "selected_vs_current_ssim": 0.00011144949078423227
+    },
+    {
+      "pair": 14,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.0004017023407032472,
+      "selected_vs_current_ssim": 0.01261905132811425
+    },
+    {
+      "pair": 14,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.008412800464037029,
+      "selected_vs_current_ssim": 0.06297539033903476
+    },
+    {
+      "pair": 15,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0008822689781587956,
+      "selected_vs_current_ssim": 0.0115030971217156
+    },
+    {
+      "pair": 15,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.001272693747657594,
+      "selected_vs_current_ssim": 0.01769274764517137
+    },
+    {
+      "pair": 15,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0008822689781587956,
+      "selected_vs_current_ssim": 0.0115030971217156
+    },
+    {
+      "pair": 15,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.001272693747657594,
+      "selected_vs_current_ssim": 0.01769274764517137
+    },
+    {
+      "pair": 16,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.004028963018798071,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 16,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.006526320267643326,
+      "selected_vs_current_ssim": 0.012143512490333963
+    },
+    {
+      "pair": 16,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.015643188007890108
+    },
+    {
+      "pair": 16,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 7.517242325272289e-05,
+      "selected_vs_current_ssim": 0.002664853835720127
+    },
+    {
+      "pair": 16,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.004028963018798071,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 16,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.006526320267643326,
+      "selected_vs_current_ssim": 0.012143512490333963
+    },
+    {
+      "pair": 16,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.015643188007890108
+    },
+    {
+      "pair": 16,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 7.517242325272289e-05,
+      "selected_vs_current_ssim": 0.002664853835720127
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.002832178706838717
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.005587431081192973,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.024883144908029897,
+      "selected_vs_current_ssim": 0.05266457459045126
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.008459983059910803,
+      "selected_vs_current_ssim": 0.01282528284624973
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 5,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.010637342596470423,
+      "selected_vs_current_ssim": 0.014721622127184752
+    },
+    {
+      "pair": 17,
+      "group": "best32",
+      "region": 6,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.009330294835184993
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.002832178706838717
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.005587431081192973,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.024883144908029897,
+      "selected_vs_current_ssim": 0.05266457459045126
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.01381348790102399,
+      "selected_vs_current_ssim": 0.01817878768736292
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 5,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.01963752844106159,
+      "selected_vs_current_ssim": 0.0235564566852301
+    },
+    {
+      "pair": 17,
+      "group": "best64",
+      "region": 6,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.0004174792605634581
+    },
+    {
+      "pair": 18,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.007113418675009475
+    },
+    {
+      "pair": 18,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.12371615824533722
+    },
+    {
+      "pair": 18,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.007113418675009475
+    },
+    {
+      "pair": 18,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.12371615824533722
+    },
+    {
+      "pair": 19,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.00225254649942197,
+      "selected_vs_current_ssim": 0.0019351656609561951
+    },
+    {
+      "pair": 19,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.034999911397763706
+    },
+    {
+      "pair": 19,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0027950660952635875,
+      "selected_vs_current_ssim": 0.004444699514724038
+    },
+    {
+      "pair": 19,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.00225254649942197,
+      "selected_vs_current_ssim": 0.0019351656609561951
+    },
+    {
+      "pair": 19,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.034999911397763706
+    },
+    {
+      "pair": 19,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0027950660952635875,
+      "selected_vs_current_ssim": 0.004444699514724038
+    },
+    {
+      "pair": 2,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.0022621440948011884,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 2,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.012052506497212567
+    },
+    {
+      "pair": 2,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.011531922060580957,
+      "selected_vs_current_ssim": 0.027904943732484866
+    },
+    {
+      "pair": 2,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.0022621440948011884,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 2,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.012052506497212567
+    },
+    {
+      "pair": 2,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.011531922060580957,
+      "selected_vs_current_ssim": 0.027904943732484866
+    },
+    {
+      "pair": 20,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.015923371418871346,
+      "selected_vs_current_ssim": 0.027465531900334517
+    },
+    {
+      "pair": 20,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.0017451877055968401,
+      "selected_vs_current_ssim": 0.013465178950264445
+    },
+    {
+      "pair": 20,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.009485488936725517,
+      "selected_vs_current_ssim": 0.014361121991142034
+    },
+    {
+      "pair": 20,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.02365302479557263,
+      "selected_vs_current_ssim": 0.0351951852770358
+    },
+    {
+      "pair": 20,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.008375707603746285
+    },
+    {
+      "pair": 20,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.009348457715195768,
+      "selected_vs_current_ssim": 0.014174839032491504
+    },
+    {
+      "pair": 3,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.01751995065976719,
+      "selected_vs_current_ssim": 0.019943564195438857
+    },
+    {
+      "pair": 3,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.015196328897919664
+    },
+    {
+      "pair": 3,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.01751995065976719,
+      "selected_vs_current_ssim": 0.019943564195438857
+    },
+    {
+      "pair": 3,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.015196328897919664
+    },
+    {
+      "pair": 4,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.012191639776300889
+    },
+    {
+      "pair": 4,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.004274835533362165,
+      "selected_vs_current_ssim": 0.006270564272240375
+    },
+    {
+      "pair": 4,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.0063527076411524774,
+      "selected_vs_current_ssim": 0.009673968261457722
+    },
+    {
+      "pair": 4,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 16,
+      "selected_vs_original_candidate_ssim": 0.002902554999716145,
+      "selected_vs_current_ssim": 0.004283875198834997
+    },
+    {
+      "pair": 4,
+      "group": "best32",
+      "region": 5,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.004845747920671606,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 4,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.012191639776300889
+    },
+    {
+      "pair": 4,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.006402932606568323,
+      "selected_vs_current_ssim": 0.008398661345446534
+    },
+    {
+      "pair": 4,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.006345093698135518,
+      "selected_vs_current_ssim": 0.009666354318440984
+    },
+    {
+      "pair": 4,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.00600239917573131,
+      "selected_vs_current_ssim": 0.0073667856142719534
+    },
+    {
+      "pair": 4,
+      "group": "best64",
+      "region": 5,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.010694288357962156,
+      "selected_vs_current_ssim": 0.006411405292195416
+    },
+    {
+      "pair": 5,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.022130553869367242
+    },
+    {
+      "pair": 5,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.022130553869367242
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.01850420552140264
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.017323075365843765,
+      "selected_vs_current_ssim": 0.020558376568644787
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.015456247225893338,
+      "selected_vs_current_ssim": 0.016231318207564516
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 4,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.009766418421694012,
+      "selected_vs_current_ssim": 0.03406841552901918
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 5,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.007317474556448489,
+      "selected_vs_current_ssim": 0.021125740434577822
+    },
+    {
+      "pair": 6,
+      "group": "best32",
+      "region": 6,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.009045913195257937
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.01850420552140264
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.020204960635346825,
+      "selected_vs_current_ssim": 0.023440261838147847
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 32,
+      "selected_vs_original_candidate_ssim": 0.006688194743265541,
+      "selected_vs_current_ssim": 0.023731150912162935
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 4,
+      "selected_margin": 64,
+      "selected_vs_original_candidate_ssim": 0.04009943348089484,
+      "selected_vs_current_ssim": 0.0638913982540732
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 5,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.001621141739283738,
+      "selected_vs_current_ssim": 0.007496516363827754
+    },
+    {
+      "pair": 6,
+      "group": "best64",
+      "region": 6,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.009074367224490731
+    },
+    {
+      "pair": 7,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.1340110298889955
+    },
+    {
+      "pair": 7,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.1340110298889955
+    },
+    {
+      "pair": 8,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.02844111332067356,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 8,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": -1,
+      "selected_vs_original_candidate_ssim": 0.02844111332067356,
+      "selected_vs_current_ssim": 0.0
+    },
+    {
+      "pair": 9,
+      "group": "best32",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.0006255655117995973,
+      "selected_vs_current_ssim": 0.0020948937106829435
+    },
+    {
+      "pair": 9,
+      "group": "best32",
+      "region": 2,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.0017129316096852198,
+      "selected_vs_current_ssim": 0.002610982636800041
+    },
+    {
+      "pair": 9,
+      "group": "best32",
+      "region": 3,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.003548535815810938
+    },
+    {
+      "pair": 9,
+      "group": "best64",
+      "region": 1,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.0006255655117995973,
+      "selected_vs_current_ssim": 0.0020948937106829435
+    },
+    {
+      "pair": 9,
+      "group": "best64",
+      "region": 2,
+      "selected_margin": 8,
+      "selected_vs_original_candidate_ssim": 0.0017129316096852198,
+      "selected_vs_current_ssim": 0.002610982636800041
+    },
+    {
+      "pair": 9,
+      "group": "best64",
+      "region": 3,
+      "selected_margin": 0,
+      "selected_vs_original_candidate_ssim": 0.0,
+      "selected_vs_current_ssim": 0.003548535815810938
+    }
+  ],
+  "note": "Per-step finite candidate comparison; groups can diverge in later incoming states, so more scales do not imply globally optimal output."
+}

@@ -1,0 +1,566 @@
+[
+  {
+    "path": "addNeedingPaths.m",
+    "sha256": "b840ccaa910a256ef044ce72993b044174cbcffa97c59b53cb002bc745a410fa"
+  },
+  {
+    "path": "build_graphCutMex.m",
+    "sha256": "cadef1e2d712c5d38c89c7da4d9e219f2b0b956989fe287d253983d36e097316"
+  },
+  {
+    "path": "calcDist.m",
+    "sha256": "7eb6930334d8a977bf1b184e629b5cec20df2d9fbf7142f5a13e88a9c3111551"
+  },
+  {
+    "path": "calcHomo.m",
+    "sha256": "7840901c0e3cdc7ce14b71b958e42b129af7fb071c6fbf30cdd7f2248c8df147"
+  },
+  {
+    "path": "calcSigmoidDiff.m",
+    "sha256": "5968107f232d2a8347ba6d00b58282dba368b391afeffa57be6b1237a671467e"
+  },
+  {
+    "path": "evalQualityofSeam.m",
+    "sha256": "e7e5b4532f20f156ad6a3ec1f1f8a63f5f976a172214e8240c8a0f86b40c5e4a"
+  },
+  {
+    "path": "findBorder.m",
+    "sha256": "9b2caa720e0f4e51d5f627b977fcd62635dcae4437a289ea71373b3b12ecd1d4"
+  },
+  {
+    "path": "histOstu.m",
+    "sha256": "4eecdb174ec5d01a86b7d7d1bc81564b9d62ef525b8229ea9831368cb5f2ccf8"
+  },
+  {
+    "path": "homographyAlign.m",
+    "sha256": "f54d7a05655311eb8cdeffad21f23b42bc31277d878f2c8b34535f7059c74700"
+  },
+  {
+    "path": "homoRANSAC.m",
+    "sha256": "effe168b7d88739fca24d6bd796fcf3d36e2399e6d848122c3b308f9080b8a2f"
+  },
+  {
+    "path": "Imgs/10_l.jpg",
+    "sha256": "18806fce25b9ee40d74da2e4d55eb0c20f9218048fe0804ba20d341b37066bde"
+  },
+  {
+    "path": "Imgs/10_r.jpg",
+    "sha256": "7dedcd161d36a48bb1ae77b92e00f8b3ce263ed3c86fbbca1fb224c53f1766a5"
+  },
+  {
+    "path": "Imgs/11_l.jpg",
+    "sha256": "6bae4db042fbbcd37440b754331447e8418d0eb458b297ae3488ce097b9cdbf9"
+  },
+  {
+    "path": "Imgs/11_r.jpg",
+    "sha256": "2f0c2fc6d2fbbc52980e7715051ab7128ef450dbec15a29d50b80c93d69f9f2e"
+  },
+  {
+    "path": "Imgs/12_l.jpg",
+    "sha256": "b60fe54853872418364fd43242dd542ed603f510bbdfc310dce4d9ccb3039422"
+  },
+  {
+    "path": "Imgs/12_r.jpg",
+    "sha256": "08c1806d247a5d768b13ffbd205fef0283029206e025b4f8b65d1754c0db33ba"
+  },
+  {
+    "path": "Imgs/13_l.jpg",
+    "sha256": "38621bbe53947086f41d8f0a0f06b123854389f73fd92d7b0c188bdfb6230c96"
+  },
+  {
+    "path": "Imgs/13_r.jpg",
+    "sha256": "cc05b33f941eb9a057010fba92e2242c9839905f2ae8832dceae59cb2cc5fffa"
+  },
+  {
+    "path": "Imgs/14_l.jpg",
+    "sha256": "00a293c8724b596e25113066a4a323e30da3ec569c5bf0ea7eebcdeda54200c3"
+  },
+  {
+    "path": "Imgs/14_r.jpg",
+    "sha256": "0c63ef36fff03e51aaa06d3cf9f8bd8e03e1608ad0276f3c61cdac2ce44b3776"
+  },
+  {
+    "path": "Imgs/15_l.jpg",
+    "sha256": "5ef80d60901aec47c4ec067b573c90efcc1a30488c33fbf165bff1ac00060195"
+  },
+  {
+    "path": "Imgs/15_r.jpg",
+    "sha256": "156e52784fc7bb37dcec8f344353fa2699c1165f011e9bf8ab1d85f1c23ce279"
+  },
+  {
+    "path": "Imgs/16_l.JPG",
+    "sha256": "65a0196c506e0712f86ce1f9199456aa637e655fcd6cfe00ed736fdcd58fe363"
+  },
+  {
+    "path": "Imgs/16_r.JPG",
+    "sha256": "28844971430b95606268d80c10c137f7b0e41f8d09a428c54b139a87f99ac98f"
+  },
+  {
+    "path": "Imgs/17_l.JPG",
+    "sha256": "bbec060a43de583d76ef4c7d2b7f8d0adf4ffbae09555382e343c61e345969f6"
+  },
+  {
+    "path": "Imgs/17_r.JPG",
+    "sha256": "35332dad96433a74b2766b4fe0c39e1e21084d63eeaadfc99e3e71b95b8189a7"
+  },
+  {
+    "path": "Imgs/18_l.jpg",
+    "sha256": "018ea5ac264af046842045573a8ef1d05c025f8ce3838a6b80447e9a3ae7e4ba"
+  },
+  {
+    "path": "Imgs/18_r.jpg",
+    "sha256": "f093150432058d3a6043c2bcf05dbeb7787364d394fa194c0ab115b689820fcd"
+  },
+  {
+    "path": "Imgs/19_l.jpg",
+    "sha256": "99fb5d25c7e3330261edd87550c9c6c4edbc42a57ba4e1582639cba89434683b"
+  },
+  {
+    "path": "Imgs/19_r.jpg",
+    "sha256": "22beafdc8f5c7955cec1faf55a49721881cc0a35f11bb8ce72f480802c3592e7"
+  },
+  {
+    "path": "Imgs/1_l.jpg",
+    "sha256": "7be11e612cf52bde6196ee11c845eb5e7bb8bfde0fd1edf5a797e60aab407b52"
+  },
+  {
+    "path": "Imgs/1_r.jpg",
+    "sha256": "2f0f5196f3e371d43e160eb97110aaf0c69522f1c836f2b6d3eff67c9d634b8b"
+  },
+  {
+    "path": "Imgs/20_l.jpg",
+    "sha256": "9cb1a1a51c47ff86eb66f5a7c6ac8431f1563b937dcacb34fcf9cbe931ca16c1"
+  },
+  {
+    "path": "Imgs/20_r.jpg",
+    "sha256": "3f8427a598f6b3e9061bdf97b41aa6d7ade624bce5f9d93203f4de27292e782d"
+  },
+  {
+    "path": "Imgs/2_l.jpg",
+    "sha256": "96cdd93e6c1da24de2601b509b04be7c7fdca887a9816f99699435e961fb2889"
+  },
+  {
+    "path": "Imgs/2_r.jpg",
+    "sha256": "f8c090302f793fc8041c75f065ada808accbd6ecbe6b2230aa9b98b3fab80fa6"
+  },
+  {
+    "path": "Imgs/3_l.jpg",
+    "sha256": "33fa59d7e320aa289e118b6c6890890525d69eaf5cb77857c979868740d9ca93"
+  },
+  {
+    "path": "Imgs/3_r.jpg",
+    "sha256": "43769c59338f1e8b682d84cb18eeff63338e001b1aef4fc0ab39d1f46fd36b71"
+  },
+  {
+    "path": "Imgs/4_l.jpg",
+    "sha256": "2ac566b625cfc2734a9f3ed8ff97dac5aaf2d42b593bd52630cbe0e767febea8"
+  },
+  {
+    "path": "Imgs/4_r.jpg",
+    "sha256": "342ba5aec7f5a9d198648046a77e89f4626fc79d6770e52758f6524115ff3e9b"
+  },
+  {
+    "path": "Imgs/5_l.jpg",
+    "sha256": "aaab9c7298bc697dbc521fe4a2b78d4a64a32c96a1529334f7c25da448975df2"
+  },
+  {
+    "path": "Imgs/5_r.jpg",
+    "sha256": "ba4945d3e253efdedd89f253573a24c94a879a2e4e1f60187d85a843c1958159"
+  },
+  {
+    "path": "Imgs/6_l.jpg",
+    "sha256": "6459936a2fcab738b5deb877fac3900ef9bf378ac2563322b845297ae57b0b3a"
+  },
+  {
+    "path": "Imgs/6_r.jpg",
+    "sha256": "c0aca4de7832d6cd68325bb23ce20389d744b1eac1363fe4a97275c154dd152f"
+  },
+  {
+    "path": "Imgs/7_l.jpg",
+    "sha256": "269e6dd504b6ddb7c369f61ae5c49ce946e856849291a500604e0e082454a0de"
+  },
+  {
+    "path": "Imgs/7_r.jpg",
+    "sha256": "f6c5b4c29633564f327f4106dff195c102215bdd2b382d9353a38b9d9c3597da"
+  },
+  {
+    "path": "Imgs/8_l.jpg",
+    "sha256": "f99776fe56b935bee81d6129341e03469b45f85c32564245b27a050be7d5bbfa"
+  },
+  {
+    "path": "Imgs/8_r.jpg",
+    "sha256": "7b3ac7708359e1f7ac8409f4ccd8bcfd6d666af3dbfc7b1cc6f788874c4eab68"
+  },
+  {
+    "path": "Imgs/9_l.jpg",
+    "sha256": "d6da8fcf5912f74a2dcdffe936355f71b9b41b68530af95a8bdb6b992cd91977"
+  },
+  {
+    "path": "Imgs/9_r.jpg",
+    "sha256": "c89fd458943c4687bed4ff9aef0850b2a459b59805d133d894dfc72a049ca759"
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "7720014ff3c9115b87cad0113ceb2560298537f02ff6088b5a491cd59b683b79"
+  },
+  {
+    "path": "main.m",
+    "sha256": "b2eb4a024a95298f30830d46383e50331f0f701e55160c51c59f3bbbcfb70173"
+  },
+  {
+    "path": "maxflow-v3.03.src/block.h",
+    "sha256": "391387049080d65d17bd32ab14e1530ab34e52c82edacdd02283064a5d51e4a4"
+  },
+  {
+    "path": "maxflow-v3.03.src/build_graphCutMex.m",
+    "sha256": "cadef1e2d712c5d38c89c7da4d9e219f2b0b956989fe287d253983d36e097316"
+  },
+  {
+    "path": "maxflow-v3.03.src/CHANGES.TXT",
+    "sha256": "64fbd4f47dcf300877c36da91c2a88cb6034b02fc0de28e840489aeaa5205251"
+  },
+  {
+    "path": "maxflow-v3.03.src/GPL.TXT",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "path": "maxflow-v3.03.src/graph.cpp",
+    "sha256": "8ef93ddf65a567f79c004c3fd66b51dd53f98df030746cf82a4af9a045eee6e9"
+  },
+  {
+    "path": "maxflow-v3.03.src/graph.h",
+    "sha256": "e0daf6851819ccf48da87732fdc2cc6998759e09155cdd3899c5f27224f084fb"
+  },
+  {
+    "path": "maxflow-v3.03.src/graphCutMex.cpp",
+    "sha256": "450010d65bb4e9feaa2fe6394d892436fdd80dd64bcee3a7653a739421efc2bd"
+  },
+  {
+    "path": "maxflow-v3.03.src/graphCutMex.h",
+    "sha256": "a2708ead7ef150572b55111a1141689c8a1172158564c4034b5e1438347d09d3"
+  },
+  {
+    "path": "maxflow-v3.03.src/graphCutMex.m",
+    "sha256": "4d86935213f7beae49ff6140233d4b225ba06e61c0db40381575bbd4ff7014b5"
+  },
+  {
+    "path": "maxflow-v3.03.src/graphCutMex.mexw64",
+    "sha256": "bae7aa398b700b2f05ea5e9df293d272f257afbdee3752bd5e84dea973884304"
+  },
+  {
+    "path": "maxflow-v3.03.src/instances.inc",
+    "sha256": "a127887c0da283a27701b2a081302eda5da9855098970528bc3af02780415ef2"
+  },
+  {
+    "path": "maxflow-v3.03.src/maxflow.cpp",
+    "sha256": "7b7c1e4477182ed4b209afda476c77a5670e33dfb352ef5d0b2fe4339f6e1883"
+  },
+  {
+    "path": "maxflow-v3.03.src/README.TXT",
+    "sha256": "77c46cc8b4980db8296935e463df0e49f3116f461bb66311aa81cf743b8f2783"
+  },
+  {
+    "path": "modelspecific/hnormalise.m",
+    "sha256": "73bc836da7b539ebf18f9471499d73ca60f890018537fe158e93b0dc1cd997c1"
+  },
+  {
+    "path": "modelspecific/homography_degen.m",
+    "sha256": "cb579d6bc59ac3c1d78d1b7b6b62a01f1ed723010e6925fb02586f45d3c544e8"
+  },
+  {
+    "path": "modelspecific/homography_fit.m",
+    "sha256": "e29a8987eb41a2c3d86b48f0e3800caad91855aab3bc0629606f371fe3deefd3"
+  },
+  {
+    "path": "modelspecific/homography_res.m",
+    "sha256": "3fa1a3815830853ccfaf4acd3315237824b45a2c5f18b7b2c5673f80bc3911c1"
+  },
+  {
+    "path": "modelspecific/iscolinear.m",
+    "sha256": "05bb879d372e3f30f85c27c273745ff518675730e0c3cb4d9d1237da30dbe334"
+  },
+  {
+    "path": "modelspecific/normalise2dpts.m",
+    "sha256": "52536060df49569b6a983a83ed4c5c48c09259b7498686b5d8246d6c36b33064"
+  },
+  {
+    "path": "modelspecific/vgg_condition_2d.m",
+    "sha256": "a7128db178129383e25f855db8e3b66e1f077bf38ffc0f600a240c1d143a49fc"
+  },
+  {
+    "path": "modelspecific/vgg_conditioner_from_pts.m",
+    "sha256": "03bfa6a955d8689461c6c8bcdb4855af47fee078a5d79fe6c0d196d4fa565552"
+  },
+  {
+    "path": "modelspecific/vgg_get_nonhomg.m",
+    "sha256": "9b4da2daa88669392d56d3541cf943a23350ed2a1a875ef88622aab052c3c147"
+  },
+  {
+    "path": "modelspecific/vgg_H_from_x_lin.m",
+    "sha256": "bc4ae52915ca9a69fbf8150d3d8e7a0f5fec4ebb0ba8a7e782a7481d207d4c21"
+  },
+  {
+    "path": "patchSeamEstimation.m",
+    "sha256": "d71c4930d98d712f4c8ea2c79a94ecb7e64e413924a91d900886a16b6853f97c"
+  },
+  {
+    "path": "pipeline.png",
+    "sha256": "7201c17cc2cf4f52527453295b2b39967da39882b439651717e06bd8db0c68a0"
+  },
+  {
+    "path": "python_version/lpam_py/__init__.py",
+    "sha256": "abc0225a1cc5fe87a20a6e2aa8db4c78f2353ba0022ef3daae15b6dd0537ad2d"
+  },
+  {
+    "path": "python_version/lpam_py/flow/__init__.py",
+    "sha256": "c2d4e043a3ed41e302bb152c052e8eae31a20813e11f94b85112d62044a7f510"
+  },
+  {
+    "path": "python_version/lpam_py/flow/optical_flow.py",
+    "sha256": "33883ff826cb0a74235bd4b44401332fdc248187af64bbd008037326cc36ea95"
+  },
+  {
+    "path": "python_version/lpam_py/graphcut/__init__.py",
+    "sha256": "e2e362da161bf47d2a46c7a7a62403c96995b18cb8139748b73a38d5b9d0dc29"
+  },
+  {
+    "path": "python_version/lpam_py/graphcut/mincut.py",
+    "sha256": "ba6abe3070c7d05c02cda3458cf320dfe688ffcbd897b042efb8f57fae21064c"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/__init__.py",
+    "sha256": "df420a322c814090e25810bd1a0703f33155936768e6ff9841e69000aa7e7ce0"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/features.py",
+    "sha256": "1d479a0ac5dc4f1c8c2fc02fdec8d7720a9097cc8020b10401d5950c1ba8f82a"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/homography.py",
+    "sha256": "121955912afc820991e47f573237b33c4b9de83545b57b07e0719186525e57cb"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/io.py",
+    "sha256": "ee1bb2d8e7a78fae783bf3099bbd3f174c1f5c0e65802e6a8791ff2c70120511"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/pipeline.py",
+    "sha256": "731046fa33fdae715d558b8f8eb1132b408efeb8ea89475fa7cb1438979a3456"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/seam.py",
+    "sha256": "be6ea19b4e56a1df73d5231d4f56bda1ef939d90986b4c2486c76ee1643a6121"
+  },
+  {
+    "path": "python_version/lpam_py/stitching/utils.py",
+    "sha256": "f6e27cc2ea56387cd4666ecd9f847ccb41e06c5ade2c467553fce8dfac024913"
+  },
+  {
+    "path": "python_version/README.md",
+    "sha256": "e1a4afe26f734bf00e777f5cd0f720d0498d7769656394e52f6c67adcc89d5c4"
+  },
+  {
+    "path": "python_version/requirements.txt",
+    "sha256": "786b271f89c3cf9429fdf3ba5ebb7d61d79052ce18a41b22b433516e28797730"
+  },
+  {
+    "path": "python_version/scripts/run_pair.py",
+    "sha256": "238cf2dd1fe0a8c2487830011f8729c5a1624b84352f9c4651d672780fed6939"
+  },
+  {
+    "path": "README.md",
+    "sha256": "8093c12772b626e3a000dcd1733cfa22478ff2e9a15bbdef426d0736d81556d2"
+  },
+  {
+    "path": "realignmentviaSIFTflow.m",
+    "sha256": "747904e0abde328d39d750b8922f63cd4a1445ff00c6080a79a3f3fb3b731646"
+  },
+  {
+    "path": "registerTexture.m",
+    "sha256": "7ed9f7cef3710e5c4a1a285642a5fb82f081ab9024dc792aa931d4823f0c2a22"
+  },
+  {
+    "path": "seamBlending.m",
+    "sha256": "4cdbfd2eebd4157bbc41f206dfe6a3d02608ebaa481cf426e41c36124aa17827"
+  },
+  {
+    "path": "seamEstimationInDiff.m",
+    "sha256": "c7943a27bafb7fefd4552ec0794b0dde4c7490f67873177e342ee9956b60e55f"
+  },
+  {
+    "path": "seamImproving.m",
+    "sha256": "b818be4596716612112581b535ef01dcef31bcd15b5aea7b4155494d121d6828"
+  },
+  {
+    "path": "SIFTflow/computeColor.m",
+    "sha256": "879d158337bc4648adb45771da98ce0ed4fb85ff8fa4cd52f72fd7e9a1d9edd8"
+  },
+  {
+    "path": "SIFTflow/demo.m",
+    "sha256": "290f1494da9115b09ee64da366ecbcb3589a87a82cb4ae5407e6e25552236738"
+  },
+  {
+    "path": "SIFTflow/flowToColor.m",
+    "sha256": "498fad43b9823430b8e8a5d404e6d201daf1966c72fec68f1a83c72bcdfa31fb"
+  },
+  {
+    "path": "SIFTflow/Mars-1.jpg",
+    "sha256": "308879d35a7abc427e571422cfa60311d233f7c225eb748ddc36dc9c9445d89b"
+  },
+  {
+    "path": "SIFTflow/Mars-2.jpg",
+    "sha256": "e407848a8b3e79c16639bc78af6cae022a4234f49b342c3ad39cc6b2cc161f0f"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/dir.cpp",
+    "sha256": "beacf71765bbccef33eafe54dc58d1cc2b8c43c2f16e7872b1dbc754385af01b"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/dir.h",
+    "sha256": "1fddeee5280d9342e7f97e6b880d25b990a3eea19802ebadc287c28592c54331"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/Image.h",
+    "sha256": "eceef4976ea5dfc5de2aead523a82b226272e64404c3ba7cee51b1aff56bac08"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/ImageFeature.h",
+    "sha256": "8d7d9bce76045637e65a582660b9fc1dc92319a70c6027ea558cf03f0af8a0e4"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/ImageIO.h",
+    "sha256": "63fa4657a77e21938f6a89fd5a3b1e1c1ff1c72b95c5e816949ee83ac2f480a1"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/ImageProcessing.h",
+    "sha256": "cd5fd90a5a01ed60e6c8cab52f5a6114f254205d4b49b9b24473af503949cb05"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/Matrix.cpp",
+    "sha256": "47d03561e9978a8d429f8c8ae785153745a8a90909b8e24adc7d56f774b64f55"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/Matrix.h",
+    "sha256": "dd8ec57b358507d3270548475ecdf486e11f78177042391e53534bec3400335c"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/mexDenseSIFT.cpp",
+    "sha256": "b655ac654cbf6a7b98f65cf5ea86041c82050b64085433461a0241b7cceec060"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/mexDenseSIFT.m",
+    "sha256": "6e1dc7bdbf3f94b0a1b2ececec7bb3012bbb6f05053246b11c3f4cde1730157b"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/mexDenseSIFT.mexmaci64",
+    "sha256": "9f2e35dda5dbd66fb8102f8c47c0cefdf56efa7f227384e2737c5730994ac2ba"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/mexDenseSIFT.mexw64",
+    "sha256": "f8ffa357f2b67745dd1a741899005259e52abfdeb0062ab992d90857541b7e74"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/pcSIFT.mat",
+    "sha256": "e73d9e1ac854f0f96418209ff5d030022fa7773e6f7de208e8e8aa12a11e1ee3"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/project.h",
+    "sha256": "f7abea2f6b4850a3424544573d5765550339f6591a8d576bb8f7edbdcbfd8d1f"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/readme.txt",
+    "sha256": "b5daf6c6bd7438f44fb32ea7c370c4e41428ad151cdc4a1242de22a6e4df6410"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/showColorSIFT.m",
+    "sha256": "d04e326417bc73ba77ec9f0996000322d1e01ce8f6567879927b1b5f5d4be880"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/Vector.cpp",
+    "sha256": "7e935775cb1762e1f9ae728bf989346a557b2dccb861ba21e295657b97f67614"
+  },
+  {
+    "path": "SIFTflow/mexDenseSIFT/Vector.h",
+    "sha256": "5f6acae0c136a95302d044ede94fb05eea68bd44d3ac35196d498ee536adfe75"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/BPFlow.cpp",
+    "sha256": "3e73660b27839472a4944938df0477b33df4ff9d259e03cd7c77007e07c43c09"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/BPFlow.h",
+    "sha256": "92b97db8267c9ca47fc8f5ce6eefc8d4b13a355af6b5811d664e56e6f851c954"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/Image.h",
+    "sha256": "b3d3c87ad9cf78eee0003f76379c1d666bba009a5768d7e66d8ed5f89d089b4a"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/ImageIO.h",
+    "sha256": "0ee645e2b62e0eb9315f041856bcfd8ef365455a45932574157040f33aae3e8e"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/ImageProcessing.h",
+    "sha256": "ee266a9027d8c6c9e68354455a34109527d9f57dbd5784c8edcfe30542b4c941"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/main.cpp",
+    "sha256": "dce5f176d058b067e508437a419fc65e97ebb4a51f4dd02eec9ac7479cf18e12"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/mexDiscreteFlow.cpp",
+    "sha256": "d668f0ab47f05ab9c3f3f494bc2716678ec5b2f6747759211116acaab7907de0"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/mexDiscreteFlow.m",
+    "sha256": "d005c2a9868c348c542e9a2ce85826e2e49b8fc43c5140f6bbfa1a2c2501e23d"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/mexDiscreteFlow.mexmaci64",
+    "sha256": "2b12311c91ecf6dae8c0cae368564fa5ae0df55772df83abd0c3dae7a67bb5bf"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/mexDiscreteFlow.mexw64",
+    "sha256": "d0b0a40843c579923accf4062faa346e559ea7e2618768d55aad7f9739de7681"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/project.h",
+    "sha256": "7e4ced9290ab68f063ca0a95c03cb6c9bff458bf355e13e6a8653e76b50de902"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/readme.txt",
+    "sha256": "82131fe3cd61f80ab7dd46d0169e1d3a9e950a5ef25b03629ada7e6d792e86b2"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/Stochastic.cpp",
+    "sha256": "d05f5e66a338c3356a604ad084954aa59c44e771791225ca2066664085d216a6"
+  },
+  {
+    "path": "SIFTflow/mexDiscreteFlow/Stochastic.h",
+    "sha256": "6a34f3925ad311edb3ffb8bd2b1d6434bb989aa20d6223a405e5118d6243fd4a"
+  },
+  {
+    "path": "SIFTflow/readme.txt",
+    "sha256": "2ad78b786e1da9fecef9d421db164bff9cce61ba6c6ef8d38a178097962edb6f"
+  },
+  {
+    "path": "SIFTflow/SIFTflowc2f.m",
+    "sha256": "7c828f754e08c51e9b360f9c307f5d558fba54284331007d23e6f1ed6ef18581"
+  },
+  {
+    "path": "SIFTflow/warpFL.m",
+    "sha256": "e86468f46c1bc045c0e235680a68e03504c6f7d8bea15caf5014db74e0440fca"
+  },
+  {
+    "path": "SIFTflow/warpFLColor.m",
+    "sha256": "4d7a516b62fcf4075d5dc9dd22c6156d3f79d71ca68519dad1e3851c873f85ae"
+  },
+  {
+    "path": "SIFTflow/warpImage.m",
+    "sha256": "3c5403b1fdebb1ff2cc3844dd9ff7af0c23852f2bab941726ad88bca46387598"
+  },
+  {
+    "path": "siftMatch.m",
+    "sha256": "013a4cd35704b9ca59f3b2614b842dbfb0d094cde466ad40f9bd1c5387b9a30b"
+  }
+]

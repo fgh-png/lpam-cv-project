@@ -1,4 +1,4 @@
-function result = run_baseline(pair_id, max_width, run_name, feature_backend)
+function result = run_baseline(pair_id, max_width, run_name, feature_backend, input_paths)
 % Execute pristine upstream functions and record literal vs corrected assembly.
 if nargin<1, pair_id='10'; end
 if nargin<2, max_width=0; end
@@ -17,10 +17,15 @@ diary(fullfile(out,'console.log')); cleanup=onCleanup(@()diary('off'));
 result=struct('pair_id',char(string(pair_id)),'status','running', ...
     'release',version('-release'),'max_width',max_width,'rng_seed',0);
 try
-    left=dir(fullfile(repo,'Imgs',[char(string(pair_id)) '_l.*']));
-    right=dir(fullfile(repo,'Imgs',[char(string(pair_id)) '_r.*']));
-    assert(numel(left)==1 && numel(right)==1,'Expected one left/right image');
-    result.inputs={fullfile(left.folder,left.name),fullfile(right.folder,right.name)};
+    if nargin>=5
+        assert(iscell(input_paths)&&numel(input_paths)==2,'Expected explicit left/right paths');
+        result.inputs=input_paths;
+    else
+        left=dir(fullfile(repo,'Imgs',[char(string(pair_id)) '_l.*']));
+        right=dir(fullfile(repo,'Imgs',[char(string(pair_id)) '_r.*']));
+        assert(numel(left)==1 && numel(right)==1,'Expected one left/right image');
+        result.inputs={fullfile(left.folder,left.name),fullfile(right.folder,right.name)};
+    end
     img1=im2double(imread(result.inputs{1})); img2=im2double(imread(result.inputs{2}));
     result.original_sizes={size(img1),size(img2)};
     if max_width>0

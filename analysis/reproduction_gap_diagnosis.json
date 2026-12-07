@@ -1,0 +1,1714 @@
+{
+  "scope": "20 visually identified Figure 4 pairs; no per-pair paper oracle is available",
+  "conventions": {
+    "initial": {
+      "target": [
+        0.104,
+        25.71,
+        0.706,
+        0.134
+      ],
+      "pair_mean": [
+        0.10718016873736677,
+        25.96604240231893,
+        0.6879193986524716,
+        0.1424245058425935
+      ],
+      "pair_mean_gap": [
+        0.003180168737366776,
+        0.25604240231892916,
+        -0.018080601347528313,
+        0.008424505842593494
+      ],
+      "seam_pixel_weighted_mean": [
+        0.09497432741435678,
+        28.10521134423751,
+        0.7151396275485344,
+        0.13161809040473949
+      ],
+      "weighted_gap": [
+        -0.009025672585643213,
+        2.3952113442375094,
+        0.009139627548534479,
+        -0.002381909595260523
+      ]
+    },
+    "lpam": {
+      "target": [
+        0.094,
+        26.22,
+        0.742,
+        0.114
+      ],
+      "pair_mean": [
+        0.0978486263996732,
+        26.40257996415894,
+        0.7204621472004705,
+        0.12483906243589207
+      ],
+      "pair_mean_gap": [
+        0.003848626399673205,
+        0.18257996415893984,
+        -0.021537852799529467,
+        0.010839062435892069
+      ],
+      "seam_pixel_weighted_mean": [
+        0.0875176340386737,
+        28.384268661778627,
+        0.7408718372847704,
+        0.11549188368206278
+      ],
+      "weighted_gap": [
+        -0.0064823659613263,
+        2.164268661778628,
+        -0.0011281627152296414,
+        0.0014918836820627807
+      ]
+    }
+  },
+  "rows": [
+    {
+      "pair": 1,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.09190005631467475,
+          27.959398518556423,
+          0.746810966723168,
+          0.12385700379695311
+        ],
+        "literal_upstream": [
+          0.09857191959894276,
+          27.347161339112127,
+          0.7195034238780617,
+          0.14161389936640173
+        ],
+        "corrected_frames": [
+          0.0880128061764531,
+          27.82775786359746,
+          0.7433348134173826,
+          0.11527573881564823
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.094305993955871,
+          26.24985723917791,
+          0.717635035614227,
+          0.1483201561385908
+        ],
+        "literal_upstream": [
+          0.14656450145209757,
+          24.120293393399912,
+          0.6427983983160314,
+          0.14917253005902376
+        ],
+        "corrected_frames": [
+          0.13691427294547734,
+          24.511027113345577,
+          0.661611370680461,
+          0.13414572291292706
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1336,
+      "final_seam_pixels": 1441,
+      "initial_standard_rmse": 0.06621402410240289,
+      "final_standard_rmse": 0.06353354112785867,
+      "warning": true,
+      "initial_frontend_ssim_delta": 0.02917593110894101,
+      "precision_diagnostic": {
+        "pair": 1,
+        "matches": 351,
+        "inliers_single": 34,
+        "inliers_double": 34,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.09190005631467475,
+          27.959398518556423,
+          0.746810966723168,
+          0.12385700379695311
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 2,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.07073612306431945,
+          32.29905280554608,
+          0.7979208000897808,
+          0.053750701366864995
+        ],
+        "literal_upstream": [
+          0.07597690516064451,
+          31.896544095039584,
+          0.7818447425334589,
+          0.05746279585119347
+        ],
+        "corrected_frames": [
+          0.064247539688212,
+          32.33227945159689,
+          0.8241351008581258,
+          0.03904583364244318
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08978476888052259,
+          28.792743728071937,
+          0.7666014467212589,
+          0.06612415955312204
+        ],
+        "literal_upstream": [
+          0.1079014370556513,
+          28.7895013264882,
+          0.770639722472039,
+          0.09779828571570305
+        ],
+        "corrected_frames": [
+          0.07520337680806889,
+          30.192792722649898,
+          0.8427927576283802,
+          0.03939044752020995
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1395,
+      "final_seam_pixels": 1441,
+      "initial_standard_rmse": 0.055582056022710644,
+      "final_standard_rmse": 0.05118229236300934,
+      "warning": false,
+      "initial_frontend_ssim_delta": 0.031319353368521985,
+      "precision_diagnostic": {
+        "pair": 2,
+        "matches": 265,
+        "inliers_single": 98,
+        "inliers_double": 98,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.07073612306431945,
+          32.29905280554608,
+          0.7979208000897808,
+          0.053750701366864995
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 3,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.10352733533386284,
+          24.802082614754887,
+          0.6974068105360486,
+          0.12231038021409871
+        ],
+        "literal_upstream": [
+          0.1172136534294518,
+          24.21124183418972,
+          0.6811755468658758,
+          0.13401979799408126
+        ],
+        "corrected_frames": [
+          0.10692502136579389,
+          24.561849677979062,
+          0.7153628477709525,
+          0.11949211183876522
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.10687346921064764,
+          25.460086729147932,
+          0.7177085934707655,
+          0.09956985071756332
+        ],
+        "literal_upstream": [
+          0.10577029622452393,
+          25.476852604764424,
+          0.7032966273259559,
+          0.11365346107809933
+        ],
+        "corrected_frames": [
+          0.09461309912549216,
+          26.167066785442625,
+          0.7386211273498692,
+          0.10131689051841615
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 996,
+      "final_seam_pixels": 1025,
+      "initial_standard_rmse": 0.0819751954711874,
+      "final_standard_rmse": 0.0844997020084546,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.02030178293471696,
+      "precision_diagnostic": {
+        "pair": 3,
+        "matches": 909,
+        "inliers_single": 93,
+        "inliers_double": 93,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.10352733533386284,
+          24.802082614754887,
+          0.6974068105360486,
+          0.12231038021409871
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 4,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.0645133351563816,
+          27.944480620072397,
+          0.7159169809472167,
+          0.15902912296911284
+        ],
+        "literal_upstream": [
+          0.06752230821268627,
+          27.548705568127733,
+          0.6868681052405845,
+          0.16751713268869928
+        ],
+        "corrected_frames": [
+          0.061560955123943925,
+          28.286637480800785,
+          0.7301887727657551,
+          0.14960715462401344
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.04934926780546741,
+          30.47210827729743,
+          0.8343085892327947,
+          0.10033727041947985
+        ],
+        "literal_upstream": [
+          0.05247148293450538,
+          30.086642132781087,
+          0.8157628265585641,
+          0.1024090879238688
+        ],
+        "corrected_frames": [
+          0.04777691542474286,
+          30.563225139987594,
+          0.8424173866323948,
+          0.08101830361410893
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1086,
+      "final_seam_pixels": 1134,
+      "initial_standard_rmse": 0.04757868452529672,
+      "final_standard_rmse": 0.04459729201158612,
+      "warning": false,
+      "initial_frontend_ssim_delta": -0.11839160828557804,
+      "precision_diagnostic": {
+        "pair": 4,
+        "matches": 510,
+        "inliers_single": 118,
+        "inliers_double": 118,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.0645133351563816,
+          27.944480620072397,
+          0.7159169809472167,
+          0.15902912296911284
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 5,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08405098359174225,
+          28.90426549459838,
+          0.729415362100775,
+          0.07524251577621432
+        ],
+        "literal_upstream": [
+          0.09624965326087837,
+          28.02903844676374,
+          0.7024202101089243,
+          0.06816154616128443
+        ],
+        "corrected_frames": [
+          0.0709907557318536,
+          29.10079400452622,
+          0.7515459159701421,
+          0.04443088509265986
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.11069934145778121,
+          26.797557441076215,
+          0.6623785002192728,
+          0.09675160151951402
+        ],
+        "literal_upstream": [
+          0.1173154053914219,
+          26.260280267491634,
+          0.6367603293803596,
+          0.10701628486497677
+        ],
+        "corrected_frames": [
+          0.0969638019678979,
+          26.844851737434713,
+          0.6638097211897732,
+          0.08624296472835405
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1145,
+      "final_seam_pixels": 1214,
+      "initial_standard_rmse": 0.05847802532314315,
+      "final_standard_rmse": 0.05027628085348089,
+      "warning": false,
+      "initial_frontend_ssim_delta": 0.06703686188150215,
+      "precision_diagnostic": {
+        "pair": 5,
+        "matches": 373,
+        "inliers_single": 96,
+        "inliers_double": 96,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.08405098359174225,
+          28.90426549459838,
+          0.729415362100775,
+          0.07524251577621432
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 6,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.1845964104180619,
+          19.126850245590198,
+          0.532346129550644,
+          0.26698804448816216
+        ],
+        "literal_upstream": [
+          0.16692539810019996,
+          19.564722608526598,
+          0.5413957756509712,
+          0.2432596160126312
+        ],
+        "corrected_frames": [
+          0.12551888020835028,
+          21.221265301299017,
+          0.604995840309564,
+          0.21090052093253342
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.16283260943724798,
+          18.93191815660455,
+          0.4682925858665624,
+          0.30485584425118206
+        ],
+        "literal_upstream": [
+          0.2084182049868896,
+          17.770021895534818,
+          0.4408666750575987,
+          0.31970631853988074
+        ],
+        "corrected_frames": [
+          0.19427425524980155,
+          19.253857857352184,
+          0.5410198039967254,
+          0.27792074438862324
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 925,
+      "final_seam_pixels": 938,
+      "initial_standard_rmse": 0.1555121994293661,
+      "final_standard_rmse": 0.11126626262843149,
+      "warning": true,
+      "initial_frontend_ssim_delta": 0.06405354368408156,
+      "precision_diagnostic": {
+        "pair": 6,
+        "matches": 521,
+        "inliers_single": 88,
+        "inliers_double": 88,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.1845964104180619,
+          19.126850245590198,
+          0.532346129550644,
+          0.26698804448816216
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 7,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.21889555875818925,
+          17.128163762518263,
+          0.4104020964419065,
+          0.22682730242998225
+        ],
+        "literal_upstream": [
+          0.2364942926117117,
+          16.718114156786342,
+          0.3808148488301107,
+          0.2261480694328817
+        ],
+        "corrected_frames": [
+          0.1691165334178091,
+          19.161575825857167,
+          0.544413126330902,
+          0.12413518046438864
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.22009768563220763,
+          17.286881863442986,
+          0.40806368260257264,
+          0.23244910545780392
+        ],
+        "literal_upstream": [
+          0.23135817087939298,
+          16.95180840400222,
+          0.37106927020036734,
+          0.25243947936384853
+        ],
+        "corrected_frames": [
+          0.19035574511905975,
+          18.258636180407663,
+          0.4414852322192838,
+          0.2056634518570792
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1119,
+      "final_seam_pixels": 1245,
+      "initial_standard_rmse": 0.1463528248503036,
+      "final_standard_rmse": 0.11409583583079942,
+      "warning": false,
+      "initial_frontend_ssim_delta": 0.002338413839333864,
+      "precision_diagnostic": {
+        "pair": 7,
+        "matches": 443,
+        "inliers_single": 97,
+        "inliers_double": 97,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.21889555875818925,
+          17.128163762518263,
+          0.4104020964419065,
+          0.22682730242998225
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 8,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.16693688295551257,
+          21.341311455211464,
+          0.46621430193632185,
+          0.16480215144719185
+        ],
+        "literal_upstream": [
+          0.21293937830144746,
+          18.945888275004506,
+          0.3636106074488367,
+          0.27448067803400555
+        ],
+        "corrected_frames": [
+          0.19010720336850162,
+          19.74280749445189,
+          0.4377731886156484,
+          0.24639943988917265
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08689566994081475,
+          26.097744827330747,
+          0.6615443559796612,
+          0.17010445318694745
+        ],
+        "literal_upstream": [
+          0.10506152772701365,
+          25.19004026749555,
+          0.5940993872300813,
+          0.19257165345392604
+        ],
+        "corrected_frames": [
+          0.0743025488956183,
+          27.107635582355794,
+          0.6645706138725631,
+          0.14861613668568324
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1111,
+      "final_seam_pixels": 1467,
+      "initial_standard_rmse": 0.12044080713851267,
+      "final_standard_rmse": 0.13818787390396367,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.19533005404333936,
+      "precision_diagnostic": {
+        "pair": 8,
+        "matches": 468,
+        "inliers_single": 34,
+        "inliers_double": 34,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.16693688295551257,
+          21.341311455211464,
+          0.46621430193632185,
+          0.16480215144719185
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 9,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.041415520322723234,
+          34.03904853983777,
+          0.9201506942835317,
+          0.04352555994591267
+        ],
+        "literal_upstream": [
+          0.03955155103042588,
+          34.402319444064595,
+          0.9213420448953732,
+          0.04333100479480618
+        ],
+        "corrected_frames": [
+          0.03641184224905749,
+          34.57228801975043,
+          0.9260223740258395,
+          0.041613626044895165
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.0375567786660564,
+          34.637352656135576,
+          0.9420427268835129,
+          0.02201840446376202
+        ],
+        "literal_upstream": [
+          0.0375567786660564,
+          34.637352656135576,
+          0.9420427268835129,
+          0.02201840446376202
+        ],
+        "corrected_frames": [
+          0.03544719464511878,
+          34.74048228431433,
+          0.9449713896425752,
+          0.021053707602998392
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 561,
+      "final_seam_pixels": 548,
+      "initial_standard_rmse": 0.042263582219937944,
+      "final_standard_rmse": 0.03814624231512425,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.02189203259998118,
+      "precision_diagnostic": {
+        "pair": 9,
+        "matches": 191,
+        "inliers_single": 7,
+        "inliers_double": 7,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.041415520322723234,
+          34.03904853983777,
+          0.9201506942835317,
+          0.04352555994591267
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 10,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.1376142796837563,
+          24.399411557213732,
+          0.5531493829116855,
+          0.1976987116225006
+        ],
+        "literal_upstream": [
+          0.14882281376813516,
+          22.928094608773524,
+          0.47568707375685476,
+          0.2509944933360275
+        ],
+        "corrected_frames": [
+          0.14670010359715685,
+          23.04117042267081,
+          0.48414064573771187,
+          0.2400813928594722
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.11470118304370154,
+          24.066674820440287,
+          0.5716733352844675,
+          0.19847160912924458
+        ],
+        "literal_upstream": [
+          0.12471072693252533,
+          23.266999837809184,
+          0.5351381434041959,
+          0.21490985161189702
+        ],
+        "corrected_frames": [
+          0.12282335832053756,
+          23.36815455864998,
+          0.5485417137813785,
+          0.20392642773454114
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 447,
+      "final_seam_pixels": 561,
+      "initial_standard_rmse": 0.09983608929785746,
+      "final_standard_rmse": 0.10655278789712716,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.018523952372782038,
+      "precision_diagnostic": {
+        "pair": 10,
+        "matches": 116,
+        "inliers_single": 15,
+        "inliers_double": 15,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.1376142796837563,
+          24.399411557213732,
+          0.5531493829116855,
+          0.1976987116225006
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 11,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08422613159142467,
+          27.242706670077414,
+          0.7635440832890705,
+          0.2150309689481638
+        ],
+        "literal_upstream": [
+          0.0844066282775962,
+          27.159569570083548,
+          0.7630217721862966,
+          0.21379112226966537
+        ],
+        "corrected_frames": [
+          0.08626485854509831,
+          27.03314804818494,
+          0.7520385469255225,
+          0.21321679232186005
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.0843715474882117,
+          27.20239587239829,
+          0.7613748542322982,
+          0.21540788610399395
+        ],
+        "literal_upstream": [
+          0.08475954349198299,
+          27.15301996158336,
+          0.759402141463442,
+          0.21629066717641007
+        ],
+        "corrected_frames": [
+          0.0851482067637007,
+          27.14262924720301,
+          0.7588666670271365,
+          0.21370581755713053
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 865,
+      "final_seam_pixels": 878,
+      "initial_standard_rmse": 0.06510600019017683,
+      "final_standard_rmse": 0.0667050984324049,
+      "warning": false,
+      "initial_frontend_ssim_delta": 0.002169229056772304,
+      "precision_diagnostic": {
+        "pair": 11,
+        "matches": 652,
+        "inliers_single": 448,
+        "inliers_double": 448,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.08422613159142467,
+          27.242706670077414,
+          0.7635440832890705,
+          0.2150309689481638
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 12,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08993010990112749,
+          25.481106213420162,
+          0.7681239743673476,
+          0.09575213741995685
+        ],
+        "literal_upstream": [
+          0.09109290832822779,
+          25.459917597132677,
+          0.7571556108843952,
+          0.09800089665143114
+        ],
+        "corrected_frames": [
+          0.07712350906796021,
+          26.691232117233913,
+          0.8820276100989302,
+          0.05567122129692273
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.09426621477276874,
+          24.978320692743313,
+          0.6960487201973414,
+          0.14206033514256594
+        ],
+        "literal_upstream": [
+          0.09627181772542334,
+          24.988185736276648,
+          0.6942192065068967,
+          0.1485944258333822
+        ],
+        "corrected_frames": [
+          0.0825676758384508,
+          26.0967421811365,
+          0.779376250515068,
+          0.09116028612784483
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 933,
+      "final_seam_pixels": 938,
+      "initial_standard_rmse": 0.06225496188985495,
+      "final_standard_rmse": 0.05017589957985119,
+      "warning": false,
+      "initial_frontend_ssim_delta": 0.07207525417000615,
+      "precision_diagnostic": {
+        "pair": 12,
+        "matches": 774,
+        "inliers_single": 198,
+        "inliers_double": 198,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.08993010990112749,
+          25.481106213420162,
+          0.7681239743673476,
+          0.09575213741995685
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 13,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.18122036859396298,
+          15.85590914085653,
+          0.723870610467073,
+          0.048581392233190114
+        ],
+        "literal_upstream": [
+          0.18122036859396298,
+          15.85590914085653,
+          0.723870610467073,
+          0.048581392233190114
+        ],
+        "corrected_frames": [
+          0.18122036859396298,
+          15.85590914085653,
+          0.723870610467073,
+          0.048581392233190114
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.10349420816155872,
+          24.173692810015115,
+          0.6788087930439539,
+          0.2744114222689351
+        ],
+        "literal_upstream": [
+          0.10087751183752548,
+          24.398004802054295,
+          0.6869414190991481,
+          0.2670542778281925
+        ],
+        "corrected_frames": [
+          0.09219884630451863,
+          24.924970449840988,
+          0.720442870448406,
+          0.23891544034384601
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 24,
+      "final_seam_pixels": 24,
+      "initial_standard_rmse": 0.16676636658055313,
+      "final_standard_rmse": 0.16676636658055313,
+      "warning": true,
+      "initial_frontend_ssim_delta": 0.0450618174231191,
+      "precision_diagnostic": {
+        "pair": 13,
+        "matches": 157,
+        "inliers_single": 4,
+        "inliers_double": 4,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.18122036859396298,
+          15.85590914085653,
+          0.723870610467073,
+          0.048581392233190114
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 14,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.06532834175898221,
+          28.28926103633505,
+          0.699749148618905,
+          0.1929083681117367
+        ],
+        "literal_upstream": [
+          0.06191787952071776,
+          28.54445506952562,
+          0.7018494704177168,
+          0.1708838404398037
+        ],
+        "corrected_frames": [
+          0.052747071810951784,
+          29.729262252041586,
+          0.7597616028734488,
+          0.1381819552676012
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.05589997764981553,
+          29.76836024214362,
+          0.7527342806103919,
+          0.18852942886327448
+        ],
+        "literal_upstream": [
+          0.060060232350556894,
+          29.457903233053223,
+          0.7418007595461165,
+          0.18710378107452638
+        ],
+        "corrected_frames": [
+          0.0468027365435038,
+          30.581590005250472,
+          0.8001956886022513,
+          0.1492557806484221
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1217,
+      "final_seam_pixels": 1246,
+      "initial_standard_rmse": 0.058558701471900995,
+      "final_standard_rmse": 0.043779604498711426,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.05298513199148691,
+      "precision_diagnostic": {
+        "pair": 14,
+        "matches": 608,
+        "inliers_single": 84,
+        "inliers_double": 84,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.06532834175898221,
+          28.28926103633505,
+          0.699749148618905,
+          0.1929083681117367
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 15,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.0220557980561205,
+          43.016497904830814,
+          0.9427811257573394,
+          0.020127838246668618
+        ],
+        "literal_upstream": [
+          0.017984763109421455,
+          43.23653824907922,
+          0.9487149340951178,
+          0.013155092742048072
+        ],
+        "corrected_frames": [
+          0.01423163224902077,
+          43.789594262324826,
+          0.9698411824636649,
+          0.008145750868461935
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.013811076067039412,
+          44.47829695371684,
+          0.9730190003214018,
+          0.0035162790767813853
+        ],
+        "literal_upstream": [
+          0.014499334536127052,
+          44.305898446246744,
+          0.9704300358980045,
+          0.004098258745547948
+        ],
+        "corrected_frames": [
+          0.013900084722844548,
+          44.39555158218104,
+          0.9737133788033058,
+          0.003441135925824586
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 2860,
+      "final_seam_pixels": 2909,
+      "initial_standard_rmse": 0.01754910371692479,
+      "final_standard_rmse": 0.010630513514013064,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.03023787456406235,
+      "precision_diagnostic": {
+        "pair": 15,
+        "matches": 2564,
+        "inliers_single": 368,
+        "inliers_double": 368,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.0220557980561205,
+          43.016497904830814,
+          0.9427811257573394,
+          0.020127838246668618
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 16,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.09512871211980366,
+          24.538671995504256,
+          0.8073428753623482,
+          0.13937690567489167
+        ],
+        "literal_upstream": [
+          0.102839780865808,
+          24.77616546604845,
+          0.8061002548046938,
+          0.14395401305189778
+        ],
+        "corrected_frames": [
+          0.0874738389559377,
+          25.704522194453443,
+          0.8281988142305022,
+          0.1313436419968224
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.091584151522963,
+          24.714644974833114,
+          0.8157089844367483,
+          0.13483537452001065
+        ],
+        "literal_upstream": [
+          0.09861148790630474,
+          24.676738229222273,
+          0.808776672161493,
+          0.13768123032867666
+        ],
+        "corrected_frames": [
+          0.08213709724782053,
+          25.713359375062993,
+          0.8419903109704618,
+          0.12286975759401123
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 1344,
+      "final_seam_pixels": 1276,
+      "initial_standard_rmse": 0.07809621060113105,
+      "final_standard_rmse": 0.06960978672124421,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.008366109074400163,
+      "precision_diagnostic": {
+        "pair": 16,
+        "matches": 1159,
+        "inliers_single": 196,
+        "inliers_double": 196,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.09512871211980366,
+          24.538671995504256,
+          0.8073428753623482,
+          0.13937690567489167
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 17,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.10587542872323158,
+          22.479308022509077,
+          0.6090251222592294,
+          0.11026495781345548
+        ],
+        "literal_upstream": [
+          0.10685171897866313,
+          22.45615119365047,
+          0.579314778881348,
+          0.11726269724881862
+        ],
+        "corrected_frames": [
+          0.09557661437703822,
+          23.53426950757956,
+          0.660541089962174,
+          0.09104349652760689
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.09786801269001144,
+          23.542400680356888,
+          0.6204598503982731,
+          0.11262156132342102
+        ],
+        "literal_upstream": [
+          0.09225380101475493,
+          23.72257754421609,
+          0.6058629361582321,
+          0.11878343914621556
+        ],
+        "corrected_frames": [
+          0.07833367756713028,
+          24.826993669298965,
+          0.7005323667121753,
+          0.07901336337890157
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 913,
+      "final_seam_pixels": 1038,
+      "initial_standard_rmse": 0.08364698696378527,
+      "final_standard_rmse": 0.07341641183539714,
+      "warning": false,
+      "initial_frontend_ssim_delta": -0.01143472813904367,
+      "precision_diagnostic": {
+        "pair": 17,
+        "matches": 780,
+        "inliers_single": 269,
+        "inliers_double": 269,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.10587542872323158,
+          22.479308022509077,
+          0.6090251222592294,
+          0.11026495781345548
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 18,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.11663650239514896,
+          25.936010962839738,
+          0.5766596121446642,
+          0.19301305865216528
+        ],
+        "literal_upstream": [
+          0.12200915231093323,
+          25.59598768652571,
+          0.5538577898805737,
+          0.20244312973317938
+        ],
+        "corrected_frames": [
+          0.09504481306263701,
+          26.539452688562022,
+          0.7074891890650108,
+          0.1257185692541923
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.06200415900734707,
+          27.13472392883817,
+          0.8361663653637456,
+          0.04771549923640668
+        ],
+        "literal_upstream": [
+          0.06036375823643898,
+          27.449853056286248,
+          0.8535369481116571,
+          0.045642415043436864
+        ],
+        "corrected_frames": [
+          0.056242719661362114,
+          28.326684963462768,
+          0.8865297934590315,
+          0.03322792829611916
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 629,
+      "final_seam_pixels": 657,
+      "initial_standard_rmse": 0.0925737149267165,
+      "final_standard_rmse": 0.07678466633210312,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.25950675321908134,
+      "precision_diagnostic": {
+        "pair": 18,
+        "matches": 379,
+        "inliers_single": 74,
+        "inliers_double": 74,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.11663650239514896,
+          25.936010962839738,
+          0.5766596121446642,
+          0.19301305865216528
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 19,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.127032369829859,
+          21.611089761445943,
+          0.5538878679538008,
+          0.1752627592352061
+        ],
+        "literal_upstream": [
+          0.129118783721267,
+          21.459056851647112,
+          0.5516087345883597,
+          0.17375492730034262
+        ],
+        "corrected_frames": [
+          0.12557574896800716,
+          21.76307000448762,
+          0.5908498062502813,
+          0.15812879778874803
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.1373900420504886,
+          21.36624619915657,
+          0.48598174936026595,
+          0.213706226395123
+        ],
+        "literal_upstream": [
+          0.1343305995879157,
+          21.477249370579283,
+          0.5032204460457032,
+          0.19463792701098245
+        ],
+        "corrected_frames": [
+          0.12517596769929232,
+          22.166156397454255,
+          0.5944912982841937,
+          0.15988025275872253
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 604,
+      "final_seam_pixels": 664,
+      "initial_standard_rmse": 0.08713000010223146,
+      "final_standard_rmse": 0.0864280115343008,
+      "warning": true,
+      "initial_frontend_ssim_delta": 0.0679061185935349,
+      "precision_diagnostic": {
+        "pair": 19,
+        "matches": 103,
+        "inliers_single": 13,
+        "inliers_double": 13,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.127032369829859,
+          21.611089761445943,
+          0.5538878679538008,
+          0.1752627592352061
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    },
+    {
+      "pair": 20,
+      "vlfeat": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.09198312617845045,
+          26.926220724659927,
+          0.7436700273085779,
+          0.22414023645944148
+        ],
+        "literal_upstream": [
+          0.09066436011507822,
+          26.924734159270752,
+          0.7463957834086171,
+          0.21460346770458105
+        ],
+        "corrected_frames": [
+          0.08212243143571811,
+          27.56271352492469,
+          0.7727118658707812,
+          0.1957677469584436
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "matlab": {
+        "names": [
+          "mean_rgb_l2",
+          "patch_psnr",
+          "patch_ssim",
+          "zncc_distance"
+        ],
+        "initial": [
+          0.08220205751631006,
+          28.128885695333963,
+          0.7594959185138501,
+          0.244315911515616
+        ],
+        "literal_upstream": [
+          0.08270678383957934,
+          27.923152291406545,
+          0.7585075046524918,
+          0.2397406740911478
+        ],
+        "corrected_frames": [
+          0.0760420716779006,
+          28.59565324295656,
+          0.7826207454458578,
+          0.2217840164627656
+        ],
+        "note": "Upstream seamBlending metrics are local consistency proxies on each output seam, not full-panorama ground-truth quality. Its first score is mean RGB L2, not standard RMSE."
+      },
+      "initial_seam_pixels": 713,
+      "final_seam_pixels": 726,
+      "initial_standard_rmse": 0.07432338116438778,
+      "final_standard_rmse": 0.06650993592935704,
+      "warning": true,
+      "initial_frontend_ssim_delta": -0.015825891205272224,
+      "precision_diagnostic": {
+        "pair": 20,
+        "matches": 363,
+        "inliers_single": 52,
+        "inliers_double": 52,
+        "historical_H_error": 0,
+        "single_double_H_error": 0,
+        "same_inliers": 1,
+        "double_initial_metrics": [
+          0.09198312617845045,
+          26.926220724659927,
+          0.7436700273085779,
+          0.22414023645944148
+        ]
+      },
+      "original_coordinate_dtype": "float64"
+    }
+  ],
+  "precision_pairs_checked": 20,
+  "ransac_warning_pairs": [
+    1,
+    3,
+    6,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20
+  ],
+  "frontend_sensitive_pairs_ranked": [
+    18,
+    8,
+    4,
+    12,
+    19,
+    5,
+    6,
+    14,
+    13,
+    2,
+    15,
+    1,
+    9,
+    3,
+    10,
+    20,
+    17,
+    16,
+    7,
+    11
+  ],
+  "literal_assembly_metric_mean": [
+    0.11241871086480996,
+    25.653015768010427,
+    0.6693276059411623,
+    0.15017098065234852
+  ],
+  "budget_diagnostic": {
+    "changed_pairs": [
+      1,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      19
+    ],
+    "initial_mean_metrics": [
+      0.10825777874309576,
+      25.896949225437073,
+      0.6740714413829655,
+      0.14788206159342
+    ],
+    "note": "20000 trials; fixed seed and threshold. Diagnostic only; does not replace the reference."
+  }
+}

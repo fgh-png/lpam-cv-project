@@ -1,0 +1,8 @@
+{
+  "pair": 20,
+  "region": 2,
+  "same_current_state_ssim": 0.75521218779003962,
+  "original_size_fallback_ssim": 0.76750357985595441,
+  "expanded_candidate_ssim": 0.76691251958488882,
+  "interpretation": "Candidate vs current and candidate vs fallback are different tests. No policy is changed by this diagnostic."
+}

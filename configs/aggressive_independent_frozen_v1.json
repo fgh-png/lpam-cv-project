@@ -1,0 +1,62 @@
+{
+  "frozen_before_independent_outputs": true,
+  "input_sources": [
+    "001",
+    "005",
+    "009",
+    "011",
+    "013"
+  ],
+  "algorithm_config": {
+    "scope": "Development diagnostic experiment; no held-out claims",
+    "groups": [
+      "fixed16",
+      "fixed32",
+      "fixed64",
+      "best0",
+      "best32",
+      "best64"
+    ],
+    "best32_margins": [
+      0,
+      8,
+      16,
+      32
+    ],
+    "best64_margins": [
+      0,
+      8,
+      16,
+      32,
+      64
+    ],
+    "selection": "Sequential greedy maximum of full panorama own-seam SSIM over no change, original-size correction and all valid expansion candidates; not a global optimum or visual-quality oracle.",
+    "disabled": [
+      "risk trigger",
+      "hard previous-support protection",
+      "core SSIM acceptance",
+      "fold/gradient acceptance"
+    ],
+    "retained": [
+      "finite values",
+      "expanded support wholly inside initial valid overlap",
+      "expanded cut perimeter labels",
+      "zero displacement on target-owned expanded perimeter"
+    ],
+    "taper": "Same ownership-aware taper as previous experiments for positive margins; original LPAM sigmoid only at margin 0",
+    "tie": "Original-size candidate accepted on equality within 1e-12, expanded candidates require strict improvement greater than 1e-12; ascending margins favor smaller supports on ties",
+    "comparability": "fixed16 checked against previous fixed expansion; best0 checked against previous gate-only group; both require image/mask and four-metric parity"
+  },
+  "code_sha256": {
+    "configs/aggressive_expansion_v1.json": "76084d1ae869fd02c7d0f42e65cf79732aba3f0b60e58fb15f74467f856717ac",
+    "matlab/aggressive_expansion_lpam.m": "063a2efe65081055439a0b067dca3ac9c26409d322c53da4cbe8402a4de3721e",
+    "matlab/realign_context_boundary.m": "37b99072289d127cf068495f866960f4b7e181c25b2b58d298b07c82497c1398",
+    "matlab/panorama_seam_ssim_fast.m": "4b00a47846afe8958de05e95f79a10955b62057e7f819ce792eb670fe7b9e80e"
+  },
+  "primary_comparisons": [
+    "best64 vs original LPAM",
+    "best64 vs best0",
+    "best64 vs fixed16"
+  ],
+  "note": "Five previously untested input pairs from the public Parallax benchmark, not a new dataset or a full paper benchmark. No tuning or scene replacement based on results."
+}

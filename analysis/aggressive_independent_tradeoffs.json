@@ -1,0 +1,58 @@
+{
+  "reference_geometry_parity_passed": true,
+  "lpam_fixed_original_seam_ssim": 0.8409744153502045,
+  "lpam_mean_fold_fraction": 0.0009134800223644908,
+  "pairs": [
+    {
+      "source": "001",
+      "own_ssim_delta_vs_lpam": 0.0046487451958394654,
+      "own_ssim_delta_vs_best0": 0.004648745195839021,
+      "fixed_ssim_delta_vs_lpam": 0.0006259094306527713,
+      "lpam_fold_fraction": 0.0003680699332873246,
+      "best64_fold_fraction": 0.00026241143614030263,
+      "added_coverage_pixels": 0,
+      "lost_coverage_pixels": 0
+    },
+    {
+      "source": "005",
+      "own_ssim_delta_vs_lpam": 0.009907543254652373,
+      "own_ssim_delta_vs_best0": 0.00536683553608952,
+      "fixed_ssim_delta_vs_lpam": -0.018286546353540434,
+      "lpam_fold_fraction": 0.0028038405777279316,
+      "best64_fold_fraction": 6.932505130053797e-06,
+      "added_coverage_pixels": 0,
+      "lost_coverage_pixels": 0
+    },
+    {
+      "source": "009",
+      "own_ssim_delta_vs_lpam": 0.01313436674430446,
+      "own_ssim_delta_vs_best0": 0.013134366744304904,
+      "fixed_ssim_delta_vs_lpam": -0.0010499251108240237,
+      "lpam_fold_fraction": 0.0008532763419166022,
+      "best64_fold_fraction": 0.0008490176786111023,
+      "added_coverage_pixels": 0,
+      "lost_coverage_pixels": 0
+    },
+    {
+      "source": "011",
+      "own_ssim_delta_vs_lpam": 0.02978737584907276,
+      "own_ssim_delta_vs_best0": 0.0,
+      "fixed_ssim_delta_vs_lpam": -0.029582664389760205,
+      "lpam_fold_fraction": 3.5326165174681346e-05,
+      "best64_fold_fraction": 0,
+      "added_coverage_pixels": 0,
+      "lost_coverage_pixels": 0
+    },
+    {
+      "source": "013",
+      "own_ssim_delta_vs_lpam": 0.011339021697056806,
+      "own_ssim_delta_vs_best0": 0.011339021697057694,
+      "fixed_ssim_delta_vs_lpam": 0.014376459424696564,
+      "lpam_fold_fraction": 0.0005068870937159142,
+      "best64_fold_fraction": 0.0005063879907274732,
+      "added_coverage_pixels": 84,
+      "lost_coverage_pixels": 0
+    }
+  ],
+  "best64_mean_fold_fraction": 0.00032494992212178637
+}

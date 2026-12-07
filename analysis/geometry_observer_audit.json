@@ -1,0 +1,92 @@
+[
+  {
+    "pair": 4,
+    "mode": "best0",
+    "geometry": {
+      "map_fold_fraction": 0,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 651972
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 4,
+    "mode": "fixed64",
+    "geometry": {
+      "map_fold_fraction": 6.8836389669034632E-5,
+      "map_displacement_p95": 0.16498756408691406,
+      "evaluated_pixels": 653724
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 4,
+    "mode": "best64",
+    "geometry": {
+      "map_fold_fraction": 6.9847777398170289E-5,
+      "map_displacement_p95": 0.19728964494702719,
+      "evaluated_pixels": 658575
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 20,
+    "mode": "best0",
+    "geometry": {
+      "map_fold_fraction": 0.0002017247465832871,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 79316
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 20,
+    "mode": "fixed64",
+    "geometry": {
+      "map_fold_fraction": 0.0058873002523128683,
+      "map_displacement_p95": 18.265757668751636,
+      "evaluated_pixels": 76096
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 20,
+    "mode": "best64",
+    "geometry": {
+      "map_fold_fraction": 0.0058755639492183405,
+      "map_displacement_p95": 18.250416215821417,
+      "evaluated_pixels": 76248
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 6,
+    "mode": "best0",
+    "geometry": {
+      "map_fold_fraction": 9.7047923477712345E-5,
+      "map_displacement_p95": 0,
+      "evaluated_pixels": 659468
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 6,
+    "mode": "fixed64",
+    "geometry": {
+      "map_fold_fraction": 0.00017318858413774873,
+      "map_displacement_p95": 0.39152242913416713,
+      "evaluated_pixels": 658242
+    },
+    "parity_passed": true
+  },
+  {
+    "pair": 6,
+    "mode": "best64",
+    "geometry": {
+      "map_fold_fraction": 0.00017483873027553063,
+      "map_displacement_p95": 0.36926078796386719,
+      "evaluated_pixels": 657749
+    },
+    "parity_passed": true
+  }
+]

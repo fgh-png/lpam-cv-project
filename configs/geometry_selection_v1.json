@@ -1,0 +1,14 @@
+{
+  "scope": "Development only; previous independent pairs excluded from tuning",
+  "margins": [0, 8, 16, 32, 64],
+  "pilot_ids": [4, 6, 20],
+  "pilot_weights": [0, 0.05, 0.2, 0.5],
+  "domain_margin": 64,
+  "singular_floor": 0.000001,
+  "determinant_epsilon": 0.001,
+  "scale_limit": 2,
+  "scale_cost_cap": 4,
+  "topology_cost": 2,
+  "selection": "SSIM gain minus lambda times mean positive per-pixel geometry-cost increase on fixed initial-valid source-A ROI",
+  "pilot_acceptance": {"pair20_scale_reduction": 0.5, "retained_pilot_ssim_gain": 0.8, "minimum_expanded_regions": 1}
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "Freeze after pilot/refinement, before full20 outputs; all20 are development data",
+  "selected_weight": 0.1,
+  "weights": [
+    0,
+    0.1
+  ],
+  "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "selection_summary_sha256": "bf33aa77d92bb62aede80702b1e521b9a22f63d2a32b4649eaa9e4673393b82d",
+  "code_sha256": {
+    "matlab/geometry_selection_lpam.m": "73cddca5680d40c23424f2e459a43c5cab5e61bf2540db16714699b830ef24b6",
+    "matlab/geometry_map_diagnostics.m": "da352b546e3c1aae7acd1bb8bf1891fda93080ba712386f3d9c5fb5f9ee50e78",
+    "configs/geometry_selection_v1.json": "b7ffefc254192556d3abb48443fb0316a9f51ac84137ce8a26d7271053523592",
+    "matlab/realign_context_boundary.m": "37b99072289d127cf068495f866960f4b7e181c25b2b58d298b07c82497c1398",
+    "matlab/panorama_seam_ssim_fast.m": "4b00a47846afe8958de05e95f79a10955b62057e7f819ce792eb670fe7b9e80e"
+  }
+}

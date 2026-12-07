@@ -1,0 +1,16 @@
+{
+  "scope": "Full20 development factorial study; all cases previously inspected",
+  "lambda": 0.1,
+  "groups": [
+    {"label":"legacy", "penalty_mode":"legacy", "hidden_weight":1, "exposure_cost":false, "selected_topology_cost":2},
+    {"label":"visible", "penalty_mode":"weighted", "hidden_weight":0.1, "exposure_cost":true, "selected_topology_cost":2},
+    {"label":"topology", "penalty_mode":"weighted", "hidden_weight":1, "exposure_cost":false, "selected_topology_cost":10},
+    {"label":"combined", "penalty_mode":"weighted", "hidden_weight":0.1, "exposure_cost":true, "selected_topology_cost":10}
+  ],
+  "changes": "Visibility factor weights pixels visible before or after the candidate, and charges newly exposed existing risk; topology factor raises its cost from2 to10. Fixed ROI denominator, no hard previous-rectangle protection. No flow/taper/score changes.",
+  "first_checks": [9,20],
+  "full_ids": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+  "selection_rule": "Development-only: maximize mean SSIM among modes meeting predeclared geometry/quality conditions; if none qualifies report no selected final method, retain all ablations.",
+  "conditions": {"max_mean_ssim_loss_vs_legacy":0.001,"max_pair9_ssim_loss_vs_legacy":0.001,"pair9_extra_negative_pixels_vs_seamonly":2,"pair20_scale_reduction_vs_seamonly":0.5,"min_expansion_fraction_vs_legacy":0.5},
+  "validation": "Acquire fresh input-only reviewed public pairs and freeze before any new validation outputs; no tuning on validation. If no mode qualifies, validation remains a comparative feasibility test rather than validation of a successful proposed method."
+}

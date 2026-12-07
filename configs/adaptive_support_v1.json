@@ -1,0 +1,14 @@
+{
+  "status": "Development configuration; not frozen for independent evaluation",
+  "quality_window": 21,
+  "candidate_margins_pixels": [8,16,32],
+  "fixed_margin_pixels": 16,
+  "trigger_gradient_p95": 0.5,
+  "trigger_fold_fraction": 0.01,
+  "core_ssim_tolerance": 0.0001,
+  "acceptance": "Smallest candidate with fixed-core SSIM no worse than original correction (within tolerance), fixed-core fold fraction no greater, and transition gradient p95 no greater than original-box p95.",
+  "support_validity": "Expanded support must lie wholly within the initial valid overlap; otherwise skip candidate.",
+  "fallback": "Keep original LPAM local correction when no candidate passes; never cherry-pick dataset outputs.",
+  "order": "Original connected-component order; expanded cuts use current boundary labels. Log overlaps with preceding supports.",
+  "scope": "Expanded region is both flow-estimation and write-back support; original defect core and evaluation points remain fixed. Owned outer boundary receives zero-displacement taper."
+}

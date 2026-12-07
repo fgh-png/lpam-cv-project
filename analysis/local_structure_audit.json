@@ -1,0 +1,734 @@
+{
+  "scope": "Five frozen independent pairs and previously identified development failure pair 20.",
+  "domains": {
+    "initial_domain": "union of committed supports, intersect initial source-A validity eroded one pixel",
+    "common_domain": "initial_domain intersect all four final A masks, then erode common A one pixel"
+  },
+  "thresholds": "diagnostic only: determinant <=0; also report determinant <-1e-3 and abs(determinant)<=1e-3 separately; singular value >2 or <0.5; anisotropy >2",
+  "limitations": "Backward coordinate maps describe deformation relative to initial aligned source A. No geometric ground truth, perceptual score or duplicate-edge count. Shared domains exclude changes in source ownership; initial domain includes potentially hidden warps. Percentages refer to support pixels, not the entire panorama.",
+  "cases": [
+    {
+      "case": "independent_1",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 20187,
+            "fold_fraction": 0.011294397384455342,
+            "negative_determinant_fraction": 0.01069995541685243,
+            "near_singular_fraction": 0.0006439787982364889,
+            "severe_scale_fraction": 0.16069747857532074,
+            "anisotropy_over2_fraction": 0.178431663942141,
+            "displacement_p95": 13.90871524810791
+          },
+          "common_domain": {
+            "pixels": 10413,
+            "fold_fraction": 0.006626332469029098,
+            "negative_determinant_fraction": 0.006626332469029098,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.10112359550561797,
+            "anisotropy_over2_fraction": 0.10919043503313167,
+            "displacement_p95": 7.948719024658203
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 20187,
+            "fold_fraction": 0.011294397384455342,
+            "negative_determinant_fraction": 0.01069995541685243,
+            "near_singular_fraction": 0.0006439787982364889,
+            "severe_scale_fraction": 0.16069747857532074,
+            "anisotropy_over2_fraction": 0.178431663942141,
+            "displacement_p95": 13.90871524810791
+          },
+          "common_domain": {
+            "pixels": 10413,
+            "fold_fraction": 0.006626332469029098,
+            "negative_determinant_fraction": 0.006626332469029098,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.10112359550561797,
+            "anisotropy_over2_fraction": 0.10919043503313167,
+            "displacement_p95": 7.948719024658203
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 20187,
+            "fold_fraction": 0.009461534651013029,
+            "negative_determinant_fraction": 0.008520334868975084,
+            "near_singular_fraction": 0.0009411997820379452,
+            "severe_scale_fraction": 0.14187348293456184,
+            "anisotropy_over2_fraction": 0.1506415019567048,
+            "displacement_p95": 14.277310371398926
+          },
+          "common_domain": {
+            "pixels": 10413,
+            "fold_fraction": 0.006050129645635264,
+            "negative_determinant_fraction": 0.006050129645635264,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0693364064150581,
+            "anisotropy_over2_fraction": 0.07461826562950158,
+            "displacement_p95": 6.56020975112915
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 20187,
+            "fold_fraction": 0.009461534651013029,
+            "negative_determinant_fraction": 0.008520334868975084,
+            "near_singular_fraction": 0.0009411997820379452,
+            "severe_scale_fraction": 0.14187348293456184,
+            "anisotropy_over2_fraction": 0.1506415019567048,
+            "displacement_p95": 14.277310371398926
+          },
+          "common_domain": {
+            "pixels": 10413,
+            "fold_fraction": 0.006050129645635264,
+            "negative_determinant_fraction": 0.006050129645635264,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0693364064150581,
+            "anisotropy_over2_fraction": 0.07461826562950158,
+            "displacement_p95": 6.56020975112915
+          }
+        }
+      },
+      "parity_passed": true,
+      "largest_visible_best64_fold_component_pixels": 25,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            86,
+            717,
+            286,
+            879
+          ],
+          "path": "assets\\local_structure\\independent_1_region1.png"
+        },
+        {
+          "label": "region2",
+          "bounds_xyxy": [
+            130,
+            411,
+            330,
+            744
+          ],
+          "path": "assets\\local_structure\\independent_1_region2.png"
+        },
+        {
+          "label": "largest-fold",
+          "bounds_xyxy": [
+            131,
+            534,
+            331,
+            694
+          ],
+          "path": "assets\\local_structure\\independent_1_largest-fold.png"
+        }
+      ]
+    },
+    {
+      "case": "independent_2",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 57730,
+            "fold_fraction": 0.018725099601593624,
+            "negative_determinant_fraction": 0.014342629482071713,
+            "near_singular_fraction": 0.004417114152087303,
+            "severe_scale_fraction": 0.051342456261908885,
+            "anisotropy_over2_fraction": 0.05901610947514291,
+            "displacement_p95": 14.688894271850586
+          },
+          "common_domain": {
+            "pixels": 23861,
+            "fold_fraction": 0.02300825615020326,
+            "negative_determinant_fraction": 0.012908092703574871,
+            "near_singular_fraction": 0.010183982230417837,
+            "severe_scale_fraction": 0.05351829344956205,
+            "anisotropy_over2_fraction": 0.06064289007166506,
+            "displacement_p95": 13.940423011779785
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 57730,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          },
+          "common_domain": {
+            "pixels": 23861,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 57730,
+            "fold_fraction": 0.010098735492811364,
+            "negative_determinant_fraction": 0.0059414515849644895,
+            "near_singular_fraction": 0.004624978347479647,
+            "severe_scale_fraction": 0.05040706738264334,
+            "anisotropy_over2_fraction": 0.06298285120388013,
+            "displacement_p95": 31.81031036376953
+          },
+          "common_domain": {
+            "pixels": 23861,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.016596119190310548,
+            "anisotropy_over2_fraction": 0.021206152298730144,
+            "displacement_p95": 5.351380348205566
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 57730,
+            "fold_fraction": 0.07531612679715918,
+            "negative_determinant_fraction": 0.016992897973324095,
+            "near_singular_fraction": 0.060540446908020094,
+            "severe_scale_fraction": 0.1335700675558635,
+            "anisotropy_over2_fraction": 0.15988221028927768,
+            "displacement_p95": 49.54058837890625
+          },
+          "common_domain": {
+            "pixels": 23861,
+            "fold_fraction": 8.381878378944722e-05,
+            "negative_determinant_fraction": 8.381878378944722e-05,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.026863920204517833,
+            "anisotropy_over2_fraction": 0.03734126817819874,
+            "displacement_p95": 23.831642150878906
+          }
+        }
+      },
+      "parity_passed": true,
+      "largest_visible_best64_fold_component_pixels": 3,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            13,
+            402,
+            219,
+            707
+          ],
+          "path": "assets\\local_structure\\independent_2_region1.png"
+        },
+        {
+          "label": "region2",
+          "bounds_xyxy": [
+            482,
+            135,
+            682,
+            295
+          ],
+          "path": "assets\\local_structure\\independent_2_region2.png"
+        },
+        {
+          "label": "largest-fold",
+          "bounds_xyxy": [
+            412,
+            156,
+            612,
+            316
+          ],
+          "path": "assets\\local_structure\\independent_2_largest-fold.png"
+        }
+      ]
+    },
+    {
+      "case": "independent_3",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 39253,
+            "fold_fraction": 0.013069064784857209,
+            "negative_determinant_fraction": 0.013043589025042672,
+            "near_singular_fraction": 2.547575981453647e-05,
+            "severe_scale_fraction": 0.06040302652026597,
+            "anisotropy_over2_fraction": 0.06526889664484244,
+            "displacement_p95": 6.638197898864746
+          },
+          "common_domain": {
+            "pixels": 22924,
+            "fold_fraction": 0.01766707380910836,
+            "negative_determinant_fraction": 0.017623451404641423,
+            "near_singular_fraction": 4.362240446693422e-05,
+            "severe_scale_fraction": 0.041135927412318966,
+            "anisotropy_over2_fraction": 0.044756586983074505,
+            "displacement_p95": 5.789888858795166
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 39253,
+            "fold_fraction": 0.013069064784857209,
+            "negative_determinant_fraction": 0.013043589025042672,
+            "near_singular_fraction": 2.547575981453647e-05,
+            "severe_scale_fraction": 0.06040302652026597,
+            "anisotropy_over2_fraction": 0.06526889664484244,
+            "displacement_p95": 6.638197898864746
+          },
+          "common_domain": {
+            "pixels": 22924,
+            "fold_fraction": 0.01766707380910836,
+            "negative_determinant_fraction": 0.017623451404641423,
+            "near_singular_fraction": 4.362240446693422e-05,
+            "severe_scale_fraction": 0.041135927412318966,
+            "anisotropy_over2_fraction": 0.044756586983074505,
+            "displacement_p95": 5.789888858795166
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 39253,
+            "fold_fraction": 0.013502152701704328,
+            "negative_determinant_fraction": 0.013476676941889792,
+            "near_singular_fraction": 2.547575981453647e-05,
+            "severe_scale_fraction": 0.048505846686877435,
+            "anisotropy_over2_fraction": 0.05431431992459175,
+            "displacement_p95": 6.882068634033203
+          },
+          "common_domain": {
+            "pixels": 22924,
+            "fold_fraction": 0.01766707380910836,
+            "negative_determinant_fraction": 0.017623451404641423,
+            "near_singular_fraction": 4.362240446693422e-05,
+            "severe_scale_fraction": 0.03764613505496423,
+            "anisotropy_over2_fraction": 0.0410486826033851,
+            "displacement_p95": 5.578277587890625
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 39253,
+            "fold_fraction": 0.013502152701704328,
+            "negative_determinant_fraction": 0.013476676941889792,
+            "near_singular_fraction": 2.547575981453647e-05,
+            "severe_scale_fraction": 0.048505846686877435,
+            "anisotropy_over2_fraction": 0.05431431992459175,
+            "displacement_p95": 6.882068634033203
+          },
+          "common_domain": {
+            "pixels": 22924,
+            "fold_fraction": 0.01766707380910836,
+            "negative_determinant_fraction": 0.017623451404641423,
+            "near_singular_fraction": 4.362240446693422e-05,
+            "severe_scale_fraction": 0.03764613505496423,
+            "anisotropy_over2_fraction": 0.0410486826033851,
+            "displacement_p95": 5.578277587890625
+          }
+        }
+      },
+      "parity_passed": true,
+      "largest_visible_best64_fold_component_pixels": 387,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            617,
+            222,
+            1003,
+            382
+          ],
+          "path": "assets\\local_structure\\independent_3_region1.png"
+        },
+        {
+          "label": "region2",
+          "bounds_xyxy": [
+            882,
+            291,
+            1082,
+            524
+          ],
+          "path": "assets\\local_structure\\independent_3_region2.png"
+        },
+        {
+          "label": "region3",
+          "bounds_xyxy": [
+            917,
+            449,
+            1117,
+            676
+          ],
+          "path": "assets\\local_structure\\independent_3_region3.png"
+        },
+        {
+          "label": "largest-fold",
+          "bounds_xyxy": [
+            918,
+            487,
+            1118,
+            676
+          ],
+          "path": "assets\\local_structure\\independent_3_largest-fold.png"
+        }
+      ]
+    },
+    {
+      "case": "independent_4",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 20722,
+            "fold_fraction": 0.02166779268410385,
+            "negative_determinant_fraction": 0.01066499372647428,
+            "near_singular_fraction": 0.016455940546279316,
+            "severe_scale_fraction": 0.10201717980889875,
+            "anisotropy_over2_fraction": 0.11649454685841135,
+            "displacement_p95": 9.181825637817383
+          },
+          "common_domain": {
+            "pixels": 9073,
+            "fold_fraction": 0.0014328226606414637,
+            "negative_determinant_fraction": 0.0014328226606414637,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.012785186818031521,
+            "anisotropy_over2_fraction": 0.02105147139865535,
+            "displacement_p95": 4.762599945068359
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 20722,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          },
+          "common_domain": {
+            "pixels": 9073,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 20722,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          },
+          "common_domain": {
+            "pixels": 9073,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 20722,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          },
+          "common_domain": {
+            "pixels": 9073,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.0,
+            "anisotropy_over2_fraction": 0.0,
+            "displacement_p95": 0.0
+          }
+        }
+      },
+      "parity_passed": true,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            1095,
+            465,
+            1295,
+            826
+          ],
+          "path": "assets\\local_structure\\independent_4_region1.png"
+        }
+      ]
+    },
+    {
+      "case": "independent_5",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 58929,
+            "fold_fraction": 0.02564102564102564,
+            "negative_determinant_fraction": 0.010181744132769944,
+            "near_singular_fraction": 0.02138166267881688,
+            "severe_scale_fraction": 0.059648051044477256,
+            "anisotropy_over2_fraction": 0.06825162483666786,
+            "displacement_p95": 17.868263244628906
+          },
+          "common_domain": {
+            "pixels": 30997,
+            "fold_fraction": 0.00842016969384134,
+            "negative_determinant_fraction": 0.006194147820756848,
+            "near_singular_fraction": 0.003064812723811982,
+            "severe_scale_fraction": 0.027067135529244765,
+            "anisotropy_over2_fraction": 0.03180952995451173,
+            "displacement_p95": 15.957059860229492
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 58929,
+            "fold_fraction": 0.02564102564102564,
+            "negative_determinant_fraction": 0.010181744132769944,
+            "near_singular_fraction": 0.02138166267881688,
+            "severe_scale_fraction": 0.059648051044477256,
+            "anisotropy_over2_fraction": 0.06825162483666786,
+            "displacement_p95": 17.868263244628906
+          },
+          "common_domain": {
+            "pixels": 30997,
+            "fold_fraction": 0.00842016969384134,
+            "negative_determinant_fraction": 0.006194147820756848,
+            "near_singular_fraction": 0.003064812723811982,
+            "severe_scale_fraction": 0.027067135529244765,
+            "anisotropy_over2_fraction": 0.03180952995451173,
+            "displacement_p95": 15.957059860229492
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 58929,
+            "fold_fraction": 0.02648950431875647,
+            "negative_determinant_fraction": 0.011030222810500772,
+            "near_singular_fraction": 0.02138166267881688,
+            "severe_scale_fraction": 0.06438256206621527,
+            "anisotropy_over2_fraction": 0.0758709633626907,
+            "displacement_p95": 17.868263244628906
+          },
+          "common_domain": {
+            "pixels": 30997,
+            "fold_fraction": 0.00842016969384134,
+            "negative_determinant_fraction": 0.006194147820756848,
+            "near_singular_fraction": 0.003064812723811982,
+            "severe_scale_fraction": 0.027034874342678324,
+            "anisotropy_over2_fraction": 0.03174500758137885,
+            "displacement_p95": 15.957059860229492
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 58929,
+            "fold_fraction": 0.030782806428074464,
+            "negative_determinant_fraction": 0.011047192384055389,
+            "near_singular_fraction": 0.025725873508798725,
+            "severe_scale_fraction": 0.07727943796772387,
+            "anisotropy_over2_fraction": 0.09032904003122401,
+            "displacement_p95": 17.868263244628906
+          },
+          "common_domain": {
+            "pixels": 30997,
+            "fold_fraction": 0.00842016969384134,
+            "negative_determinant_fraction": 0.006194147820756848,
+            "near_singular_fraction": 0.003064812723811982,
+            "severe_scale_fraction": 0.02716391908894409,
+            "anisotropy_over2_fraction": 0.03216440300674259,
+            "displacement_p95": 15.957059860229492
+          }
+        }
+      },
+      "parity_passed": true,
+      "largest_visible_best64_fold_component_pixels": 119,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            720,
+            428,
+            920,
+            597
+          ],
+          "path": "assets\\local_structure\\independent_5_region1.png"
+        },
+        {
+          "label": "region2",
+          "bounds_xyxy": [
+            800,
+            510,
+            1000,
+            670
+          ],
+          "path": "assets\\local_structure\\independent_5_region2.png"
+        },
+        {
+          "label": "region3",
+          "bounds_xyxy": [
+            909,
+            536,
+            1141,
+            797
+          ],
+          "path": "assets\\local_structure\\independent_5_region3.png"
+        },
+        {
+          "label": "largest-fold",
+          "bounds_xyxy": [
+            982,
+            637,
+            1182,
+            797
+          ],
+          "path": "assets\\local_structure\\independent_5_largest-fold.png"
+        }
+      ]
+    },
+    {
+      "case": "development_20",
+      "groups": {
+        "fixed0": {
+          "initial_domain": {
+            "pixels": 50631,
+            "fold_fraction": 0.011297426477849539,
+            "negative_determinant_fraction": 0.0006320238589006735,
+            "near_singular_fraction": 0.010665402618948865,
+            "severe_scale_fraction": 0.03296399439078825,
+            "anisotropy_over2_fraction": 0.04058778218877763,
+            "displacement_p95": 5.725203514099121
+          },
+          "common_domain": {
+            "pixels": 24066,
+            "fold_fraction": 0.0005401811684534198,
+            "negative_determinant_fraction": 0.0005401811684534198,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.005443364082107538,
+            "anisotropy_over2_fraction": 0.011052937754508435,
+            "displacement_p95": 0.21163809299468994
+          }
+        },
+        "best0": {
+          "initial_domain": {
+            "pixels": 50631,
+            "fold_fraction": 0.011297426477849539,
+            "negative_determinant_fraction": 0.0006320238589006735,
+            "near_singular_fraction": 0.010665402618948865,
+            "severe_scale_fraction": 0.03296399439078825,
+            "anisotropy_over2_fraction": 0.04058778218877763,
+            "displacement_p95": 5.725203514099121
+          },
+          "common_domain": {
+            "pixels": 24066,
+            "fold_fraction": 0.0005401811684534198,
+            "negative_determinant_fraction": 0.0005401811684534198,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.005443364082107538,
+            "anisotropy_over2_fraction": 0.011052937754508435,
+            "displacement_p95": 0.21163809299468994
+          }
+        },
+        "best32": {
+          "initial_domain": {
+            "pixels": 50631,
+            "fold_fraction": 0.012482471213288302,
+            "negative_determinant_fraction": 0.0035551342063162884,
+            "near_singular_fraction": 0.008927337006972014,
+            "severe_scale_fraction": 0.0454662163496672,
+            "anisotropy_over2_fraction": 0.05660563686279157,
+            "displacement_p95": 9.164629936218262
+          },
+          "common_domain": {
+            "pixels": 24066,
+            "fold_fraction": 0.0,
+            "negative_determinant_fraction": 0.0,
+            "near_singular_fraction": 0.0,
+            "severe_scale_fraction": 0.02480678135128397,
+            "anisotropy_over2_fraction": 0.02771544918141777,
+            "displacement_p95": 2.367710828781128
+          }
+        },
+        "best64": {
+          "initial_domain": {
+            "pixels": 50631,
+            "fold_fraction": 0.025577215539886632,
+            "negative_determinant_fraction": 0.024392170804447867,
+            "near_singular_fraction": 0.0011850447354387627,
+            "severe_scale_fraction": 0.13199423278228753,
+            "anisotropy_over2_fraction": 0.15988228555627976,
+            "displacement_p95": 26.008211135864258
+          },
+          "common_domain": {
+            "pixels": 24066,
+            "fold_fraction": 0.01844926452256295,
+            "negative_determinant_fraction": 0.018407712124989612,
+            "near_singular_fraction": 4.1552397573339984e-05,
+            "severe_scale_fraction": 0.10433807030665669,
+            "anisotropy_over2_fraction": 0.1175517327349788,
+            "displacement_p95": 26.119911193847656
+          }
+        }
+      },
+      "parity_passed": true,
+      "largest_visible_best64_fold_component_pixels": 206,
+      "crops": [
+        {
+          "label": "region1",
+          "bounds_xyxy": [
+            266,
+            192,
+            466,
+            439
+          ],
+          "path": "assets\\local_structure\\development_20_region1.png"
+        },
+        {
+          "label": "region2",
+          "bounds_xyxy": [
+            329,
+            125,
+            529,
+            285
+          ],
+          "path": "assets\\local_structure\\development_20_region2.png"
+        },
+        {
+          "label": "region3",
+          "bounds_xyxy": [
+            353,
+            66,
+            553,
+            226
+          ],
+          "path": "assets\\local_structure\\development_20_region3.png"
+        },
+        {
+          "label": "largest-fold",
+          "bounds_xyxy": [
+            302,
+            182,
+            502,
+            358
+          ],
+          "path": "assets\\local_structure\\development_20_largest-fold.png"
+        }
+      ]
+    }
+  ]
+}

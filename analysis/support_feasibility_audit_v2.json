@@ -1,0 +1,2902 @@
+[
+  {
+    "source": "015",
+    "region": 1,
+    "core": [
+      405,
+      500,
+      358,
+      398
+    ],
+    "core_pixels": 3936,
+    "core_outside_overlap": 82,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "015",
+    "region": 2,
+    "core": [
+      326,
+      396,
+      429,
+      517
+    ],
+    "core_pixels": 6319,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "015",
+    "region": 3,
+    "core": [
+      183,
+      205,
+      527,
+      548
+    ],
+    "core_pixels": 506,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "015",
+    "region": 4,
+    "core": [
+      4,
+      32,
+      612,
+      634
+    ],
+    "core_pixels": 667,
+    "core_outside_overlap": 92,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "017",
+    "region": 1,
+    "core": [
+      561,
+      624,
+      127,
+      158
+    ],
+    "core_pixels": 2048,
+    "core_outside_overlap": 711,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "017",
+    "region": 2,
+    "core": [
+      387,
+      540,
+      327,
+      464
+    ],
+    "core_pixels": 21252,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "019",
+    "region": 1,
+    "core": [
+      395,
+      664,
+      97,
+      254
+    ],
+    "core_pixels": 42660,
+    "core_outside_overlap": 2297,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "019",
+    "region": 2,
+    "core": [
+      277,
+      343,
+      292,
+      386
+    ],
+    "core_pixels": 6365,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "019",
+    "region": 3,
+    "core": [
+      215,
+      254,
+      396,
+      418
+    ],
+    "core_pixels": 920,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "019",
+    "region": 4,
+    "core": [
+      151,
+      220,
+      446,
+      519
+    ],
+    "core_pixels": 5180,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 1,
+    "core": [
+      17,
+      56,
+      433,
+      458
+    ],
+    "core_pixels": 1040,
+    "core_outside_overlap": 377,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 2,
+    "core": [
+      50,
+      128,
+      466,
+      567
+    ],
+    "core_pixels": 8058,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 2,
+    "valid_one_sided_trials": 13,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 3,
+    "core": [
+      1103,
+      1123,
+      503,
+      532
+    ],
+    "core_pixels": 630,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 11,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 4,
+    "core": [
+      1089,
+      1109,
+      608,
+      629
+    ],
+    "core_pixels": 462,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 1,
+    "valid_one_sided_trials": 13,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 5,
+    "core": [
+      1108,
+      1127,
+      818,
+      864
+    ],
+    "core_pixels": 940,
+    "core_outside_overlap": 132,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 6,
+    "core": [
+      1025,
+      1127,
+      1106,
+      1173
+    ],
+    "core_pixels": 7004,
+    "core_outside_overlap": 136,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 7,
+    "core": [
+      556,
+      624,
+      1155,
+      1179
+    ],
+    "core_pixels": 1725,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 1,
+    "valid_one_sided_trials": 13,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "021",
+    "region": 8,
+    "core": [
+      167,
+      230,
+      1172,
+      1204
+    ],
+    "core_pixels": 2112,
+    "core_outside_overlap": 231,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 0,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 1,
+    "core": [
+      57,
+      92,
+      107,
+      190
+    ],
+    "core_pixels": 3024,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 10,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 2,
+    "core": [
+      251,
+      357,
+      269,
+      320
+    ],
+    "core_pixels": 5564,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 3,
+    "core": [
+      194,
+      239,
+      271,
+      292
+    ],
+    "core_pixels": 1012,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 4,
+    "core": [
+      329,
+      350,
+      397,
+      428
+    ],
+    "core_pixels": 704,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 5,
+    "core": [
+      373,
+      412,
+      604,
+      681
+    ],
+    "core_pixels": 3120,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 6,
+    "core": [
+      445,
+      521,
+      678,
+      733
+    ],
+    "core_pixels": 4312,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 4,
+    "valid_one_sided_trials": 16,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": true
+      }
+    ]
+  },
+  {
+    "source": "023",
+    "region": 7,
+    "core": [
+      611,
+      690,
+      1087,
+      1174
+    ],
+    "core_pixels": 7040,
+    "core_outside_overlap": 0,
+    "valid_symmetric_trials": 0,
+    "valid_one_sided_trials": 10,
+    "trials": [
+      {
+        "margin": 8,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 8,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 8,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 16,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 3,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 16,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 32,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 32,
+        "direction": 5,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 1,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 2,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 3,
+        "valid": false
+      },
+      {
+        "margin": 64,
+        "direction": 4,
+        "valid": true
+      },
+      {
+        "margin": 64,
+        "direction": 5,
+        "valid": false
+      }
+    ]
+  }
+]

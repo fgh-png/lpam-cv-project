@@ -1,0 +1,68 @@
+{
+  "completed": 20,
+  "expected": 20,
+  "scope": "Development, inspected author 20 pairs. Partial means are not complete-dataset results.",
+  "groups": {
+    "original": {
+      "mean_metrics": [
+        0.0978486263996732,
+        26.40257996415894,
+        0.7204621472004705,
+        0.12483906243589207
+      ],
+      "fixed_initial_seam_ssim": 0.7306646521943854,
+      "expanded_regions": 0,
+      "regions": 54,
+      "own_seam_ssim_losses_vs_original": [],
+      "mean_seconds_including_diagnostics": 4.34063134
+    },
+    "fixed": {
+      "mean_metrics": [
+        0.09750195534410608,
+        26.46681751631892,
+        0.725103056805547,
+        0.11981993843245264
+      ],
+      "fixed_initial_seam_ssim": 0.7332373064715402,
+      "expanded_regions": 37,
+      "regions": 54,
+      "own_seam_ssim_losses_vs_original": [
+        1,
+        14
+      ],
+      "mean_seconds_including_diagnostics": 5.3810103499999995
+    },
+    "adaptive": {
+      "mean_metrics": [
+        0.09745154954709476,
+        26.422560541134857,
+        0.7207452677185846,
+        0.12430109814857049
+      ],
+      "fixed_initial_seam_ssim": 0.7316006453072682,
+      "expanded_regions": 5,
+      "regions": 54,
+      "own_seam_ssim_losses_vs_original": [
+        4,
+        20
+      ],
+      "mean_seconds_including_diagnostics": 5.881234535
+    },
+    "adaptive_no_geometry": {
+      "mean_metrics": [
+        0.09757383868233616,
+        26.425408506044352,
+        0.7215960825908679,
+        0.12431952038203278
+      ],
+      "fixed_initial_seam_ssim": 0.7329142458761411,
+      "expanded_regions": 16,
+      "regions": 54,
+      "own_seam_ssim_losses_vs_original": [
+        1,
+        20
+      ],
+      "mean_seconds_including_diagnostics": 5.258107104999999
+    }
+  }
+}

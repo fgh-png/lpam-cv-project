@@ -1,0 +1,17 @@
+{
+  "release": "course-main-v1",
+  "method": "visibility",
+  "protocol_group": "visible",
+  "lambda": 0.1,
+  "hidden_weight": 0.1,
+  "exposure_cost": true,
+  "topology_cost": 2,
+  "selection_reason": "Retain the prospectively designated primary visibility method for its seam/geometry tradeoff. This decision does not change the earlier result that no mode passed every strict development condition.",
+  "methods": ["lpam", "seam_only", "legacy", "visibility", "topology", "combined"],
+  "evaluation_window": 21,
+  "native_resolution": true,
+  "training_or_pretrained_weights": "Not applicable: classical SIFT Flow and graph cut",
+  "base_config": "configs/geometry_selection_v1.json",
+  "ablation_config": "configs/geometry_visibility_v2.json",
+  "limits": ["Published baseline table gap remains", "No perceptual or geometric ground truth", "Car duplication remains on fresh015", "Complete-overlap expansion gate blocks partially invalid cores"]
+}

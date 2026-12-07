@@ -1,0 +1,537 @@
+{
+  "name": "geometry_visibility_fresh_v2",
+  "expected": 5,
+  "completed": 5,
+  "failures": [],
+  "groups": {
+    "seam_only": {
+      "mean_metrics": [
+        0.05546464245007787,
+        36.358419023112745,
+        0.7816194337240827,
+        0.14181501550646897
+      ],
+      "mean_fixed_ssim": 0.7652141934585115,
+      "mean_common_negative": 0.009751719406949496,
+      "mean_common_scale": 0.08229502815929621,
+      "mean_initial_negative": 0.018949709513503818,
+      "mean_initial_scale": 0.15164496763499327,
+      "expanded_regions": 12,
+      "ssim_losses_vs_lpam": [],
+      "ssim_losses_vs_legacy": [],
+      "ssim_wins_vs_legacy": [
+        "015",
+        "019",
+        "021",
+        "023"
+      ]
+    },
+    "legacy": {
+      "mean_metrics": [
+        0.056814318410492524,
+        32.536978852745165,
+        0.7725722281502877,
+        0.1555288595251142
+      ],
+      "mean_fixed_ssim": 0.7608254213983383,
+      "mean_common_negative": 0.0045141870415316785,
+      "mean_common_scale": 0.036823995471255574,
+      "mean_initial_negative": 0.01149224663138041,
+      "mean_initial_scale": 0.07497552926924718,
+      "expanded_regions": 6,
+      "ssim_losses_vs_lpam": [],
+      "ssim_losses_vs_legacy": [],
+      "ssim_wins_vs_legacy": []
+    },
+    "visible": {
+      "mean_metrics": [
+        0.0560783681056652,
+        33.44149608589699,
+        0.7797279806711106,
+        0.14757321304990872
+      ],
+      "mean_fixed_ssim": 0.7648021672772433,
+      "mean_common_negative": 0.004465345095958777,
+      "mean_common_scale": 0.05026934999123943,
+      "mean_initial_negative": 0.015610379274505325,
+      "mean_initial_scale": 0.10972063955236495,
+      "expanded_regions": 12,
+      "ssim_losses_vs_lpam": [],
+      "ssim_losses_vs_legacy": [],
+      "ssim_wins_vs_legacy": [
+        "015",
+        "019",
+        "021",
+        "023"
+      ]
+    },
+    "topology": {
+      "mean_metrics": [
+        0.06122953415184176,
+        32.1051949532739,
+        0.7629893756771744,
+        0.16462603815763208
+      ],
+      "mean_fixed_ssim": 0.7574973198352746,
+      "mean_common_negative": 0.002350660493257992,
+      "mean_common_scale": 0.014071358707346576,
+      "mean_initial_negative": 0.005062243786172657,
+      "mean_initial_scale": 0.03408267999057494,
+      "expanded_regions": 4,
+      "ssim_losses_vs_lpam": [
+        "023"
+      ],
+      "ssim_losses_vs_legacy": [
+        "015",
+        "021",
+        "023"
+      ],
+      "ssim_wins_vs_legacy": []
+    },
+    "combined": {
+      "mean_metrics": [
+        0.0560783681056652,
+        33.44149608589699,
+        0.7797279806711106,
+        0.14757321304990872
+      ],
+      "mean_fixed_ssim": 0.7648021672772433,
+      "mean_common_negative": 0.004465345095958777,
+      "mean_common_scale": 0.05026934999123943,
+      "mean_initial_negative": 0.015610379274505325,
+      "mean_initial_scale": 0.10972063955236495,
+      "expanded_regions": 12,
+      "ssim_losses_vs_lpam": [],
+      "ssim_losses_vs_legacy": [],
+      "ssim_wins_vs_legacy": [
+        "015",
+        "019",
+        "021",
+        "023"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "source": "015",
+      "lpam_metrics": [
+        0.05098967996272393,
+        38.50551237387497,
+        0.7600487512541598,
+        0.20601711278339196
+      ],
+      "common_pixels": 19249,
+      "groups": {
+        "seam_only": {
+          "metrics": [
+            0.044512408173065156,
+            55.57337272893365,
+            0.7831110873697269,
+            0.17040658050905036
+          ],
+          "fixed_initial_seam_ssim": 0.78426752912896,
+          "expanded_regions": 2,
+          "common_negative": 0.017507402981973088,
+          "common_scale": 0.09392695724453218,
+          "initial_negative": 0.014040383903397602,
+          "initial_scale": 0.15079884942898641
+        },
+        "legacy": {
+          "metrics": [
+            0.04566728474264326,
+            37.98775127479842,
+            0.777678122257935,
+            0.19925832345983346
+          ],
+          "fixed_initial_seam_ssim": 0.7801642699103142,
+          "expanded_regions": 1,
+          "common_negative": 0.0007792612603252118,
+          "common_scale": 0.008208218608758897,
+          "initial_negative": 0.008202090393871216,
+          "initial_scale": 0.04009910859225928
+        },
+        "visible": {
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "fixed_initial_seam_ssim": 0.7836306317573779,
+          "expanded_regions": 2,
+          "common_negative": 0.0007792612603252118,
+          "common_scale": 0.008571873863577328,
+          "initial_negative": 0.011277874291572922,
+          "initial_scale": 0.06986016575057671
+        },
+        "topology": {
+          "metrics": [
+            0.047539598074842634,
+            37.11686388792569,
+            0.7723160940414916,
+            0.20055044666733773
+          ],
+          "fixed_initial_seam_ssim": 0.7739239171109376,
+          "expanded_regions": 1,
+          "common_negative": 0.0007792612603252118,
+          "common_scale": 0.008208218608758897,
+          "initial_negative": 0.003104263378235981,
+          "initial_scale": 0.029960413522057357
+        },
+        "combined": {
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "fixed_initial_seam_ssim": 0.7836306317573779,
+          "expanded_regions": 2,
+          "common_negative": 0.0007792612603252118,
+          "common_scale": 0.008571873863577328,
+          "initial_negative": 0.011277874291572922,
+          "initial_scale": 0.06986016575057671
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "source": "017",
+      "lpam_metrics": [
+        0.03252314257104813,
+        38.849949460030324,
+        0.8917493357278864,
+        0.11515239259576177
+      ],
+      "common_pixels": 20219,
+      "groups": {
+        "seam_only": {
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "fixed_initial_seam_ssim": 0.9005582223763181,
+          "expanded_regions": 1,
+          "common_negative": 0.007072555517087888,
+          "common_scale": 0.027053761313615907,
+          "initial_negative": 0.018311195445920303,
+          "initial_scale": 0.09364326375711575
+        },
+        "legacy": {
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "fixed_initial_seam_ssim": 0.9005582223763181,
+          "expanded_regions": 1,
+          "common_negative": 0.007072555517087888,
+          "common_scale": 0.027053761313615907,
+          "initial_negative": 0.018311195445920303,
+          "initial_scale": 0.09364326375711575
+        },
+        "visible": {
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "fixed_initial_seam_ssim": 0.9005582223763181,
+          "expanded_regions": 1,
+          "common_negative": 0.007072555517087888,
+          "common_scale": 0.027053761313615907,
+          "initial_negative": 0.018311195445920303,
+          "initial_scale": 0.09364326375711575
+        },
+        "topology": {
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "fixed_initial_seam_ssim": 0.9005582223763181,
+          "expanded_regions": 1,
+          "common_negative": 0.007072555517087888,
+          "common_scale": 0.027053761313615907,
+          "initial_negative": 0.018311195445920303,
+          "initial_scale": 0.09364326375711575
+        },
+        "combined": {
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "fixed_initial_seam_ssim": 0.9005582223763181,
+          "expanded_regions": 1,
+          "common_negative": 0.007072555517087888,
+          "common_scale": 0.027053761313615907,
+          "initial_negative": 0.018311195445920303,
+          "initial_scale": 0.09364326375711575
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "source": "019",
+      "lpam_metrics": [
+        0.11134722578986932,
+        23.080463003336973,
+        0.5305217020160881,
+        0.32167461458757207
+      ],
+      "common_pixels": 32899,
+      "groups": {
+        "seam_only": {
+          "metrics": [
+            0.1114462350095778,
+            23.84906853721728,
+            0.5565495991678799,
+            0.29236426745545935
+          ],
+          "fixed_initial_seam_ssim": 0.5375463948361175,
+          "expanded_regions": 3,
+          "common_negative": 0.006109608194777957,
+          "common_scale": 0.10203957567099303,
+          "initial_negative": 0.017745987550605666,
+          "initial_scale": 0.14595234666282625
+        },
+        "legacy": {
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "fixed_initial_seam_ssim": 0.532627944598594,
+          "expanded_regions": 0,
+          "common_negative": 0.001823763640232226,
+          "common_scale": 0.007173470318246755,
+          "initial_negative": 0.0023522634535067927,
+          "initial_scale": 0.02160241947098075
+        },
+        "visible": {
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "fixed_initial_seam_ssim": 0.5403174696414507,
+          "expanded_regions": 3,
+          "common_negative": 0.0014894069728563178,
+          "common_scale": 0.06203835982856622,
+          "initial_negative": 0.00896100363240683,
+          "initial_scale": 0.09877906325508456
+        },
+        "topology": {
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "fixed_initial_seam_ssim": 0.532627944598594,
+          "expanded_regions": 0,
+          "common_negative": 0.001823763640232226,
+          "common_scale": 0.007173470318246755,
+          "initial_negative": 0.0023522634535067927,
+          "initial_scale": 0.02160241947098075
+        },
+        "combined": {
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "fixed_initial_seam_ssim": 0.5403174696414507,
+          "expanded_regions": 3,
+          "common_negative": 0.0014894069728563178,
+          "common_scale": 0.06203835982856622,
+          "initial_negative": 0.00896100363240683,
+          "initial_scale": 0.09877906325508456
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "source": "021",
+      "lpam_metrics": [
+        0.06766589747251785,
+        30.852738846133988,
+        0.7990568725155754,
+        0.08396085527196614
+      ],
+      "common_pixels": 11093,
+      "groups": {
+        "seam_only": {
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "fixed_initial_seam_ssim": 0.7998061813627947,
+          "expanded_regions": 2,
+          "common_negative": 0.012891012350130713,
+          "common_scale": 0.14504642567384837,
+          "initial_negative": 0.03589181572664292,
+          "initial_scale": 0.256722376609652
+        },
+        "legacy": {
+          "metrics": [
+            0.04726089312767501,
+            32.0218609870548,
+            0.8363099876128145,
+            0.04526895431742192
+          ],
+          "fixed_initial_seam_ssim": 0.7919003888185863,
+          "expanded_regions": 1,
+          "common_negative": 0.01280086541061931,
+          "common_scale": 0.1332371765978545,
+          "initial_negative": 0.025871854084308584,
+          "initial_scale": 0.19883361384007203
+        },
+        "visible": {
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "fixed_initial_seam_ssim": 0.7998061813627947,
+          "expanded_regions": 2,
+          "common_negative": 0.012891012350130713,
+          "common_scale": 0.14504642567384837,
+          "initial_negative": 0.03589181572664292,
+          "initial_scale": 0.256722376609652
+        },
+        "topology": {
+          "metrics": [
+            0.06625314287715563,
+            30.94340416685254,
+            0.802113582821725,
+            0.07886899191201628
+          ],
+          "fixed_initial_seam_ssim": 0.7900780578577807,
+          "expanded_regions": 0,
+          "common_negative": 0.001983232669250879,
+          "common_scale": 0.02334805733345353,
+          "initial_negative": 0.0012916356804571608,
+          "initial_scale": 0.016634701945281615
+        },
+        "combined": {
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "fixed_initial_seam_ssim": 0.7998061813627947,
+          "expanded_regions": 2,
+          "common_negative": 0.012891012350130713,
+          "common_scale": 0.14504642567384837,
+          "initial_negative": 0.03589181572664292,
+          "initial_scale": 0.256722376609652
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "source": "023",
+      "lpam_metrics": [
+        0.05248619591178608,
+        29.698630839749672,
+        0.7965492524707328,
+        0.11798394978677322
+      ],
+      "common_pixels": 52916,
+      "groups": {
+        "seam_only": {
+          "metrics": [
+            0.051080145515572516,
+            29.917914506679686,
+            0.8125315857815048,
+            0.10364633037334485
+          ],
+          "fixed_initial_seam_ssim": 0.8038926395883675,
+          "expanded_regions": 4,
+          "common_negative": 0.0051780179907778365,
+          "common_scale": 0.04340842089349157,
+          "initial_negative": 0.008759164940952593,
+          "initial_scale": 0.11110800171638589
+        },
+        "legacy": {
+          "metrics": [
+            0.052362944141319846,
+            29.720117594063748,
+            0.8027907361480393,
+            0.10784410214544086
+          ],
+          "fixed_initial_seam_ssim": 0.7988762812878794,
+          "expanded_regions": 3,
+          "common_negative": 9.448937939375614e-05,
+          "common_scale": 0.008447350517801799,
+          "initial_negative": 0.0027238297792951623,
+          "initial_scale": 0.020699240685808102
+        },
+        "visible": {
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "fixed_initial_seam_ssim": 0.7996983312482748,
+          "expanded_regions": 4,
+          "common_negative": 9.448937939375614e-05,
+          "common_scale": 0.008636329276589312,
+          "initial_negative": 0.003610007275983657,
+          "initial_scale": 0.02959832838939572
+        },
+        "topology": {
+          "metrics": [
+            0.05357445976638602,
+            29.510542303782387,
+            0.7944349067900056,
+            0.11843783450593169
+          ],
+          "fixed_initial_seam_ssim": 0.7902984572327428,
+          "expanded_regions": 2,
+          "common_negative": 9.448937939375614e-05,
+          "common_scale": 0.004573285962657797,
+          "initial_negative": 0.00025186097274304585,
+          "initial_scale": 0.008572601257439227
+        },
+        "combined": {
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "fixed_initial_seam_ssim": 0.7996983312482748,
+          "expanded_regions": 4,
+          "common_negative": 9.448937939375614e-05,
+          "common_scale": 0.008636329276589312,
+          "initial_negative": 0.003610007275983657,
+          "initial_scale": 0.02959832838939572
+        }
+      }
+    }
+  ],
+  "lpam_mean_metrics": [
+    0.06300242834158906,
+    32.19745890462519,
+    0.7555851827968886,
+    0.16895778500509304
+  ]
+}

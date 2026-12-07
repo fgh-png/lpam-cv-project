@@ -1,0 +1,65 @@
+{
+  "scope": "All four fixed methods evaluated; no method chosen on fresh results",
+  "development_selected_mode": null,
+  "development_summary_sha256": "7f65b9049fa3176a2c14dddf60fcf071d3234e2149aad9e1e16cf4c7af7e360a",
+  "input_manifest_sha256": "daed7606266bf21d55c7bd0216db549fd7a792b360ed50d6c25f9141afa3e3e5",
+  "code_sha256": {
+    "matlab/geometry_visibility_lpam.m": "118148be3d36a0b86ae15ca1c1168cbff47c4663bb3f8f213bf9c08e4e63329c",
+    "matlab/geometry_selection_lpam.m": "73cddca5680d40c23424f2e459a43c5cab5e61bf2540db16714699b830ef24b6",
+    "matlab/geometry_map_diagnostics.m": "da352b546e3c1aae7acd1bb8bf1891fda93080ba712386f3d9c5fb5f9ee50e78",
+    "matlab/run_geometry_visibility_study.m": "a40589807607f86affb41a5350a0c579ff658714a4674abb87f1c9daba24eab5",
+    "matlab/run_visibility_fresh_validation.m": "d8a6c2cea1a027b5723c878f1ff68b3805f4ace7de716b6fa29258bab16f0726",
+    "matlab/run_baseline.m": "8438ecc16411ab46a5f8728680f56df2c55fdf99dfcf1558e2bc9a019f2e492e",
+    "matlab/realign_context_boundary.m": "37b99072289d127cf068495f866960f4b7e181c25b2b58d298b07c82497c1398",
+    "matlab/panorama_seam_ssim_fast.m": "4b00a47846afe8958de05e95f79a10955b62057e7f819ce792eb670fe7b9e80e",
+    "configs/geometry_selection_v1.json": "b7ffefc254192556d3abb48443fb0316a9f51ac84137ce8a26d7271053523592",
+    "configs/geometry_visibility_v2.json": "4719dafc418c2d0ff593d57d6bacf665046cde944839a73415516e405c7197aa",
+    "configs/visibility_fresh_protocol_v2.json": "08ddd1980681cdb6199df9061aa6d909f1a5722e790594069f1bf11b96a6c77b"
+  },
+  "code_files": [
+    {
+      "path": "matlab/geometry_visibility_lpam.m",
+      "sha256": "118148be3d36a0b86ae15ca1c1168cbff47c4663bb3f8f213bf9c08e4e63329c"
+    },
+    {
+      "path": "matlab/geometry_selection_lpam.m",
+      "sha256": "73cddca5680d40c23424f2e459a43c5cab5e61bf2540db16714699b830ef24b6"
+    },
+    {
+      "path": "matlab/geometry_map_diagnostics.m",
+      "sha256": "da352b546e3c1aae7acd1bb8bf1891fda93080ba712386f3d9c5fb5f9ee50e78"
+    },
+    {
+      "path": "matlab/run_geometry_visibility_study.m",
+      "sha256": "a40589807607f86affb41a5350a0c579ff658714a4674abb87f1c9daba24eab5"
+    },
+    {
+      "path": "matlab/run_visibility_fresh_validation.m",
+      "sha256": "d8a6c2cea1a027b5723c878f1ff68b3805f4ace7de716b6fa29258bab16f0726"
+    },
+    {
+      "path": "matlab/run_baseline.m",
+      "sha256": "8438ecc16411ab46a5f8728680f56df2c55fdf99dfcf1558e2bc9a019f2e492e"
+    },
+    {
+      "path": "matlab/realign_context_boundary.m",
+      "sha256": "37b99072289d127cf068495f866960f4b7e181c25b2b58d298b07c82497c1398"
+    },
+    {
+      "path": "matlab/panorama_seam_ssim_fast.m",
+      "sha256": "4b00a47846afe8958de05e95f79a10955b62057e7f819ce792eb670fe7b9e80e"
+    },
+    {
+      "path": "configs/geometry_selection_v1.json",
+      "sha256": "b7ffefc254192556d3abb48443fb0316a9f51ac84137ce8a26d7271053523592"
+    },
+    {
+      "path": "configs/geometry_visibility_v2.json",
+      "sha256": "4719dafc418c2d0ff593d57d6bacf665046cde944839a73415516e405c7197aa"
+    },
+    {
+      "path": "configs/visibility_fresh_protocol_v2.json",
+      "sha256": "08ddd1980681cdb6199df9061aa6d909f1a5722e790594069f1bf11b96a6c77b"
+    }
+  ]
+}

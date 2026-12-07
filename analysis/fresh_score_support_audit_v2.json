@@ -1,0 +1,662 @@
+[
+  {
+    "source": "015",
+    "mode": "lpam",
+    "official_metrics": [
+      0.050989679962723931,
+      38.505512373874971,
+      0.76004875125416,
+      0.20601711278339196
+    ],
+    "samples": 960,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.919551531473944,
+    "zero_error_windows_capped_100": 113,
+    "strict_samples": 713,
+    "strict_metrics": [
+      0.050733396710556489,
+      43.752320138614756,
+      0.77002051628594992,
+      0.27187736741769319
+    ]
+  },
+  {
+    "source": "015",
+    "mode": "legacy",
+    "official_metrics": [
+      0.045667284742643262,
+      37.98775127479842,
+      0.777678122257935,
+      0.19925832345983346
+    ],
+    "samples": 927,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.917846125341132,
+    "zero_error_windows_capped_100": 121,
+    "strict_samples": 692,
+    "strict_metrics": [
+      0.0453660251101498,
+      42.492616745836216,
+      0.78519257278714127,
+      0.26333833009019575
+    ]
+  },
+  {
+    "source": "015",
+    "mode": "visible",
+    "official_metrics": [
+      0.045225704910670191,
+      41.217185642881262,
+      0.78142037802211961,
+      0.19327216203261449
+    ],
+    "samples": 928,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91793465322330736,
+    "zero_error_windows_capped_100": 121,
+    "strict_samples": 693,
+    "strict_metrics": [
+      0.044775137917597845,
+      46.810669023051013,
+      0.79019300409830184,
+      0.25522976182022522
+    ]
+  },
+  {
+    "source": "015",
+    "mode": "topology",
+    "official_metrics": [
+      0.047539598074842634,
+      37.116863887925689,
+      0.7723160940414916,
+      0.20055044666733773
+    ],
+    "samples": 931,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91819909580153525,
+    "zero_error_windows_capped_100": 121,
+    "strict_samples": 696,
+    "strict_metrics": [
+      0.047872244579700955,
+      41.301789706953073,
+      0.77797690314400125,
+      0.2646984546299444
+    ]
+  },
+  {
+    "source": "015",
+    "mode": "combined",
+    "official_metrics": [
+      0.045225704910670191,
+      41.217185642881262,
+      0.78142037802211961,
+      0.19327216203261449
+    ],
+    "samples": 928,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91793465322330736,
+    "zero_error_windows_capped_100": 121,
+    "strict_samples": 693,
+    "strict_metrics": [
+      0.044775137917597845,
+      46.810669023051013,
+      0.79019300409830184,
+      0.25522976182022522
+    ]
+  },
+  {
+    "source": "015",
+    "mode": "seam_only",
+    "official_metrics": [
+      0.044512408173065156,
+      55.573372728933649,
+      0.7831110873697269,
+      0.17040658050905036
+    ],
+    "samples": 928,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91793465322330769,
+    "zero_error_windows_capped_100": 121,
+    "strict_samples": 693,
+    "strict_metrics": [
+      0.043819958447904539,
+      66.035115799178882,
+      0.792457042012558,
+      0.22461033952027198
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "lpam",
+    "official_metrics": [
+      0.03252314257104813,
+      38.849949460030324,
+      0.89174933572789228,
+      0.11515239259576177
+    ],
+    "samples": 1483,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.99448932191442552,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1461,
+    "strict_metrics": [
+      0.031757637297673509,
+      39.085862620666838,
+      0.89404645552344075,
+      0.11637462463645169
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "legacy",
+    "official_metrics": [
+      0.025745266232527379,
+      40.116844595986194,
+      0.90950300452131894,
+      0.10516770623690937
+    ],
+    "samples": 1425,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.9902947845804988,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1387,
+    "strict_metrics": [
+      0.0241265023456452,
+      40.590642091320987,
+      0.91648544627165329,
+      0.10720601750671858
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "visible",
+    "official_metrics": [
+      0.025745266232527379,
+      40.116844595986194,
+      0.90950300452131894,
+      0.10516770623690937
+    ],
+    "samples": 1425,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.9902947845804988,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1387,
+    "strict_metrics": [
+      0.0241265023456452,
+      40.590642091320987,
+      0.91648544627165329,
+      0.10720601750671858
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "topology",
+    "official_metrics": [
+      0.025745266232527379,
+      40.116844595986194,
+      0.90950300452131894,
+      0.10516770623690937
+    ],
+    "samples": 1425,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.9902947845804988,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1387,
+    "strict_metrics": [
+      0.0241265023456452,
+      40.590642091320987,
+      0.91648544627165329,
+      0.10720601750671858
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "combined",
+    "official_metrics": [
+      0.025745266232527379,
+      40.116844595986194,
+      0.90950300452131894,
+      0.10516770623690937
+    ],
+    "samples": 1425,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.9902947845804988,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1387,
+    "strict_metrics": [
+      0.0241265023456452,
+      40.590642091320987,
+      0.91648544627165329,
+      0.10720601750671858
+    ]
+  },
+  {
+    "source": "017",
+    "mode": "seam_only",
+    "official_metrics": [
+      0.025745266232527379,
+      40.116844595986194,
+      0.90950300452131894,
+      0.10516770623690937
+    ],
+    "samples": 1425,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.9902947845804988,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1387,
+    "strict_metrics": [
+      0.0241265023456452,
+      40.590642091320987,
+      0.91648544627165329,
+      0.10720601750671858
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "lpam",
+    "official_metrics": [
+      0.11134722578986932,
+      23.080463003336973,
+      0.53052170201608861,
+      0.32167461458757207
+    ],
+    "samples": 1203,
+    "centers_outside_overlap": 17,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.97260250733709908,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1121,
+    "strict_metrics": [
+      0.11147462009889575,
+      22.975116923949919,
+      0.5126902752596928,
+      0.34173826402973784
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "legacy",
+    "official_metrics": [
+      0.11303520380829714,
+      22.838319811822682,
+      0.53657929021133066,
+      0.32010521146596532
+    ],
+    "samples": 1052,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.97776613814093449,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 983,
+    "strict_metrics": [
+      0.11543208368310874,
+      22.54132107381626,
+      0.51714719979545554,
+      0.34062615461676116
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "visible",
+    "official_metrics": [
+      0.11268409919619632,
+      23.735743296231778,
+      0.55584915053587025,
+      0.29784222515737541
+    ],
+    "samples": 1088,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.978501817393624,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1019,
+    "strict_metrics": [
+      0.114972525789626,
+      23.510004788836209,
+      0.5384084002744256,
+      0.31613068547331213
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "topology",
+    "official_metrics": [
+      0.11303520380829714,
+      22.838319811822682,
+      0.53657929021133066,
+      0.32010521146596532
+    ],
+    "samples": 1052,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.97776613814093449,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 983,
+    "strict_metrics": [
+      0.11543208368310874,
+      22.54132107381626,
+      0.51714719979545554,
+      0.34062615461676116
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "combined",
+    "official_metrics": [
+      0.11268409919619632,
+      23.735743296231778,
+      0.55584915053587025,
+      0.29784222515737541
+    ],
+    "samples": 1088,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.978501817393624,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1019,
+    "strict_metrics": [
+      0.114972525789626,
+      23.510004788836209,
+      0.5384084002744256,
+      0.31613068547331213
+    ]
+  },
+  {
+    "source": "019",
+    "mode": "seam_only",
+    "official_metrics": [
+      0.1114462350095778,
+      23.849068537217281,
+      0.55654959916787994,
+      0.29236426745545935
+    ],
+    "samples": 1066,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.97805814007904568,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 997,
+    "strict_metrics": [
+      0.11369948884089993,
+      23.626191809626423,
+      0.5387724742322697,
+      0.31067716813801421
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "lpam",
+    "official_metrics": [
+      0.067665897472517847,
+      30.852738846133988,
+      0.799056872515575,
+      0.083960855271966187
+    ],
+    "samples": 2157,
+    "centers_outside_overlap": 23,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91625273162788834,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1599,
+    "strict_metrics": [
+      0.075579284973573732,
+      30.85614568550433,
+      0.78064403934541615,
+      0.10259005780485647
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "legacy",
+    "official_metrics": [
+      0.047260893127675008,
+      32.0218609870548,
+      0.8363099876128145,
+      0.045268954317421922
+    ],
+    "samples": 2017,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.91673291898297993,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1486,
+    "strict_metrics": [
+      0.047180662847684046,
+      32.491568039068184,
+      0.83383694514378348,
+      0.05078734309470332
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "visible",
+    "official_metrics": [
+      0.044539157319646493,
+      32.334894746746919,
+      0.8464018917799826,
+      0.037490192957581006
+    ],
+    "samples": 2054,
+    "centers_outside_overlap": 23,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.90874892602180768,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1470,
+    "strict_metrics": [
+      0.043611973933716026,
+      33.027939902360274,
+      0.84841295665029481,
+      0.040047003347656332
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "topology",
+    "official_metrics": [
+      0.066253142877155627,
+      30.943404166852542,
+      0.802113582821725,
+      0.078868991912016281
+    ],
+    "samples": 2101,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.92006201693891965,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1570,
+    "strict_metrics": [
+      0.0724593176841599,
+      31.040194238391358,
+      0.788259526672018,
+      0.095210364868924383
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "combined",
+    "official_metrics": [
+      0.044539157319646493,
+      32.334894746746919,
+      0.8464018917799826,
+      0.037490192957581006
+    ],
+    "samples": 2054,
+    "centers_outside_overlap": 23,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.90874892602180768,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1470,
+    "strict_metrics": [
+      0.043611973933716026,
+      33.027939902360274,
+      0.84841295665029481,
+      0.040047003347656332
+    ]
+  },
+  {
+    "source": "021",
+    "mode": "seam_only",
+    "official_metrics": [
+      0.044539157319646493,
+      32.334894746746919,
+      0.8464018917799826,
+      0.037490192957581006
+    ],
+    "samples": 2054,
+    "centers_outside_overlap": 23,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.90874892602180768,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1470,
+    "strict_metrics": [
+      0.043611973933716026,
+      33.027939902360274,
+      0.84841295665029481,
+      0.040047003347656332
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "lpam",
+    "official_metrics": [
+      0.052486195911786077,
+      29.698630839749672,
+      0.79654925247073138,
+      0.11798394978677319
+    ],
+    "samples": 1615,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.98413962076058492,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1544,
+    "strict_metrics": [
+      0.052665704127337717,
+      29.832725593523023,
+      0.79472403383900891,
+      0.12323453717513887
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "legacy",
+    "official_metrics": [
+      0.052362944141319846,
+      29.720117594063748,
+      0.80279073614803931,
+      0.10784410214544086
+    ],
+    "samples": 1653,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.98381284354838916,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1576,
+    "strict_metrics": [
+      0.052546352334191158,
+      29.859423286599188,
+      0.80152386125160324,
+      0.11292431085619395
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "visible",
+    "official_metrics": [
+      0.052197612869285606,
+      29.802812147638846,
+      0.80546547849626215,
+      0.10409377886506327
+    ],
+    "samples": 1649,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.983773578159786,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1572,
+    "strict_metrics": [
+      0.052373389462172709,
+      29.946522867779514,
+      0.80432639473292233,
+      0.1090032152744512
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "topology",
+    "official_metrics": [
+      0.053574459766386022,
+      29.510542303782387,
+      0.79443490679000561,
+      0.11843783450593169
+    ],
+    "samples": 1654,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.98382263022097172,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1577,
+    "strict_metrics": [
+      0.0538169061932061,
+      29.639526751521242,
+      0.79276084610684028,
+      0.12403208074556688
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "combined",
+    "official_metrics": [
+      0.052197612869285606,
+      29.802812147638846,
+      0.80546547849626215,
+      0.10409377886506327
+    ],
+    "samples": 1649,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.983773578159786,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1572,
+    "strict_metrics": [
+      0.052373389462172709,
+      29.946522867779514,
+      0.80432639473292233,
+      0.1090032152744512
+    ]
+  },
+  {
+    "source": "023",
+    "mode": "seam_only",
+    "official_metrics": [
+      0.051080145515572516,
+      29.917914506679686,
+      0.81253158578150475,
+      0.10364633037334485
+    ],
+    "samples": 1625,
+    "centers_outside_overlap": 0,
+    "zero_overlap_windows": 0,
+    "mean_overlap_fraction": 0.98353392639106907,
+    "zero_error_windows_capped_100": 0,
+    "strict_samples": 1548,
+    "strict_metrics": [
+      0.051203062710522551,
+      30.069578675741237,
+      0.81172632130152633,
+      0.10860962527108092
+    ]
+  }
+]

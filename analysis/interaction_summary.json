@@ -1,0 +1,141 @@
+{
+  "completed": 20,
+  "expected": 20,
+  "scope": "Development diagnostic experiment; own-seam SSIM gate is not an independent validation metric.",
+  "groups": {
+    "control": {
+      "mean_metrics": [
+        0.09745154954709476,
+        26.422560541134857,
+        0.7207452677185843,
+        0.12430109814857046
+      ],
+      "fixed_initial_seam_ssim": 0.7316006453072679,
+      "ssim_losses_vs_lpam": [
+        4,
+        20
+      ],
+      "ssim_losses_vs_control": [],
+      "ssim_wins_vs_gate_only": [
+        6,
+        11
+      ],
+      "skipped_regions": 0,
+      "accepted_expansions": 5,
+      "protection_conflicts": 0,
+      "candidate_seam_rejections": 0,
+      "fallback_seam_rejections": 0,
+      "mean_seconds_including_selection": 5.990535260000001
+    },
+    "protect": {
+      "mean_metrics": [
+        0.09783941592137435,
+        26.404806885665238,
+        0.7202609007100741,
+        0.12478187171532107
+      ],
+      "fixed_initial_seam_ssim": 0.7304007589795978,
+      "ssim_losses_vs_lpam": [
+        17,
+        20
+      ],
+      "ssim_losses_vs_control": [
+        1,
+        6,
+        17
+      ],
+      "ssim_wins_vs_gate_only": [
+        11
+      ],
+      "skipped_regions": 1,
+      "accepted_expansions": 2,
+      "protection_conflicts": 19,
+      "candidate_seam_rejections": 0,
+      "fallback_seam_rejections": 0,
+      "mean_seconds_including_selection": 5.633404085
+    },
+    "seam": {
+      "mean_metrics": [
+        0.0954728200149649,
+        26.619800926260904,
+        0.7283496395781043,
+        0.1184641468452083
+      ],
+      "fixed_initial_seam_ssim": 0.7281919601542904,
+      "ssim_losses_vs_lpam": [
+        20
+      ],
+      "ssim_losses_vs_control": [],
+      "ssim_wins_vs_gate_only": [
+        1,
+        6,
+        11
+      ],
+      "skipped_regions": 11,
+      "accepted_expansions": 4,
+      "protection_conflicts": 0,
+      "candidate_seam_rejections": 1,
+      "fallback_seam_rejections": 11,
+      "mean_seconds_including_selection": 6.474948965000001
+    },
+    "both": {
+      "mean_metrics": [
+        0.09596962658924868,
+        26.59016399709747,
+        0.7270144097854058,
+        0.11897077521971813
+      ],
+      "fixed_initial_seam_ssim": 0.7271351971681577,
+      "ssim_losses_vs_lpam": [
+        17,
+        20
+      ],
+      "ssim_losses_vs_control": [
+        6,
+        17
+      ],
+      "ssim_wins_vs_gate_only": [
+        1,
+        11
+      ],
+      "skipped_regions": 12,
+      "accepted_expansions": 3,
+      "protection_conflicts": 12,
+      "candidate_seam_rejections": 0,
+      "fallback_seam_rejections": 11,
+      "mean_seconds_including_selection": 6.249126735
+    },
+    "gate_only": {
+      "mean_metrics": [
+        0.09589090076937837,
+        26.59863396765842,
+        0.7277670475601179,
+        0.11917547647896454
+      ],
+      "fixed_initial_seam_ssim": 0.7278336239127964,
+      "ssim_losses_vs_lpam": [],
+      "ssim_losses_vs_control": [
+        6,
+        11
+      ],
+      "ssim_wins_vs_gate_only": [],
+      "skipped_regions": 12,
+      "accepted_expansions": 0,
+      "protection_conflicts": 0,
+      "candidate_seam_rejections": 0,
+      "fallback_seam_rejections": 12,
+      "mean_seconds_including_selection": 4.771199170000001
+    }
+  },
+  "descriptive_factorial_ssim_effects": {
+    "protection": -0.0009097984006044447,
+    "post_cut_check": 0.007178940467425715,
+    "interaction": -0.0008508627841884552
+  },
+  "reference_lpam_mean_metrics": [
+    0.0978486263996732,
+    26.40257996415894,
+    0.7204621472004705,
+    0.12483906243589207
+  ]
+}

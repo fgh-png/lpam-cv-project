@@ -1,0 +1,9 @@
+{
+  "source_page": "https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html",
+  "candidate_order": ["015","017","019","021","023","025","027","029","031","033"],
+  "target_pairs": 5,
+  "selection": "First five downloadable pairs passing exact hash, per-image DCT pHash Hamming>8 against all20 development images and previously reviewed Parallax inputs, followed by input-only scene review; record exclusions and never replace pairs based on method outputs.",
+  "algorithm": "geometry_visibility_v2.json, all four groups and seam-only comparator; parameters unchanged during new validation",
+  "scope": "Fresh inputs for this local project, not a new dataset or a full published benchmark; scene disjointness based on hash plus manual input review is not mathematically guaranteed.",
+  "failures": "Retain every selected pair even if registration or a method fails; report common-cohort means and failures."
+}

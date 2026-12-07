@@ -1,0 +1,94 @@
+{
+  "passed": 20,
+  "upstream_changed_files": [],
+  "independent_rgb_l2_max_error": 0,
+  "checks": [
+    {
+      "pair": 1,
+      "passed": true
+    },
+    {
+      "pair": 2,
+      "passed": true
+    },
+    {
+      "pair": 3,
+      "passed": true
+    },
+    {
+      "pair": 4,
+      "passed": true
+    },
+    {
+      "pair": 5,
+      "passed": true
+    },
+    {
+      "pair": 6,
+      "passed": true
+    },
+    {
+      "pair": 7,
+      "passed": true
+    },
+    {
+      "pair": 8,
+      "passed": true
+    },
+    {
+      "pair": 9,
+      "passed": true
+    },
+    {
+      "pair": 10,
+      "passed": true
+    },
+    {
+      "pair": 11,
+      "passed": true
+    },
+    {
+      "pair": 12,
+      "passed": true
+    },
+    {
+      "pair": 13,
+      "passed": true
+    },
+    {
+      "pair": 14,
+      "passed": true
+    },
+    {
+      "pair": 15,
+      "passed": true
+    },
+    {
+      "pair": 16,
+      "passed": true
+    },
+    {
+      "pair": 17,
+      "passed": true
+    },
+    {
+      "pair": 18,
+      "passed": true
+    },
+    {
+      "pair": 19,
+      "passed": true
+    },
+    {
+      "pair": 20,
+      "passed": true
+    }
+  ],
+  "dependency": {
+    "url": "https://www.vlfeat.org/download/vlfeat-0.9.21-bin.tar.gz",
+    "bytes": 12237385,
+    "sha256": "91a9dd856210473b1eef7098fa84f3a1e1ac020f2a6e97d1df9727354d47a211"
+  },
+  "paper_sha256": "73b3f383605fdf16fafa1c90adcc14ed30696e6a9080b22cdb20ea98f7045271",
+  "scope": "Artifact validity and exact instrumented clone identity; not proof of improved visual quality or paper-table reproduction."
+}

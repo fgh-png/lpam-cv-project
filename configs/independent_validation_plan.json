@@ -1,0 +1,11 @@
+{
+  "source_page": "https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html",
+  "candidate_order": ["001","003","005","007","009","011","013","015"],
+  "target_pairs": 5,
+  "input_review_exclusions": {"003":"Scene previously inspected in LPAM paper seam illustration; exclude before any new algorithm output", "007":"Scene previously inspected in LPAM paper failure illustration and used to motivate the design; exclude before any new algorithm output"},
+  "selection": "First five downloadable two-image pairs in this fixed order that pass input-only duplicate/scene checks against all 20 development pairs; record exclusions and acquisition failures. Never select based on method scores.",
+  "duplicate_check": "SHA256 and 64-bit grayscale DCT pHash Hamming <=8 per image, plus input-only scene review before algorithm outputs.",
+  "algorithm": "adaptive_support_v1.json, unchanged from development experiments",
+  "purpose": "Small independent input validation, not the full 35-pair paper Parallax benchmark",
+  "status": "Plan specified before downloading candidate algorithm outputs; no independent outputs observed"
+}

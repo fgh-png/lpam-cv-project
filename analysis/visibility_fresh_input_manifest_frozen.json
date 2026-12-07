@@ -1,0 +1,418 @@
+{
+  "plan": {
+    "source_page": "https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html",
+    "candidate_order": [
+      "015",
+      "017",
+      "019",
+      "021",
+      "023",
+      "025",
+      "027",
+      "029",
+      "031",
+      "033"
+    ],
+    "target_pairs": 5,
+    "selection": "First five downloadable pairs passing exact hash, per-image DCT pHash Hamming>8 against all20 development images and previously reviewed Parallax inputs, followed by input-only scene review; record exclusions and never replace pairs based on method outputs.",
+    "algorithm": "geometry_visibility_v2.json, all four groups and seam-only comparator; parameters unchanged during new validation",
+    "scope": "Fresh inputs for this local project, not a new dataset or a full published benchmark; scene disjointness based on hash plus manual input review is not mathematically guaranteed.",
+    "failures": "Retain every selected pair even if registration or a method fails; report common-cohort means and failures."
+  },
+  "status": "input_review_complete",
+  "selected": [
+    {
+      "source": "015",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/015_left.jpg",
+        "third_party/visibility_fresh/inputs/015_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "3695d59bf63f8d963295af830f151085d0f2cdaf22b05feee846f38a3d690e12",
+          "size": [
+            796,
+            494
+          ],
+          "source_file": "015/015.JPG"
+        },
+        {
+          "sha256": "2e99ededc8eeac6f50cab8e19875362a1d695fdb7bc87b7e622289943e9e5779",
+          "size": [
+            796,
+            494
+          ],
+          "source_file": "015/016.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 18,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/14_r.jpg"
+        },
+        {
+          "hamming": 20,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/5_l.jpg"
+        }
+      ],
+      "status": "accepted_input_only",
+      "id": 1
+    },
+    {
+      "source": "017",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/017_left.jpg",
+        "third_party/visibility_fresh/inputs/017_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "39fa015571508ce82cc16eef844ae1d6bb72f3f46f29566fe5db71b5a8a0f453",
+          "size": [
+            1028,
+            578
+          ],
+          "source_file": "017/017.jpg"
+        },
+        {
+          "sha256": "d5aebdf112946cb45dfa271d28659f0e5a535483738271ad33c35c822b806c64",
+          "size": [
+            1028,
+            578
+          ],
+          "source_file": "017/018.jpg"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 18,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/9_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/15_l.jpg"
+        }
+      ],
+      "status": "accepted_input_only",
+      "id": 2
+    },
+    {
+      "source": "019",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/019_left.jpg",
+        "third_party/visibility_fresh/inputs/019_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "dbd03380a34dc9c6b0bd7f3a0ecf422ed7edcb12590c0c8c6c0c46c02ed69521",
+          "size": [
+            955,
+            662
+          ],
+          "source_file": "019/019.JPG"
+        },
+        {
+          "sha256": "28a01996aafa948afbc879e1a63735a387ced7127f8a82e006e4ec66a489b4a1",
+          "size": [
+            955,
+            662
+          ],
+          "source_file": "019/020.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_r.jpg"
+        },
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_r.jpg"
+        }
+      ],
+      "status": "accepted_input_only",
+      "id": 3
+    },
+    {
+      "source": "021",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/021_left.jpg",
+        "third_party/visibility_fresh/inputs/021_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "acda3e7aa5a499e20989227158cbffc2f09bbf23ff58b759e5f4657e629f85a7",
+          "size": [
+            1122,
+            1110
+          ],
+          "source_file": "021/021.JPG"
+        },
+        {
+          "sha256": "7f9a2a9cf2c08c93d8716341d55704cd8987cd0935b4471293a986ca0d3c5ca9",
+          "size": [
+            1122,
+            1110
+          ],
+          "source_file": "021/022.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_l.jpg"
+        },
+        {
+          "hamming": 24,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/11_r.jpg"
+        }
+      ],
+      "status": "accepted_input_only",
+      "id": 4
+    },
+    {
+      "source": "023",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/023_left.jpg",
+        "third_party/visibility_fresh/inputs/023_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "94dbfefae3cf412bd6e97c6318ea700d1536d5510bc80146fe616b298df5d689",
+          "size": [
+            1160,
+            720
+          ],
+          "source_file": "023/023.jpg"
+        },
+        {
+          "sha256": "e8596864082921d81aaea725c53ff18c14facb38bffa05d41ad31eaf128990c0",
+          "size": [
+            1160,
+            720
+          ],
+          "source_file": "023/024.jpg"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/3_l.jpg"
+        },
+        {
+          "hamming": 26,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/14_l.jpg"
+        }
+      ],
+      "status": "accepted_input_only",
+      "id": 5
+    }
+  ],
+  "records": [
+    {
+      "source": "015",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/015_left.jpg",
+        "third_party/visibility_fresh/inputs/015_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "3695d59bf63f8d963295af830f151085d0f2cdaf22b05feee846f38a3d690e12",
+          "size": [
+            796,
+            494
+          ],
+          "source_file": "015/015.JPG"
+        },
+        {
+          "sha256": "2e99ededc8eeac6f50cab8e19875362a1d695fdb7bc87b7e622289943e9e5779",
+          "size": [
+            796,
+            494
+          ],
+          "source_file": "015/016.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 18,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/14_r.jpg"
+        },
+        {
+          "hamming": 20,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/5_l.jpg"
+        }
+      ],
+      "status": "pending_input_review",
+      "id": 1
+    },
+    {
+      "source": "017",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/017_left.jpg",
+        "third_party/visibility_fresh/inputs/017_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "39fa015571508ce82cc16eef844ae1d6bb72f3f46f29566fe5db71b5a8a0f453",
+          "size": [
+            1028,
+            578
+          ],
+          "source_file": "017/017.jpg"
+        },
+        {
+          "sha256": "d5aebdf112946cb45dfa271d28659f0e5a535483738271ad33c35c822b806c64",
+          "size": [
+            1028,
+            578
+          ],
+          "source_file": "017/018.jpg"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 18,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/9_l.jpg"
+        },
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/15_l.jpg"
+        }
+      ],
+      "status": "pending_input_review",
+      "id": 2
+    },
+    {
+      "source": "019",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/019_left.jpg",
+        "third_party/visibility_fresh/inputs/019_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "dbd03380a34dc9c6b0bd7f3a0ecf422ed7edcb12590c0c8c6c0c46c02ed69521",
+          "size": [
+            955,
+            662
+          ],
+          "source_file": "019/019.JPG"
+        },
+        {
+          "sha256": "28a01996aafa948afbc879e1a63735a387ced7127f8a82e006e4ec66a489b4a1",
+          "size": [
+            955,
+            662
+          ],
+          "source_file": "019/020.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_r.jpg"
+        },
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_r.jpg"
+        }
+      ],
+      "status": "pending_input_review",
+      "id": 3
+    },
+    {
+      "source": "021",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/021_left.jpg",
+        "third_party/visibility_fresh/inputs/021_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "acda3e7aa5a499e20989227158cbffc2f09bbf23ff58b759e5f4657e629f85a7",
+          "size": [
+            1122,
+            1110
+          ],
+          "source_file": "021/021.JPG"
+        },
+        {
+          "sha256": "7f9a2a9cf2c08c93d8716341d55704cd8987cd0935b4471293a986ca0d3c5ca9",
+          "size": [
+            1122,
+            1110
+          ],
+          "source_file": "021/022.JPG"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/8_l.jpg"
+        },
+        {
+          "hamming": 24,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/11_r.jpg"
+        }
+      ],
+      "status": "pending_input_review",
+      "id": 4
+    },
+    {
+      "source": "023",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/023_left.jpg",
+        "third_party/visibility_fresh/inputs/023_right.jpg"
+      ],
+      "images": [
+        {
+          "sha256": "94dbfefae3cf412bd6e97c6318ea700d1536d5510bc80146fe616b298df5d689",
+          "size": [
+            1160,
+            720
+          ],
+          "source_file": "023/023.jpg"
+        },
+        {
+          "sha256": "e8596864082921d81aaea725c53ff18c14facb38bffa05d41ad31eaf128990c0",
+          "size": [
+            1160,
+            720
+          ],
+          "source_file": "023/024.jpg"
+        }
+      ],
+      "nearest_matches": [
+        {
+          "hamming": 22,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/3_l.jpg"
+        },
+        {
+          "hamming": 26,
+          "file": "third_party/LPAM_seam-cutting-main/Imgs/14_l.jpg"
+        }
+      ],
+      "status": "pending_input_review",
+      "id": 5
+    },
+    {
+      "source": "025",
+      "status": "not_acquired"
+    },
+    {
+      "source": "027",
+      "status": "not_acquired"
+    },
+    {
+      "source": "029",
+      "status": "not_acquired"
+    },
+    {
+      "source": "031",
+      "status": "not_acquired"
+    },
+    {
+      "source": "033",
+      "status": "not_acquired"
+    }
+  ],
+  "input_review": "Input-only contact sheets compared with all20 development pairs and earlier reviewed Parallax inputs. No repeated scene identified. No new algorithm outputs observed; no exclusions based on difficulty."
+}

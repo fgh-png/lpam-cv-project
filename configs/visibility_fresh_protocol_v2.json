@@ -1,0 +1,9 @@
+{
+  "scope": "Five fresh public input pairs, not a full benchmark",
+  "primary_comparison": "Visibility-only versus legacy penalty, with seam-only as quality/geometry tradeoff reference",
+  "secondary_comparisons": "Topology-only and combined; retain all outputs without selecting the best mode on these inputs",
+  "parameters": "Same lambda0.1 and four config groups as development, no test-time tuning",
+  "outcomes": ["four official local consistency metrics", "fixed initial-seam SSIM", "common-visible and initial-valid support scale/negative-map fractions", "per-pair losses", "coverage", "all detected-region crops"],
+  "failures": "Freeze five input pairs; retain registration/method failures and compare all groups on the common completed cohort; no replacements based on outcomes",
+  "interpretation": "No statistical or perceptual superiority claim from n=5. Development qualification is evaluated before validation; test outcomes cannot retroactively change the development selection rule."
+}

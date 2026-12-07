@@ -1,0 +1,7 @@
+{
+  "scope": "Follow-up development trial, declared after inspecting initial pilot outputs",
+  "ids": [4, 6, 20],
+  "weights": [0.1],
+  "reason": "Initial four weights fail combined criteria. Pair20 first-decision crossing between margins64 and16 is about 0.0564 from utility lines. Probe 0.1 between light and strong initial weights without changing algorithm or acceptance criteria.",
+  "acceptance": "Unchanged original pilot criteria; no independent-validation claim"
+}

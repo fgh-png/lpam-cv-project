@@ -1,0 +1,12 @@
+{
+  "scope": "Development diagnostic experiment; no held-out claims",
+  "groups": ["fixed16", "fixed32", "fixed64", "best0", "best32", "best64"],
+  "best32_margins": [0,8,16,32],
+  "best64_margins": [0,8,16,32,64],
+  "selection": "Sequential greedy maximum of full panorama own-seam SSIM over no change, original-size correction and all valid expansion candidates; not a global optimum or visual-quality oracle.",
+  "disabled": ["risk trigger", "hard previous-support protection", "core SSIM acceptance", "fold/gradient acceptance"],
+  "retained": ["finite values", "expanded support wholly inside initial valid overlap", "expanded cut perimeter labels", "zero displacement on target-owned expanded perimeter"],
+  "taper": "Same ownership-aware taper as previous experiments for positive margins; original LPAM sigmoid only at margin 0",
+  "tie": "Original-size candidate accepted on equality within 1e-12, expanded candidates require strict improvement greater than 1e-12; ascending margins favor smaller supports on ties",
+  "comparability": "fixed16 checked against previous fixed expansion; best0 checked against previous gate-only group; both require image/mask and four-metric parity"
+}

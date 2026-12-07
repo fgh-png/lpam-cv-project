@@ -1,0 +1,2606 @@
+{
+  "scope": "Reference values for all25 inputs and six frozen methods; no cached H used for inference. Byte hashes mean decoded MATLAB-column-major pixels, not PNG bytes.",
+  "metric_tolerance": 1e-08,
+  "pairs": [
+    {
+      "dataset": "development",
+      "id": 1,
+      "source": "1",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/1_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/1_r.jpg"
+      ],
+      "input_sha256": [
+        "7be11e612cf52bde6196ee11c845eb5e7bb8bfde0fd1edf5a797e60aab407b52",
+        "2f0f5196f3e371d43e160eb97110aaf0c69522f1c836f2b6d3eff67c9d634b8b"
+      ],
+      "H": [
+        [
+          1.1771469817727218,
+          0.07201788369206231,
+          -639.0342588840928
+        ],
+        [
+          0.08586600691054573,
+          1.0870798970540043,
+          -141.29163047086914
+        ],
+        [
+          0.00028138095037605316,
+          0.00016040307039541507,
+          0.7274994783561304
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0880128061764531,
+            27.82775786359746,
+            0.7433348134173826,
+            0.11527573881564823
+          ],
+          "pixel_sha256": "cac5f03c642636c6c9e00c8fd3bb036473f11b12aeb5ba6031c57973c781ebf8",
+          "mask_a_sha256": "52897e23c782353f0726dc1f678ed8126a97b169128d51c6eb0e79d15ce0638b",
+          "mask_b_sha256": "33830842bcd1ce5fdc7aa3f235bd417c74f4e42cea9c35a0b41392243a2a3849"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "pixel_sha256": "af7603224c84aa28e236f97e1821ec1f10077a20ee5bf301fe70c69e33e65ce8",
+          "mask_a_sha256": "eb44601ebd0a734fd6c7b31303587c7472b8019169b1b9b40eee3bb0d75aa8e4",
+          "mask_b_sha256": "e8d969a58ee15e1f30a4a65448371a1fcd9e92d6ade18dff5846e07ee9b0be28"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08899591151338739,
+            28.27823540595928,
+            0.7581730013389041,
+            0.11822606480732921
+          ],
+          "pixel_sha256": "380e5f4daafc563fd19e422922abcb7579c45f7cd51a4a58a7bbd8db302a3450",
+          "mask_a_sha256": "04296a390558f5457e27032b92e04f0cb7296a14ef86ba7445a6a7bc64b3f072",
+          "mask_b_sha256": "1f3d03d277801e450a0c4eea0c0a6fa30914d443e6fac6d09b63490ede61c62a"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "pixel_sha256": "af7603224c84aa28e236f97e1821ec1f10077a20ee5bf301fe70c69e33e65ce8",
+          "mask_a_sha256": "eb44601ebd0a734fd6c7b31303587c7472b8019169b1b9b40eee3bb0d75aa8e4",
+          "mask_b_sha256": "e8d969a58ee15e1f30a4a65448371a1fcd9e92d6ade18dff5846e07ee9b0be28"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.08899591151338739,
+            28.27823540595928,
+            0.7581730013389041,
+            0.11822606480732921
+          ],
+          "pixel_sha256": "380e5f4daafc563fd19e422922abcb7579c45f7cd51a4a58a7bbd8db302a3450",
+          "mask_a_sha256": "04296a390558f5457e27032b92e04f0cb7296a14ef86ba7445a6a7bc64b3f072",
+          "mask_b_sha256": "1f3d03d277801e450a0c4eea0c0a6fa30914d443e6fac6d09b63490ede61c62a"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "pixel_sha256": "af7603224c84aa28e236f97e1821ec1f10077a20ee5bf301fe70c69e33e65ce8",
+          "mask_a_sha256": "eb44601ebd0a734fd6c7b31303587c7472b8019169b1b9b40eee3bb0d75aa8e4",
+          "mask_b_sha256": "e8d969a58ee15e1f30a4a65448371a1fcd9e92d6ade18dff5846e07ee9b0be28"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 2,
+      "source": "2",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/2_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/2_r.jpg"
+      ],
+      "input_sha256": [
+        "96cdd93e6c1da24de2601b509b04be7c7fdca887a9816f99699435e961fb2889",
+        "f8c090302f793fc8041c75f065ada808accbd6ecbe6b2230aa9b98b3fab80fa6"
+      ],
+      "H": [
+        [
+          1.148543422149895,
+          -0.10402014418249367,
+          -382.71308761826316
+        ],
+        [
+          0.17379536166753207,
+          1.0713508643964305,
+          -273.8568745852733
+        ],
+        [
+          9.092511547246267e-05,
+          4.271502545429324e-05,
+          0.9309329173199073
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.064247539688212,
+            32.33227945159689,
+            0.8241351008581258,
+            0.03904583364244318
+          ],
+          "pixel_sha256": "a5e7f3b4381e4e7a33d205731edfb71e5a9d216ca5c327d220d83afea60e8c69",
+          "mask_a_sha256": "60a10b4b5d314f8e1a7753d80e33b7042926fd035a9d353b49b7d8b7135e2924",
+          "mask_b_sha256": "8d7d71c5314329f6c9f0bb5b71d233aa5cd9f623f7a290494e2afcfc08c7445d"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.06090757424183863,
+            32.62847403652995,
+            0.837878250319478,
+            0.036238850223217746
+          ],
+          "pixel_sha256": "4e3da94c1e0905dc626da92ef80e46af1ab849c4d77fb7aa23e7c6473a1853ac",
+          "mask_a_sha256": "8fb006b85446db331369e7d25dd37a5cfc147557f4e8c0f8cd396624d0873508",
+          "mask_b_sha256": "7cf1fb81fc442f7012b00c2ed50c1934850c5b7ac4996becc6ee1539eb432ed6"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0606259353176226,
+            32.69660704391729,
+            0.8299148348613001,
+            0.03641334681513099
+          ],
+          "pixel_sha256": "c002c9dfb7fbfdbe017bf339f93d7196af0d0f98ab1e66d69d80d20199ed3dc7",
+          "mask_a_sha256": "b4f658d6019fd85a91e98b13decaf14b2922ce0ccc292d4ac6088d06d6c9a875",
+          "mask_b_sha256": "0744d5f7fae5b7ccb1c02adf96d1f4fafeee7abbd28a0d8214b317d819fab114"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.06090757424183863,
+            32.62847403652995,
+            0.837878250319478,
+            0.036238850223217746
+          ],
+          "pixel_sha256": "4e3da94c1e0905dc626da92ef80e46af1ab849c4d77fb7aa23e7c6473a1853ac",
+          "mask_a_sha256": "8fb006b85446db331369e7d25dd37a5cfc147557f4e8c0f8cd396624d0873508",
+          "mask_b_sha256": "7cf1fb81fc442f7012b00c2ed50c1934850c5b7ac4996becc6ee1539eb432ed6"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.061662743505719514,
+            32.56242053370418,
+            0.8282258203683213,
+            0.03612494203901158
+          ],
+          "pixel_sha256": "d1099f67c56e33b91376f1b12e1599de45fdce81bf2d78f8ac6b9923a8cb9dd2",
+          "mask_a_sha256": "a5a1c7f360951944a66e24da181881417481a3401a1a2a3755c6852abd028bee",
+          "mask_b_sha256": "00df0a52f428ae55742a058b1c9261ea191f1ecf7fbb018b05a3d4cfe6e13bdc"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.061662743505719514,
+            32.56242053370418,
+            0.8282258203683213,
+            0.03612494203901158
+          ],
+          "pixel_sha256": "d1099f67c56e33b91376f1b12e1599de45fdce81bf2d78f8ac6b9923a8cb9dd2",
+          "mask_a_sha256": "a5a1c7f360951944a66e24da181881417481a3401a1a2a3755c6852abd028bee",
+          "mask_b_sha256": "00df0a52f428ae55742a058b1c9261ea191f1ecf7fbb018b05a3d4cfe6e13bdc"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 3,
+      "source": "3",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/3_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/3_r.jpg"
+      ],
+      "input_sha256": [
+        "33fa59d7e320aa289e118b6c6890890525d69eaf5cb77857c979868740d9ca93",
+        "43769c59338f1e8b682d84cb18eeff63338e001b1aef4fc0ab39d1f46fd36b71"
+      ],
+      "H": [
+        [
+          1.1519587157409092,
+          -0.039847756670741724,
+          -463.92606390598684
+        ],
+        [
+          0.20841323912242363,
+          0.9953754975048096,
+          -146.13232332247972
+        ],
+        [
+          0.0003730790110220211,
+          2.1356027985891836e-05,
+          0.6887305171751279
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.10692502136579389,
+            24.561849677979062,
+            0.7153628477709525,
+            0.11949211183876522
+          ],
+          "pixel_sha256": "9c4f6e5e37b6094916d3568770e562769e280f3f947233ae21b8dbfada406560",
+          "mask_a_sha256": "22bd0f73e6a1667da29aff95bc7bc039cf2d878a6cc1116d2a9141aa6b1c6c65",
+          "mask_b_sha256": "95b6b020549fb5dc6849e8b6741574a50da62ed77443705a832a942fe08f5f8e"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "pixel_sha256": "db82d89c682ad4cfd9e3c11d635210cd7cae7c4cbaba160375e5ec9003f9627d",
+          "mask_a_sha256": "b67de4edda4f75518dad11e5b46d5263d38841e90e36d29330d1338c353a3c74",
+          "mask_b_sha256": "935592d4543c507670c23a99bf19acaf9ff0b01a503c0f115d77f73bb37545cb"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "pixel_sha256": "db82d89c682ad4cfd9e3c11d635210cd7cae7c4cbaba160375e5ec9003f9627d",
+          "mask_a_sha256": "b67de4edda4f75518dad11e5b46d5263d38841e90e36d29330d1338c353a3c74",
+          "mask_b_sha256": "935592d4543c507670c23a99bf19acaf9ff0b01a503c0f115d77f73bb37545cb"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "pixel_sha256": "db82d89c682ad4cfd9e3c11d635210cd7cae7c4cbaba160375e5ec9003f9627d",
+          "mask_a_sha256": "b67de4edda4f75518dad11e5b46d5263d38841e90e36d29330d1338c353a3c74",
+          "mask_b_sha256": "935592d4543c507670c23a99bf19acaf9ff0b01a503c0f115d77f73bb37545cb"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "pixel_sha256": "db82d89c682ad4cfd9e3c11d635210cd7cae7c4cbaba160375e5ec9003f9627d",
+          "mask_a_sha256": "b67de4edda4f75518dad11e5b46d5263d38841e90e36d29330d1338c353a3c74",
+          "mask_b_sha256": "935592d4543c507670c23a99bf19acaf9ff0b01a503c0f115d77f73bb37545cb"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "pixel_sha256": "db82d89c682ad4cfd9e3c11d635210cd7cae7c4cbaba160375e5ec9003f9627d",
+          "mask_a_sha256": "b67de4edda4f75518dad11e5b46d5263d38841e90e36d29330d1338c353a3c74",
+          "mask_b_sha256": "935592d4543c507670c23a99bf19acaf9ff0b01a503c0f115d77f73bb37545cb"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 4,
+      "source": "4",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/4_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/4_r.jpg"
+      ],
+      "input_sha256": [
+        "2ac566b625cfc2734a9f3ed8ff97dac5aaf2d42b593bd52630cbe0e767febea8",
+        "342ba5aec7f5a9d198648046a77e89f4626fc79d6770e52758f6524115ff3e9b"
+      ],
+      "H": [
+        [
+          1.0789835864379647,
+          -0.024363231096097743,
+          -377.66213059227834
+        ],
+        [
+          0.11583568151960161,
+          0.937243345541592,
+          5.71693486841899
+        ],
+        [
+          0.0003408058491592306,
+          -7.475062865124476e-05,
+          0.7730657551110549
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.061560955123943925,
+            28.286637480800785,
+            0.7301887727657551,
+            0.14960715462401344
+          ],
+          "pixel_sha256": "5710276723b44684ef6615da18545d786f74f4de8d12e6527d679819ecb3068e",
+          "mask_a_sha256": "99225175a4715386241c87257893d7a7419445d987280088c3efe60d09028c16",
+          "mask_b_sha256": "4d67533f21de4d63992db763df71f3916a200a51c187eb3e801638477263863e"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.057564481511216826,
+            28.852787935674087,
+            0.759951827293873,
+            0.13163832754649427
+          ],
+          "pixel_sha256": "d792f500e81c9dbbf0aaf51b9af5a0086386ccf8b40e7f1872014b3d427ca147",
+          "mask_a_sha256": "833bafd3c948244113ebc4953c0c4e95694d18345a4314d67d934de266318f20",
+          "mask_b_sha256": "2481b30e49a163b7d40badc3237446e8591dc81c792557b0f6174d84e8525d77"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.059552527343350314,
+            28.62592367320521,
+            0.7483370284560512,
+            0.1424497231149962
+          ],
+          "pixel_sha256": "26e31577c405668a18423d9933b33511ed97fa0b6dfae4cd83509307778e0aac",
+          "mask_a_sha256": "cc62f58ce4a3b9ceabc177e16c6cc21ca098fa1b10732cd2ef346cf6bf67a08c",
+          "mask_b_sha256": "7c5e9b5eb3e8053330d17e8fad73ada2918f0d54432f5583fb4d6a45baebd8d3"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.057564481511216826,
+            28.852787935674087,
+            0.759951827293873,
+            0.13163832754649427
+          ],
+          "pixel_sha256": "d792f500e81c9dbbf0aaf51b9af5a0086386ccf8b40e7f1872014b3d427ca147",
+          "mask_a_sha256": "833bafd3c948244113ebc4953c0c4e95694d18345a4314d67d934de266318f20",
+          "mask_b_sha256": "2481b30e49a163b7d40badc3237446e8591dc81c792557b0f6174d84e8525d77"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.05918773309073007,
+            28.64181781515184,
+            0.7457844417688049,
+            0.1435638217592136
+          ],
+          "pixel_sha256": "3a3922d890ae3684a54f0df51a1b0ddbfd93b50b0e10fc4b1a505be58bb1056c",
+          "mask_a_sha256": "e2c72c239c9fd63c0674e7bb5116ee66fcec62996dc0cce013d26aa5437dab30",
+          "mask_b_sha256": "914452a56104d6298080d70d15440df59231e4963d76ddd651d14ba786f26630"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.057869115412785534,
+            28.83651613253916,
+            0.7578389038183366,
+            0.1321441028602194
+          ],
+          "pixel_sha256": "6cdd3d94aee0e8e37a4b545b14e4eecb74eba61cac5ffcd892fd4ccbbd08ec10",
+          "mask_a_sha256": "e77044c5516fd8ef827242947917492f86d57af129fe048bcf1248ebd9cb3dbb",
+          "mask_b_sha256": "81fd828137ef6a3d45a24c9939e60659b0f7f2409489c940dd2f0b16c55654e1"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 5,
+      "source": "5",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/5_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/5_r.jpg"
+      ],
+      "input_sha256": [
+        "aaab9c7298bc697dbc521fe4a2b78d4a64a32c96a1529334f7c25da448975df2",
+        "ba4945d3e253efdedd89f253573a24c94a879a2e4e1f60187d85a843c1958159"
+      ],
+      "H": [
+        [
+          1.1570145200108115,
+          -0.00619307153312807,
+          -467.5184364922284
+        ],
+        [
+          0.13357635388259523,
+          1.0237002153273989,
+          -131.63738217610796
+        ],
+        [
+          0.0003208483486897049,
+          2.801035232651312e-05,
+          0.7423350105214124
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701421,
+            0.04443088509265986
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "pixel_sha256": "0b38a03027c026ed0bbec7c11a5caa7a2f5ec74bdfcb2030eebd3c13b0724285",
+          "mask_a_sha256": "981efb84a3d786cd9e22497d0db049ec2cf2cd33a57c42300a785c7eb46d5430",
+          "mask_b_sha256": "8eedaa5da969f942a817938770e868b8891e0911021c101b522ee5b9194e9bf4"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 6,
+      "source": "6",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/6_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/6_r.jpg"
+      ],
+      "input_sha256": [
+        "6459936a2fcab738b5deb877fac3900ef9bf378ac2563322b845297ae57b0b3a",
+        "c0aca4de7832d6cd68325bb23ce20389d744b1eac1363fe4a97275c154dd152f"
+      ],
+      "H": [
+        [
+          1.0737403694685506,
+          -0.07011711197787565,
+          -598.6957852678383
+        ],
+        [
+          0.08058300065449053,
+          0.9823572507106367,
+          -43.14701911498255
+        ],
+        [
+          0.00028620500196760456,
+          -4.93318029183319e-05,
+          0.7884504356469115
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.12551888020835028,
+            21.221265301299017,
+            0.604995840309564,
+            0.21090052093253342
+          ],
+          "pixel_sha256": "8e8ec8cc163edb5a8e2e81825e168bdc67ca4033e06f6e9fae1e3416bdc1324d",
+          "mask_a_sha256": "94ddaa7766ffe94190f5e984f25823ef069108e0211a3378938f29a22b40be3f",
+          "mask_b_sha256": "18e57db29eb0393472dfc2e2a47384a5225518f8d8e536d81d3a9cf74b118d3c"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "pixel_sha256": "d3f73a33e5b2a424338dcf30a92be30c3d2153c85530b698b622baeda9e3251b",
+          "mask_a_sha256": "7eb42cec67f9500b368f45455ca2ed3515cb1f5adb0b0a87b39aaad96f9bcb41",
+          "mask_b_sha256": "1888389cec3a4c0d13cd46ef033f464a34b9a0d196dd3263960934a068001e68"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.10513141917686933,
+            23.116879055808877,
+            0.6762730878271817,
+            0.16370909337759448
+          ],
+          "pixel_sha256": "454f342021dfc9717b80e7e899ec91f48b7125a26566b1c83d03d4d7792bb05e",
+          "mask_a_sha256": "3ef497c1f54b659183a22f67de9ec318660ada3257dd98d0a56b1dd497ca2c1a",
+          "mask_b_sha256": "ab5e670336b726ab811c8668b9891a2ff39b856dd684e652fac046f5c86ecadf"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "pixel_sha256": "d3f73a33e5b2a424338dcf30a92be30c3d2153c85530b698b622baeda9e3251b",
+          "mask_a_sha256": "7eb42cec67f9500b368f45455ca2ed3515cb1f5adb0b0a87b39aaad96f9bcb41",
+          "mask_b_sha256": "1888389cec3a4c0d13cd46ef033f464a34b9a0d196dd3263960934a068001e68"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.11765209305525372,
+            22.10193161047178,
+            0.6477626690149252,
+            0.1800280428018263
+          ],
+          "pixel_sha256": "576ff4c9c8cc4e71d177d4759282857d95bd948356b0bf7e402d6643202a7e48",
+          "mask_a_sha256": "803c6042cc5ae8c009c0f097f5d82cbe47d19ca6b44f27ce4a596c77fd25a016",
+          "mask_b_sha256": "a64a90551fc70b930c87ef1429ff1cc2bcce7cf2bb80a065ae9816ec67792ad7"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "pixel_sha256": "d3f73a33e5b2a424338dcf30a92be30c3d2153c85530b698b622baeda9e3251b",
+          "mask_a_sha256": "7eb42cec67f9500b368f45455ca2ed3515cb1f5adb0b0a87b39aaad96f9bcb41",
+          "mask_b_sha256": "1888389cec3a4c0d13cd46ef033f464a34b9a0d196dd3263960934a068001e68"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 7,
+      "source": "7",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/7_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/7_r.jpg"
+      ],
+      "input_sha256": [
+        "269e6dd504b6ddb7c369f61ae5c49ce946e856849291a500604e0e082454a0de",
+        "f6c5b4c29633564f327f4106dff195c102215bdd2b382d9353a38b9d9c3597da"
+      ],
+      "H": [
+        [
+          1.197804957158565,
+          0.3661433165352685,
+          -685.1845735418236
+        ],
+        [
+          0.19071976743225022,
+          1.002352844793676,
+          -128.04034023083213
+        ],
+        [
+          0.0005249303271310197,
+          0.00011336644592321845,
+          0.5586778794348048
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.544413126330902,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "pixel_sha256": "8d0022684beb683be3e7b87d591535af831130b81157b91ec3702833f60bd85b",
+          "mask_a_sha256": "9319fb5ac0ea294fc8ac75fc459098c93fb191e4ba9f084288dfdda7a728764d",
+          "mask_b_sha256": "e73728116ca72bd4c15d9ac9bd79ce8ae2e799a12156a573c6431e4476d8f8c8"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 8,
+      "source": "8",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/8_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/8_r.jpg"
+      ],
+      "input_sha256": [
+        "f99776fe56b935bee81d6129341e03469b45f85c32564245b27a050be7d5bbfa",
+        "7b3ac7708359e1f7ac8409f4ccd8bcfd6d666af3dbfc7b1cc6f788874c4eab68"
+      ],
+      "H": [
+        [
+          1.0517867117575144,
+          -0.1463850998707553,
+          -249.51059049325445
+        ],
+        [
+          0.14585097522394797,
+          0.7200709916562159,
+          109.38510658198496
+        ],
+        [
+          0.00032770888437553186,
+          -0.0005122755985719893,
+          1.1143451033207052
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.19010720336850162,
+            19.74280749445189,
+            0.4377731886156484,
+            0.24639943988917265
+          ],
+          "pixel_sha256": "dd7a0d8fa04262f47abf179d7697780424b70df7b1a2a54aa065ff3cbaf8d6a2",
+          "mask_a_sha256": "a35dd592e82424245746d05e4dfee070db5d97c1005b8f039b39e8e31f2ca14f",
+          "mask_b_sha256": "7caffbc72a20b180ea0a387f533590d95bd47081b52193780ff652e4d81f162d"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "pixel_sha256": "d94e6f56573d4d5334b361d2fb9b0fe119a271345f658d58bcf60e48dc826103",
+          "mask_a_sha256": "e0f44c757a6e5d1445068eaba4d90402ba4c6f1f620c9d2f060318c4531ff17c",
+          "mask_b_sha256": "644d09980c56ead38d8587160ead4c7457617753864ce507a68922368e2a5fe1"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "pixel_sha256": "d94e6f56573d4d5334b361d2fb9b0fe119a271345f658d58bcf60e48dc826103",
+          "mask_a_sha256": "e0f44c757a6e5d1445068eaba4d90402ba4c6f1f620c9d2f060318c4531ff17c",
+          "mask_b_sha256": "644d09980c56ead38d8587160ead4c7457617753864ce507a68922368e2a5fe1"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "pixel_sha256": "d94e6f56573d4d5334b361d2fb9b0fe119a271345f658d58bcf60e48dc826103",
+          "mask_a_sha256": "e0f44c757a6e5d1445068eaba4d90402ba4c6f1f620c9d2f060318c4531ff17c",
+          "mask_b_sha256": "644d09980c56ead38d8587160ead4c7457617753864ce507a68922368e2a5fe1"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "pixel_sha256": "d94e6f56573d4d5334b361d2fb9b0fe119a271345f658d58bcf60e48dc826103",
+          "mask_a_sha256": "e0f44c757a6e5d1445068eaba4d90402ba4c6f1f620c9d2f060318c4531ff17c",
+          "mask_b_sha256": "644d09980c56ead38d8587160ead4c7457617753864ce507a68922368e2a5fe1"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "pixel_sha256": "d94e6f56573d4d5334b361d2fb9b0fe119a271345f658d58bcf60e48dc826103",
+          "mask_a_sha256": "e0f44c757a6e5d1445068eaba4d90402ba4c6f1f620c9d2f060318c4531ff17c",
+          "mask_b_sha256": "644d09980c56ead38d8587160ead4c7457617753864ce507a68922368e2a5fe1"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 9,
+      "source": "9",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/9_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/9_r.jpg"
+      ],
+      "input_sha256": [
+        "d6da8fcf5912f74a2dcdffe936355f71b9b41b68530af95a8bdb6b992cd91977",
+        "c89fd458943c4687bed4ff9aef0850b2a459b59805d133d894dfc72a049ca759"
+      ],
+      "H": [
+        [
+          0.8629285645396063,
+          -0.21147695492050453,
+          -119.58267333820773
+        ],
+        [
+          -0.1312533780839538,
+          0.876865034856964,
+          77.14241357165915
+        ],
+        [
+          8.850408720791307e-05,
+          -0.0004249943086926116,
+          1.060934829604832
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.03641184224905749,
+            34.57228801975043,
+            0.9260223740258395,
+            0.041613626044895165
+          ],
+          "pixel_sha256": "0d496e8a29becb8aeaa27646ec87abba87f5a298acf8019db04d08b1a475b0d6",
+          "mask_a_sha256": "6f12027509f1c6ca4a573f0f6399d78fc11b5fd351c77a8b8aafece800f6b625",
+          "mask_b_sha256": "fd37c1469e6145a24341b0d0bb2c43d89e19d52b33ca5431f8e5d7e8fb527d62"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "pixel_sha256": "1e155447ce5119924e6087f6d3f299c1e0c87c3e6e34b2ee99300612dcc765b9",
+          "mask_a_sha256": "12a247b04313161aff147a686d4daafee1dcc0958c8c454df5d8a133e84e491a",
+          "mask_b_sha256": "d6230c97a77da2b917349ed67997cb7e300b0ab8d073236327d399b1dec113dc"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.03929393436387472,
+            34.20228656189553,
+            0.922518560090806,
+            0.04120747019109848
+          ],
+          "pixel_sha256": "4af804d74c5072a1309af409795615eb37ec5fc0138e04468f99afc44c05c3e7",
+          "mask_a_sha256": "fd6002cb5392362941f8eadd5d9a67d27d6b6c9293a2f1f236c7360f81fbd552",
+          "mask_b_sha256": "f1eaa2ea28116f53b0673029610ea1d51f53f81406a1f2e1d93b63201881f361"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "pixel_sha256": "1e155447ce5119924e6087f6d3f299c1e0c87c3e6e34b2ee99300612dcc765b9",
+          "mask_a_sha256": "12a247b04313161aff147a686d4daafee1dcc0958c8c454df5d8a133e84e491a",
+          "mask_b_sha256": "d6230c97a77da2b917349ed67997cb7e300b0ab8d073236327d399b1dec113dc"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.03929393436387472,
+            34.20228656189553,
+            0.922518560090806,
+            0.04120747019109848
+          ],
+          "pixel_sha256": "4af804d74c5072a1309af409795615eb37ec5fc0138e04468f99afc44c05c3e7",
+          "mask_a_sha256": "fd6002cb5392362941f8eadd5d9a67d27d6b6c9293a2f1f236c7360f81fbd552",
+          "mask_b_sha256": "f1eaa2ea28116f53b0673029610ea1d51f53f81406a1f2e1d93b63201881f361"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "pixel_sha256": "1e155447ce5119924e6087f6d3f299c1e0c87c3e6e34b2ee99300612dcc765b9",
+          "mask_a_sha256": "12a247b04313161aff147a686d4daafee1dcc0958c8c454df5d8a133e84e491a",
+          "mask_b_sha256": "d6230c97a77da2b917349ed67997cb7e300b0ab8d073236327d399b1dec113dc"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 10,
+      "source": "10",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/10_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/10_r.jpg"
+      ],
+      "input_sha256": [
+        "18806fce25b9ee40d74da2e4d55eb0c20f9218048fe0804ba20d341b37066bde",
+        "7dedcd161d36a48bb1ae77b92e00f8b3ce263ed3c86fbbca1fb224c53f1766a5"
+      ],
+      "H": [
+        [
+          0.4958810189631415,
+          0.022119982637030147,
+          221.47255663285412
+        ],
+        [
+          -0.17961712717632372,
+          0.8913976328137201,
+          65.08021460306374
+        ],
+        [
+          -0.0007579476385302087,
+          -4.878128073108394e-05,
+          1.202714770114143
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.14670010359715685,
+            23.04117042267081,
+            0.48414064573771187,
+            0.2400813928594722
+          ],
+          "pixel_sha256": "441e76bed3f49ac9a411f65245286702ec412169e72c8677fb9d909f90df7f0f",
+          "mask_a_sha256": "f79cb54f643875cf9568e3a1e92584bf5992a4ae5c12b67a85b780efbb8063f6",
+          "mask_b_sha256": "a4b357918d8fdd7c185475fdd19436ca8eb26928388252f6aff88eef751c95d3"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "pixel_sha256": "da91a145f66f118f1a5c136ed82b6feb559b2f0b50035f53c7213e9f76b56b0a",
+          "mask_a_sha256": "1b2d3a163acff5eb78fade49caacbb302dbf453ca4d141d70f9f13c7a051c4b8",
+          "mask_b_sha256": "0199c1043c19476e321adee8e988bcad1f7802a239be054d985a7062edac0d39"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "pixel_sha256": "da91a145f66f118f1a5c136ed82b6feb559b2f0b50035f53c7213e9f76b56b0a",
+          "mask_a_sha256": "1b2d3a163acff5eb78fade49caacbb302dbf453ca4d141d70f9f13c7a051c4b8",
+          "mask_b_sha256": "0199c1043c19476e321adee8e988bcad1f7802a239be054d985a7062edac0d39"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "pixel_sha256": "da91a145f66f118f1a5c136ed82b6feb559b2f0b50035f53c7213e9f76b56b0a",
+          "mask_a_sha256": "1b2d3a163acff5eb78fade49caacbb302dbf453ca4d141d70f9f13c7a051c4b8",
+          "mask_b_sha256": "0199c1043c19476e321adee8e988bcad1f7802a239be054d985a7062edac0d39"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "pixel_sha256": "da91a145f66f118f1a5c136ed82b6feb559b2f0b50035f53c7213e9f76b56b0a",
+          "mask_a_sha256": "1b2d3a163acff5eb78fade49caacbb302dbf453ca4d141d70f9f13c7a051c4b8",
+          "mask_b_sha256": "0199c1043c19476e321adee8e988bcad1f7802a239be054d985a7062edac0d39"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "pixel_sha256": "da91a145f66f118f1a5c136ed82b6feb559b2f0b50035f53c7213e9f76b56b0a",
+          "mask_a_sha256": "1b2d3a163acff5eb78fade49caacbb302dbf453ca4d141d70f9f13c7a051c4b8",
+          "mask_b_sha256": "0199c1043c19476e321adee8e988bcad1f7802a239be054d985a7062edac0d39"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 11,
+      "source": "11",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/11_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/11_r.jpg"
+      ],
+      "input_sha256": [
+        "6bae4db042fbbcd37440b754331447e8418d0eb458b297ae3488ce097b9cdbf9",
+        "2f0c2fc6d2fbbc52980e7715051ab7128ef450dbec15a29d50b80c93d69f9f2e"
+      ],
+      "H": [
+        [
+          0.9398984916130306,
+          0.028352939220418854,
+          52.71538301827557
+        ],
+        [
+          -0.04690613301908062,
+          1.0121108078791425,
+          -5.090678246326875
+        ],
+        [
+          -0.00018387521350105243,
+          5.33807221718059e-05,
+          1.030056507543403
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.08626485854509831,
+            27.03314804818494,
+            0.7520385469255225,
+            0.21321679232186005
+          ],
+          "pixel_sha256": "45dae8a23fdd2f7b8717817dc6998e89660dafe08ddbec4889a982948a44d657",
+          "mask_a_sha256": "5ce15c82042e0cc425d28567e599463cc4942f3229c3b7817aa941d560b3a424",
+          "mask_b_sha256": "f9ae15697df52c917ce09daa59c5b1f067dcd15e4d5b7188b5909c101784e6bb"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08324455864655468,
+            27.310124941162098,
+            0.7649172079793088,
+            0.21245341670075923
+          ],
+          "pixel_sha256": "fe73c6bebc41bc7fb8871c1fe6b4109b4d564ad82b11b3f4f98351924e9865f3",
+          "mask_a_sha256": "b94e1b59b1b6101ae014743c1d3f63a0cf82d3db5688a6bc838a3a00abea82c3",
+          "mask_b_sha256": "e1e8aed1fe4eeaf064533408612a39b828de645c2ca4351a0274524e01049f68"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "pixel_sha256": "de4f196957bba730d6a0402e15001a023e3a4fa9008f8022e5892a986836b0eb",
+          "mask_a_sha256": "faf4a40a5905f906c1d6977b28915d33a3124573120ebfd312e3bb52c3a3491a",
+          "mask_b_sha256": "170a920395eb5b7998866fe939dfefeaddfd46748163b372eef2ea1c5a748fe5"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08341065152327996,
+            27.286641460536938,
+            0.7646331792056721,
+            0.20735951604138464
+          ],
+          "pixel_sha256": "b5ffdf116443289520942a995a3f8dfcfaf61d953df80e358f1cd824a5f84f37",
+          "mask_a_sha256": "80d643aed41d451147fb0f4a3da031ac2345b8e39b0820fb655bd460afcd8ca2",
+          "mask_b_sha256": "2573dec637fc3a0ee0f1f6be069f15a4e67a85b308a698b11b813e59646e427e"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "pixel_sha256": "de4f196957bba730d6a0402e15001a023e3a4fa9008f8022e5892a986836b0eb",
+          "mask_a_sha256": "faf4a40a5905f906c1d6977b28915d33a3124573120ebfd312e3bb52c3a3491a",
+          "mask_b_sha256": "170a920395eb5b7998866fe939dfefeaddfd46748163b372eef2ea1c5a748fe5"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "pixel_sha256": "de4f196957bba730d6a0402e15001a023e3a4fa9008f8022e5892a986836b0eb",
+          "mask_a_sha256": "faf4a40a5905f906c1d6977b28915d33a3124573120ebfd312e3bb52c3a3491a",
+          "mask_b_sha256": "170a920395eb5b7998866fe939dfefeaddfd46748163b372eef2ea1c5a748fe5"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 12,
+      "source": "12",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/12_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/12_r.jpg"
+      ],
+      "input_sha256": [
+        "b60fe54853872418364fd43242dd542ed603f510bbdfc310dce4d9ccb3039422",
+        "08c1806d247a5d768b13ffbd205fef0283029206e025b4f8b65d1754c0db33ba"
+      ],
+      "H": [
+        [
+          1.1628652440910734,
+          -0.003803421486809658,
+          -485.9226447962255
+        ],
+        [
+          0.21111325162691946,
+          0.9608665699030517,
+          -113.49776436454344
+        ],
+        [
+          0.0006193919100868151,
+          -3.3365370261254616e-05,
+          0.5755581558413589
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.07712350906796021,
+            26.691232117233913,
+            0.8820276100989302,
+            0.05567122129692273
+          ],
+          "pixel_sha256": "5ff5b01cf4de0b7709ba237647acede5e9ee2266f0cfb8c296e4bfb96a048daf",
+          "mask_a_sha256": "b7454b39f7fc896db55af788153610b5cb6a86578ce785c51551cb9739ab30cf",
+          "mask_b_sha256": "5e27e63c4bd479156db22d913ff00cc5ed99c7430fbd16d016fae0261a848c54"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.07704278977848898,
+            26.704862822353927,
+            0.8836308471628807,
+            0.055100987589289906
+          ],
+          "pixel_sha256": "1bb75ca5cca7a49525b4be7628a0c1c3039726ab4c7289919c3dec2169ec6ab9",
+          "mask_a_sha256": "93ffae91054b0f207573fc697cb66f97be477032d102c0d9cb1a498039f064cb",
+          "mask_b_sha256": "1ce2896d3d84b3e8f11d8dc823423221f9bc0c4c08d5bc2daa967297f1d607a3"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "pixel_sha256": "102993c3b38de663bfc976257aefe9ebf0fe49d1d2020f2d6362877647826335",
+          "mask_a_sha256": "750ec8ca76860f54ab79936692c06a4cfdf0240cd04ef087f1a878284361ee63",
+          "mask_b_sha256": "732430862683d50b7bc480429f2ff54dcfa187630d863ac9ab9814a38de2726e"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.07704278977848898,
+            26.704862822353927,
+            0.8836308471628807,
+            0.055100987589289906
+          ],
+          "pixel_sha256": "1bb75ca5cca7a49525b4be7628a0c1c3039726ab4c7289919c3dec2169ec6ab9",
+          "mask_a_sha256": "93ffae91054b0f207573fc697cb66f97be477032d102c0d9cb1a498039f064cb",
+          "mask_b_sha256": "1ce2896d3d84b3e8f11d8dc823423221f9bc0c4c08d5bc2daa967297f1d607a3"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "pixel_sha256": "102993c3b38de663bfc976257aefe9ebf0fe49d1d2020f2d6362877647826335",
+          "mask_a_sha256": "750ec8ca76860f54ab79936692c06a4cfdf0240cd04ef087f1a878284361ee63",
+          "mask_b_sha256": "732430862683d50b7bc480429f2ff54dcfa187630d863ac9ab9814a38de2726e"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "pixel_sha256": "102993c3b38de663bfc976257aefe9ebf0fe49d1d2020f2d6362877647826335",
+          "mask_a_sha256": "750ec8ca76860f54ab79936692c06a4cfdf0240cd04ef087f1a878284361ee63",
+          "mask_b_sha256": "732430862683d50b7bc480429f2ff54dcfa187630d863ac9ab9814a38de2726e"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 13,
+      "source": "13",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/13_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/13_r.jpg"
+      ],
+      "input_sha256": [
+        "38621bbe53947086f41d8f0a0f06b123854389f73fd92d7b0c188bdfb6230c96",
+        "cc05b33f941eb9a057010fba92e2242c9839905f2ae8832dceae59cb2cc5fffa"
+      ],
+      "H": [
+        [
+          -1.3475912636190388,
+          0.3809765574499696,
+          890.1947323933497
+        ],
+        [
+          -2.068487342604794,
+          0.15250925643832575,
+          1326.269121548154
+        ],
+        [
+          -0.004873745324904409,
+          0.0009173529682698547,
+          3.199300930401957
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.723870610467073,
+            0.048581392233190114
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "pixel_sha256": "92c9fe57af1bce47e625fe4f74aeb02d1eb4750aedbda24b06f43f885b0a7cb1",
+          "mask_a_sha256": "652128f7082617547f9b3a31e94b3bfcff324447b608242633a14336c1b8fcb3",
+          "mask_b_sha256": "752c5831ff4246935229d67186433cdf4893ba77656c811b3ebc2fb4c56bb5fa"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 14,
+      "source": "14",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/14_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/14_r.jpg"
+      ],
+      "input_sha256": [
+        "00a293c8724b596e25113066a4a323e30da3ec569c5bf0ea7eebcdeda54200c3",
+        "0c63ef36fff03e51aaa06d3cf9f8bd8e03e1608ad0276f3c61cdac2ce44b3776"
+      ],
+      "H": [
+        [
+          0.9107137626680483,
+          -0.03987831901092944,
+          -155.86854659878585
+        ],
+        [
+          -0.02436363841352251,
+          0.8467165803981624,
+          -10.354378334912933
+        ],
+        [
+          -0.00010823544407617276,
+          -9.683800413819784e-05,
+          1.0940173098284478
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.052747071810951784,
+            29.729262252041586,
+            0.7597616028734488,
+            0.1381819552676012
+          ],
+          "pixel_sha256": "905c9556ad03d4aa1cd4bad359c1a460f2936ebaee0fe99338f2df5c7e1ded27",
+          "mask_a_sha256": "9d4ddedb6ea7d94edfa3630618ddd292855736d18515aad426296ea289b3598c",
+          "mask_b_sha256": "f885c8d4eb77f32e89193b5f7e26e32a813546ef2f987c43949716f402e53c94"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.050085177533779265,
+            29.956908555216568,
+            0.7754550397768384,
+            0.14401807811254774
+          ],
+          "pixel_sha256": "45fcf0882841451013ba877994d36664dc69cd21e1a7bb2542f473c7475ba617",
+          "mask_a_sha256": "a8e3f650b81e6d65bc6049bd704de6b348493c7e903165acc448a86a32155b54",
+          "mask_b_sha256": "81a6acbb113d76c100ec2ed46b53a12ac2280f7239498682cde0f314d18770fd"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0493759730326906,
+            29.978452303685753,
+            0.774080180049336,
+            0.1383887726167821
+          ],
+          "pixel_sha256": "ebcd506a1307dadf5cccb3d5c9ab81de8f462d53d554a35f092398e85720879f",
+          "mask_a_sha256": "7b051d67ad7ae779e8cf7d9a39427e3d782f58b3aa71683eb742bbebd47cc071",
+          "mask_b_sha256": "05bc0e4caf4c1c0f1fe3b379239a8e313a1f992b80092be4ea4cb3dfd4b75954"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04974653320427664,
+            29.910569228540158,
+            0.7765866981720536,
+            0.13771414991891057
+          ],
+          "pixel_sha256": "5bed640d7dbbd8f5715abee77dec9906be070643941355047d18b6d0b9ff3ebb",
+          "mask_a_sha256": "a9a3e3325062af86d66b890af28a37d57c6067b9bf8632796e7546a4e9d0e787",
+          "mask_b_sha256": "21f7b17ef6410e76ddaa4212a82dd410b8d968472f3f00072ac9487da3385a3f"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.0493759730326906,
+            29.978452303685753,
+            0.774080180049336,
+            0.1383887726167821
+          ],
+          "pixel_sha256": "ebcd506a1307dadf5cccb3d5c9ab81de8f462d53d554a35f092398e85720879f",
+          "mask_a_sha256": "7b051d67ad7ae779e8cf7d9a39427e3d782f58b3aa71683eb742bbebd47cc071",
+          "mask_b_sha256": "05bc0e4caf4c1c0f1fe3b379239a8e313a1f992b80092be4ea4cb3dfd4b75954"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04974653320427664,
+            29.910569228540158,
+            0.7765866981720536,
+            0.13771414991891057
+          ],
+          "pixel_sha256": "5bed640d7dbbd8f5715abee77dec9906be070643941355047d18b6d0b9ff3ebb",
+          "mask_a_sha256": "a9a3e3325062af86d66b890af28a37d57c6067b9bf8632796e7546a4e9d0e787",
+          "mask_b_sha256": "21f7b17ef6410e76ddaa4212a82dd410b8d968472f3f00072ac9487da3385a3f"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 15,
+      "source": "15",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/15_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/15_r.jpg"
+      ],
+      "input_sha256": [
+        "5ef80d60901aec47c4ec067b573c90efcc1a30488c33fbf165bff1ac00060195",
+        "156e52784fc7bb37dcec8f344353fa2699c1165f011e9bf8ab1d85f1c23ce279"
+      ],
+      "H": [
+        [
+          0.9964929943745359,
+          -0.12184330080503063,
+          -29.807764905099727
+        ],
+        [
+          0.00262486768846116,
+          1.0084716821459685,
+          -8.069712751583438
+        ],
+        [
+          3.5804415668190274e-06,
+          9.844234978873701e-06,
+          0.9897464586321054
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.01423163224902077,
+            43.789594262324826,
+            0.9698411824636649,
+            0.008145750868461935
+          ],
+          "pixel_sha256": "3319d51282822d1bc60c37bf0fc635e714b041c6d4e11ca00bfa7b9515c4a833",
+          "mask_a_sha256": "dde165d8bf9f93afd1c724f4c4a29ca8e2e967a9571ce0cb277a8708d1df77ed",
+          "mask_b_sha256": "5c35dc2b6936d19e8ce81fd2f083ee0f72f75b518de4b95940ef500ce7969bed"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.013514535970383093,
+            44.018432826460234,
+            0.9719769705242244,
+            0.007696590411837771
+          ],
+          "pixel_sha256": "27beccdc864095b8a10f6224886082c7193e6b2b924e31e099e652c7349b2b14",
+          "mask_a_sha256": "17bd6a9c251531f96f2a65aa5086c8d56abafa947c7210cfbd5775c193322127",
+          "mask_b_sha256": "26d3c60b8dc52ee68e098319282b229fff139bd4f00e4b3319ba0f173ce33abe"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.01372733433220326,
+            43.82507345647002,
+            0.9705197076411519,
+            0.007915739903227479
+          ],
+          "pixel_sha256": "b4be7d3ae99992963e97fb3fd97aad267b725f6162f46d880931730b44e172e6",
+          "mask_a_sha256": "8f63182d9d9c0f0ab57c7a1294c08f9dc13667c4f8a01b63b00e429e3b3ee874",
+          "mask_b_sha256": "71b9c258fbf044fd1615a6f36f4e34584167b13f175c0a6f8a344f5e6f1046d4"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.01354848430743892,
+            44.02001617837547,
+            0.9719685969091644,
+            0.007623605827236391
+          ],
+          "pixel_sha256": "4456a27ab263c8693a4c53aee97ac1ea8c3ddafdda1b10ca110d54ae8742a3cc",
+          "mask_a_sha256": "838f8ef772100c20fb9300b900121ba20622b07ec5f183ce8a1c7ca89bd2accd",
+          "mask_b_sha256": "e7644c4a8763213e8e0b304cb9cdc2bf5633f8172932ff96970b263cb6c887f8"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.01372733433220326,
+            43.82507345647002,
+            0.9705197076411519,
+            0.007915739903227479
+          ],
+          "pixel_sha256": "b4be7d3ae99992963e97fb3fd97aad267b725f6162f46d880931730b44e172e6",
+          "mask_a_sha256": "8f63182d9d9c0f0ab57c7a1294c08f9dc13667c4f8a01b63b00e429e3b3ee874",
+          "mask_b_sha256": "71b9c258fbf044fd1615a6f36f4e34584167b13f175c0a6f8a344f5e6f1046d4"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.013493197834340272,
+            43.929635822313045,
+            0.971109682844853,
+            0.0077677372799765465
+          ],
+          "pixel_sha256": "392015ac7341eb4f849aad92166a0676c52bfe2c715a2cdcd33b4db7c8d1aaec",
+          "mask_a_sha256": "3f0473e73e53ff8ccc4cc0404c805d04986923180424b90f7e4891436bd80f42",
+          "mask_b_sha256": "cebd5b5db330aa6f6a4d0fff629d70d3dab45bcbda89186e6a270df91fa26774"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 16,
+      "source": "16",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/16_l.JPG",
+        "third_party/LPAM_seam-cutting-main/Imgs/16_r.JPG"
+      ],
+      "input_sha256": [
+        "65a0196c506e0712f86ce1f9199456aa637e655fcd6cfe00ed736fdcd58fe363",
+        "28844971430b95606268d80c10c137f7b0e41f8d09a428c54b139a87f99ac98f"
+      ],
+      "H": [
+        [
+          1.0162913859233837,
+          -0.23426792226092175,
+          -329.8668645529287
+        ],
+        [
+          0.03592950936469568,
+          0.9664136184938502,
+          -11.326867007869474
+        ],
+        [
+          0.00010567679319486269,
+          -1.6873150745731106e-05,
+          0.9224968268173279
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0874738389559377,
+            25.704522194453443,
+            0.8281988142305022,
+            0.1313436419968224
+          ],
+          "pixel_sha256": "29da337588e25708ea0230c1d87dc194c7d952033a0f7f7b42f948a901243a31",
+          "mask_a_sha256": "c090a5f06b55b1167edb32c56c830e0abfa40ef0a86719806e630b74fd4048b4",
+          "mask_b_sha256": "6d8f02e9ee90e659d6807c9d3c18191d987bf5a4a7ca769969c7c2e6e3362498"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08498525202917151,
+            26.108361480728913,
+            0.8377944296962926,
+            0.12995249484744753
+          ],
+          "pixel_sha256": "8843e74f5dc3081a839827f42af060c3f1872230735d7f06434ed4d7348458b4",
+          "mask_a_sha256": "c63f95f5d6e5c7287cfdc25774a2f108286f81b8e6e822b85b67e61997c62732",
+          "mask_b_sha256": "6c3e8de084ff3eed784193a646e650ea8241619ea68ad72b3bfafe241d8d1630"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "pixel_sha256": "6456a073c0ff457ced81d46a5fc3434cc3da265bcc5dd143fa8f65d1b6f77525",
+          "mask_a_sha256": "18c420bdeaa7c4a300cd31da3c7d37c39bc33628afe6a49a90224ce2f2c5d790",
+          "mask_b_sha256": "d880737267218ed7c4f91bedf37a07f876f6f755d44451ebcfaede419a41cc89"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "pixel_sha256": "6456a073c0ff457ced81d46a5fc3434cc3da265bcc5dd143fa8f65d1b6f77525",
+          "mask_a_sha256": "18c420bdeaa7c4a300cd31da3c7d37c39bc33628afe6a49a90224ce2f2c5d790",
+          "mask_b_sha256": "d880737267218ed7c4f91bedf37a07f876f6f755d44451ebcfaede419a41cc89"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09107838333339678,
+            25.327496354466458,
+            0.8255210971309024,
+            0.13511795110877634
+          ],
+          "pixel_sha256": "7a2150d40efce881be0dafc258e06626c13b2393d9347f878906a624e711626e",
+          "mask_a_sha256": "c61d92d0d3d910fd6a88d6c61ff52265acc3a7e5e0d7d8f158b05cf6aa8e5e7b",
+          "mask_b_sha256": "a94a40266a426da10578e9a3bd5b9e31fa3dacc803c440a33af2431728ce0955"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "pixel_sha256": "6456a073c0ff457ced81d46a5fc3434cc3da265bcc5dd143fa8f65d1b6f77525",
+          "mask_a_sha256": "18c420bdeaa7c4a300cd31da3c7d37c39bc33628afe6a49a90224ce2f2c5d790",
+          "mask_b_sha256": "d880737267218ed7c4f91bedf37a07f876f6f755d44451ebcfaede419a41cc89"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 17,
+      "source": "17",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/17_l.JPG",
+        "third_party/LPAM_seam-cutting-main/Imgs/17_r.JPG"
+      ],
+      "input_sha256": [
+        "bbec060a43de583d76ef4c7d2b7f8d0adf4ffbae09555382e343c61e345969f6",
+        "35332dad96433a74b2766b4fe0c39e1e21084d63eeaadfc99e3e71b95b8189a7"
+      ],
+      "H": [
+        [
+          1.1088865768202136,
+          -0.038136110827052275,
+          -338.5853973092518
+        ],
+        [
+          0.10876078515039926,
+          1.0003289490437068,
+          -88.81347045298007
+        ],
+        [
+          0.00041699359889771646,
+          5.082804476435466e-05,
+          0.729136310316929
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.09557661437703822,
+            23.53426950757956,
+            0.660541089962174,
+            0.09104349652760689
+          ],
+          "pixel_sha256": "bbd694f5061875fa17c5cec9bdddf39704bed19948721ad2ccf3cf2a46b0226e",
+          "mask_a_sha256": "d3a56e34470cd2dcead6588d906e1f60f3b2ea97b4e4260d78d4048b82ac7c6c",
+          "mask_b_sha256": "3a03b150138362a5d2ae904409a1d59853be60e02ab8b8232d413da93d90df21"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08812659896777221,
+            24.229738611506818,
+            0.7066745991896761,
+            0.07552684162116145
+          ],
+          "pixel_sha256": "4b1f1c532003766bbfecb993ed1ddc273ae3b52cc273e1a2ed4217093bb53ad0",
+          "mask_a_sha256": "83f97892a88827f8e4b3dab8871ff4cdd94efc14b158b57493e3d3048b1bc4fe",
+          "mask_b_sha256": "ceaa7264f89f39064f1c99fe3ef12c8ce6be12051ad7a39734f5648233077697"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.09003579723184559,
+            24.105305439592403,
+            0.7047153401592158,
+            0.07623573805390288
+          ],
+          "pixel_sha256": "e4131dec50aa74dc3c2481f7bc11b264f718eab3cdd205b02441744e5c80e9b5",
+          "mask_a_sha256": "77e4f422220f253716c2647a7b035804b1dc95b2b408270e4a6f72a88a6ccdbe",
+          "mask_b_sha256": "79fb99b97dc394893841bc2cf5d14890019df9fb2097205c6508a0446d6135d2"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08945639616419286,
+            24.136006725963693,
+            0.7062571199291127,
+            0.07518945278033533
+          ],
+          "pixel_sha256": "0346de3c2cafb63995dbae655a7a996ab67d7f31939687d9eb4f526759d73438",
+          "mask_a_sha256": "4accdbf5138ba2831c39806369ab9c2210578259a2ff58a2140794c797ae7bef",
+          "mask_b_sha256": "013a9e04119d2a8eef0cb4fa305159c62be8933659e977f4dfc5fb554b51ba2c"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09545457687597755,
+            23.487739598404158,
+            0.6723935882628281,
+            0.09500829451389256
+          ],
+          "pixel_sha256": "888aa66dcfc820845508c4ffc91f05176089c9209c8099b0cd4cdbeea20ae96b",
+          "mask_a_sha256": "6986ba2b4292c0c8d0e16ac7b6aa572030de4fedcbb8d96995914923ffb54c76",
+          "mask_b_sha256": "88722b863064f0842372d9674818ecbee4fce5a612ac5fd8b68c833a1f586c86"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08945639616419286,
+            24.136006725963693,
+            0.7062571199291127,
+            0.07518945278033533
+          ],
+          "pixel_sha256": "0346de3c2cafb63995dbae655a7a996ab67d7f31939687d9eb4f526759d73438",
+          "mask_a_sha256": "4accdbf5138ba2831c39806369ab9c2210578259a2ff58a2140794c797ae7bef",
+          "mask_b_sha256": "013a9e04119d2a8eef0cb4fa305159c62be8933659e977f4dfc5fb554b51ba2c"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 18,
+      "source": "18",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/18_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/18_r.jpg"
+      ],
+      "input_sha256": [
+        "018ea5ac264af046842045573a8ef1d05c025f8ce3838a6b80447e9a3ae7e4ba",
+        "f093150432058d3a6043c2bcf05dbeb7787364d394fa194c0ab115b689820fcd"
+      ],
+      "H": [
+        [
+          1.0317382894624427,
+          0.02391251090620815,
+          -125.57378903816586
+        ],
+        [
+          0.04077214871848742,
+          0.9974099608913422,
+          -8.23814173844211
+        ],
+        [
+          0.00020737684217645103,
+          2.9356193274664273e-05,
+          0.9250944704430787
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650108,
+            0.1257185692541923
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "pixel_sha256": "b5860efe6c5528eb4cb865a1aa9e4c4335d32b26f62b2569329dd93f78348e81",
+          "mask_a_sha256": "b9a9da7944f5c5b3e4ecff16bec42de4483dea1f3a9a00db28bec2de28be1941",
+          "mask_b_sha256": "00b79a95e7385c5d311dfbb62cbb4b421d930be5503a2d7ebd467d5e48e2327b"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 19,
+      "source": "19",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/19_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/19_r.jpg"
+      ],
+      "input_sha256": [
+        "99fb5d25c7e3330261edd87550c9c6c4edbc42a57ba4e1582639cba89434683b",
+        "22beafdc8f5c7955cec1faf55a49721881cc0a35f11bb8ce72f480802c3592e7"
+      ],
+      "H": [
+        [
+          1.2129423204039944,
+          -0.04327409098189583,
+          -215.3799212883748
+        ],
+        [
+          0.0793751041934762,
+          1.08469031581745,
+          -67.08199911191642
+        ],
+        [
+          0.0005956281612300702,
+          -0.000123969873786306,
+          0.7842746207042467
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.12557574896800716,
+            21.76307000448762,
+            0.5908498062502813,
+            0.15812879778874803
+          ],
+          "pixel_sha256": "847ef0a25016655dad2cdcf236e2ce64f656eceeb9f123661f23b7ca446c6752",
+          "mask_a_sha256": "8b24864ea1c557566cf7b72fed677d05393163771546159f27ce429dd1c707aa",
+          "mask_b_sha256": "ce5651998ad7f93ea328bfbaa6f578684fc862665ba05c6888b4b9d35cdcf649"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "pixel_sha256": "443917cb2bd4faed960de586f16aad7ab8a1f070eaa573fb8f9263446bbbc0bb",
+          "mask_a_sha256": "2e03b5a7b763ca56cd2f2506f16f6e978d11174c3aa59844a74adf84ccab416d",
+          "mask_b_sha256": "bde1bdefed268a0ddd33dd2d59791a20dcd41bd8270fc42a4aee4e64599627d3"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.12381049417787919,
+            21.889304001187877,
+            0.5956604943837145,
+            0.14993939493601227
+          ],
+          "pixel_sha256": "3fffa03d3907fdfea2ee4e6b60ba397389875b9c1caeed93c2eab3d5eadbf8fd",
+          "mask_a_sha256": "3ea61840230b6c1a40ab8e972ea20bae029e2fb0a199d33712bbe405c1603e56",
+          "mask_b_sha256": "8801394476e2985b6b317c39ca107738cd9325e2c0ef57374552255302a7374f"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "pixel_sha256": "443917cb2bd4faed960de586f16aad7ab8a1f070eaa573fb8f9263446bbbc0bb",
+          "mask_a_sha256": "2e03b5a7b763ca56cd2f2506f16f6e978d11174c3aa59844a74adf84ccab416d",
+          "mask_b_sha256": "bde1bdefed268a0ddd33dd2d59791a20dcd41bd8270fc42a4aee4e64599627d3"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.12381049417787919,
+            21.889304001187877,
+            0.5956604943837145,
+            0.14993939493601227
+          ],
+          "pixel_sha256": "3fffa03d3907fdfea2ee4e6b60ba397389875b9c1caeed93c2eab3d5eadbf8fd",
+          "mask_a_sha256": "3ea61840230b6c1a40ab8e972ea20bae029e2fb0a199d33712bbe405c1603e56",
+          "mask_b_sha256": "8801394476e2985b6b317c39ca107738cd9325e2c0ef57374552255302a7374f"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "pixel_sha256": "443917cb2bd4faed960de586f16aad7ab8a1f070eaa573fb8f9263446bbbc0bb",
+          "mask_a_sha256": "2e03b5a7b763ca56cd2f2506f16f6e978d11174c3aa59844a74adf84ccab416d",
+          "mask_b_sha256": "bde1bdefed268a0ddd33dd2d59791a20dcd41bd8270fc42a4aee4e64599627d3"
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 20,
+      "source": "20",
+      "inputs": [
+        "third_party/LPAM_seam-cutting-main/Imgs/20_l.jpg",
+        "third_party/LPAM_seam-cutting-main/Imgs/20_r.jpg"
+      ],
+      "input_sha256": [
+        "9cb1a1a51c47ff86eb66f5a7c6ac8431f1563b937dcacb34fcf9cbe931ca16c1",
+        "3f8427a598f6b3e9061bdf97b41aa6d7ade624bce5f9d93203f4de27292e782d"
+      ],
+      "H": [
+        [
+          1.0090630418212903,
+          0.00797342586561926,
+          28.09447937120021
+        ],
+        [
+          0.002714002672454147,
+          1.0038195620506891,
+          9.064148980458521
+        ],
+        [
+          -2.5559673734294835e-05,
+          5.810304757652356e-05,
+          0.9992309932653558
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.08212243143571811,
+            27.56271352492469,
+            0.7727118658707812,
+            0.1957677469584436
+          ],
+          "pixel_sha256": "15734784619ddd22c1a051a0d5e273164e9c32eb62f00f0a450c900f0c4ff66f",
+          "mask_a_sha256": "7bb524d14904bd34493a622117a250b0c7bc571a953523d2166cc848d0f6ddd1",
+          "mask_b_sha256": "bd96ea25a3153c4edc96e75b020c103e430e16a84893a614962d3a03ef280fdd"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.0757780299212961,
+            27.999497805410076,
+            0.80141575922185,
+            0.159110237967652
+          ],
+          "pixel_sha256": "b55fb2f633e82a6d03ac779b2fd702d8c4e7a9934a84ba6bc4882373a5934627",
+          "mask_a_sha256": "11a7b8808bfc5bba68178059f88a746cf7101afab68449a8ef804f64e95cadca",
+          "mask_b_sha256": "d148456f955c8b419ae7e52aec3215009900ee40a061b5f3c79e8d418950a105"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "pixel_sha256": "a4753ecdcb9671e297ec1fb5cc6d5326cbba3b6224dca8e015cd258f139b49c4",
+          "mask_a_sha256": "d11b24f9d546ec71fa9f088cf8e866d473228ebf7eb57c6fe9a1d16d2b67a0fb",
+          "mask_b_sha256": "09d5a872c0e38c5fb1abe0897a52868790887cc1b3ed143d6649430b4710f64c"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "pixel_sha256": "a4753ecdcb9671e297ec1fb5cc6d5326cbba3b6224dca8e015cd258f139b49c4",
+          "mask_a_sha256": "d11b24f9d546ec71fa9f088cf8e866d473228ebf7eb57c6fe9a1d16d2b67a0fb",
+          "mask_b_sha256": "09d5a872c0e38c5fb1abe0897a52868790887cc1b3ed143d6649430b4710f64c"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "pixel_sha256": "a4753ecdcb9671e297ec1fb5cc6d5326cbba3b6224dca8e015cd258f139b49c4",
+          "mask_a_sha256": "d11b24f9d546ec71fa9f088cf8e866d473228ebf7eb57c6fe9a1d16d2b67a0fb",
+          "mask_b_sha256": "09d5a872c0e38c5fb1abe0897a52868790887cc1b3ed143d6649430b4710f64c"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "pixel_sha256": "a4753ecdcb9671e297ec1fb5cc6d5326cbba3b6224dca8e015cd258f139b49c4",
+          "mask_a_sha256": "d11b24f9d546ec71fa9f088cf8e866d473228ebf7eb57c6fe9a1d16d2b67a0fb",
+          "mask_b_sha256": "09d5a872c0e38c5fb1abe0897a52868790887cc1b3ed143d6649430b4710f64c"
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 1,
+      "source": "015",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/015_left.jpg",
+        "third_party/visibility_fresh/inputs/015_right.jpg"
+      ],
+      "input_sha256": [
+        "3695d59bf63f8d963295af830f151085d0f2cdaf22b05feee846f38a3d690e12",
+        "2e99ededc8eeac6f50cab8e19875362a1d695fdb7bc87b7e622289943e9e5779"
+      ],
+      "H": [
+        [
+          0.9975444289175812,
+          0.003987110989389158,
+          -107.36665088001439
+        ],
+        [
+          0.010428879134896318,
+          1.0069600772132483,
+          -4.719302946142438
+        ],
+        [
+          4.455892054808458e-05,
+          3.159506135061021e-06,
+          0.9882300742313693
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.05098967996272393,
+            38.50551237387497,
+            0.7600487512541598,
+            0.20601711278339196
+          ],
+          "pixel_sha256": "9aa093454da8d5753f159ad5d627e1bad0c858372390c6680ec6ea634a2a1dd5",
+          "mask_a_sha256": "43d83f510e4907436b24e402b7cf31fbb8b7f3b31e7c8be56b093703f94e6875",
+          "mask_b_sha256": "7bd74bec2fa5a70aefe7aecc5f7aaa7bb4032d03a8d670336721e29233b50363"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.044512408173065156,
+            55.57337272893365,
+            0.7831110873697269,
+            0.17040658050905036
+          ],
+          "pixel_sha256": "dce2024a83965bbec6dea56ffe59febd2f1cfda7a21bea14fc1c36ef9edc7d22",
+          "mask_a_sha256": "ce9fe2b152969986f0c0d32043ead548c1d9d251d21736e87b1e4d18f51dc8a8",
+          "mask_b_sha256": "3f941c68246762cbcc1f74d6d147e168591f93eec2ec5f1944a66b15a03b78c6"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.04566728474264326,
+            37.98775127479842,
+            0.777678122257935,
+            0.19925832345983346
+          ],
+          "pixel_sha256": "9497a52f8ec7c042dd257590ce05941624136b02b7024bff9d8753ac8d5b41b4",
+          "mask_a_sha256": "83b7d4d5a22063cbf7a66ae58cecb5022b20e7fdccafac9b694fc2317d5b2875",
+          "mask_b_sha256": "9d55c1ed5aca2c2fa2aa528b3f074e8884f045aa9acb6ed087eca9e76d2c6ac2"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "pixel_sha256": "9497a52f8ec7c042dd257590ce05941624136b02b7024bff9d8753ac8d5b41b4",
+          "mask_a_sha256": "e19c69806ed4fc06482064ccb9f29d9e190f7254c82c67de0c81e9317ae298fd",
+          "mask_b_sha256": "791cfebedd91059d9f2b83443c4e95d56c66ae3b0e4d2322cb2c433fa9e4066d"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.047539598074842634,
+            37.11686388792569,
+            0.7723160940414916,
+            0.20055044666733773
+          ],
+          "pixel_sha256": "9497a52f8ec7c042dd257590ce05941624136b02b7024bff9d8753ac8d5b41b4",
+          "mask_a_sha256": "1e72e562e37949b16f218450483e62c9de832f643e91b5268c3b524232f7f7f5",
+          "mask_b_sha256": "147dc9c23ceaad2fe6596a03e1bfddeb07137ae76d48902c93ea4d885bbb7f8f"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "pixel_sha256": "9497a52f8ec7c042dd257590ce05941624136b02b7024bff9d8753ac8d5b41b4",
+          "mask_a_sha256": "e19c69806ed4fc06482064ccb9f29d9e190f7254c82c67de0c81e9317ae298fd",
+          "mask_b_sha256": "791cfebedd91059d9f2b83443c4e95d56c66ae3b0e4d2322cb2c433fa9e4066d"
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 2,
+      "source": "017",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/017_left.jpg",
+        "third_party/visibility_fresh/inputs/017_right.jpg"
+      ],
+      "input_sha256": [
+        "39fa015571508ce82cc16eef844ae1d6bb72f3f46f29566fe5db71b5a8a0f453",
+        "d5aebdf112946cb45dfa271d28659f0e5a535483738271ad33c35c822b806c64"
+      ],
+      "H": [
+        [
+          1.0624951518892094,
+          -0.03027624992396859,
+          -109.41372995023382
+        ],
+        [
+          0.07953079648792331,
+          1.004174196119974,
+          -57.863174555320924
+        ],
+        [
+          0.00013005145398985955,
+          2.512775889625188e-05,
+          0.9262179823599298
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.03252314257104813,
+            38.849949460030324,
+            0.8917493357278864,
+            0.11515239259576177
+          ],
+          "pixel_sha256": "428137ef324e9a1a0c32851444dc60fd34511f6fc7136f1b83c94d04bdab1987",
+          "mask_a_sha256": "9641406072dd62ce8f9af083b867cf72a472d2976311ca3bfbdd6f505dbde266",
+          "mask_b_sha256": "0a0b32d649f1a2dc74988c0a8c5095986bb60fcbc1a7422d67a1236b313f59bb"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "pixel_sha256": "bdc2da35b97017a05e5aa6b90f40ef6452e72f29f49688184207f9020ae5766c",
+          "mask_a_sha256": "00dc11e488ca7367bf2fe89fe20aad86a61fefba0cd6144315698d7c56fc3ce7",
+          "mask_b_sha256": "2d6ac675fbef38d519c1f92964c3c8c5a65775268ffe6f7645a88f3e4fb98e2b"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "pixel_sha256": "bdc2da35b97017a05e5aa6b90f40ef6452e72f29f49688184207f9020ae5766c",
+          "mask_a_sha256": "00dc11e488ca7367bf2fe89fe20aad86a61fefba0cd6144315698d7c56fc3ce7",
+          "mask_b_sha256": "2d6ac675fbef38d519c1f92964c3c8c5a65775268ffe6f7645a88f3e4fb98e2b"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "pixel_sha256": "bdc2da35b97017a05e5aa6b90f40ef6452e72f29f49688184207f9020ae5766c",
+          "mask_a_sha256": "00dc11e488ca7367bf2fe89fe20aad86a61fefba0cd6144315698d7c56fc3ce7",
+          "mask_b_sha256": "2d6ac675fbef38d519c1f92964c3c8c5a65775268ffe6f7645a88f3e4fb98e2b"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "pixel_sha256": "bdc2da35b97017a05e5aa6b90f40ef6452e72f29f49688184207f9020ae5766c",
+          "mask_a_sha256": "00dc11e488ca7367bf2fe89fe20aad86a61fefba0cd6144315698d7c56fc3ce7",
+          "mask_b_sha256": "2d6ac675fbef38d519c1f92964c3c8c5a65775268ffe6f7645a88f3e4fb98e2b"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "pixel_sha256": "bdc2da35b97017a05e5aa6b90f40ef6452e72f29f49688184207f9020ae5766c",
+          "mask_a_sha256": "00dc11e488ca7367bf2fe89fe20aad86a61fefba0cd6144315698d7c56fc3ce7",
+          "mask_b_sha256": "2d6ac675fbef38d519c1f92964c3c8c5a65775268ffe6f7645a88f3e4fb98e2b"
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 3,
+      "source": "019",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/019_left.jpg",
+        "third_party/visibility_fresh/inputs/019_right.jpg"
+      ],
+      "input_sha256": [
+        "dbd03380a34dc9c6b0bd7f3a0ecf422ed7edcb12590c0c8c6c0c46c02ed69521",
+        "28a01996aafa948afbc879e1a63735a387ced7127f8a82e006e4ec66a489b4a1"
+      ],
+      "H": [
+        [
+          1.0202896448656018,
+          0.01604463417966972,
+          -100.21597577943479
+        ],
+        [
+          0.028368162895121164,
+          0.9953768891696794,
+          -18.18665204630898
+        ],
+        [
+          5.659117644970822e-05,
+          4.2868366000335396e-05,
+          0.9636567544291476
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.11134722578986932,
+            23.080463003336973,
+            0.5305217020160881,
+            0.32167461458757207
+          ],
+          "pixel_sha256": "a823540d963716d046a27e79ba3ad7a81f09f626f60ae1340955054bc3690662",
+          "mask_a_sha256": "fdc35152dd6b0e8ce22c41bc3fbee67bf3f3ba757bed5374396d1ab721327ee7",
+          "mask_b_sha256": "dd17b75053996bef7e224262e7fad33cd6f4c447dd8f237d0bd5d74dadd15267"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1114462350095778,
+            23.84906853721728,
+            0.5565495991678799,
+            0.29236426745545935
+          ],
+          "pixel_sha256": "48147bd4764930a0f6baabfc451e4e3d73273b3a597a21dd1466e3af4a40303f",
+          "mask_a_sha256": "bc5dbae72a8164fa93b6b30fa74d9a39b1d1251b49322f7cc64e6fc95e5b056f",
+          "mask_b_sha256": "b5b9b93b9cc2754c80e278eda9d13d61268e89ec680209ee059d03723365441b"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "pixel_sha256": "647df11a2bd36d8a0f7e853adce90f83979f0957993fa410f92bbb09ffb004a9",
+          "mask_a_sha256": "6765492d687238d77148f661415b24d27841a152a3044e5729610cdddfd3abf4",
+          "mask_b_sha256": "3ec7c61ec25083cecf8690382219b5acf8699f271f33d99812c6260622cc8237"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "pixel_sha256": "b4bd49a1d28ce769129b7acd7ddaa5897a62908257751fefde00d0a268dff680",
+          "mask_a_sha256": "7e8815e06e914aafb9732a218eec47fee7b37835cacb190388e4a02597adf02b",
+          "mask_b_sha256": "d060ffaa93d168beeebf947953807502d0e4582243726dd1e00827a5c9ac9639"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "pixel_sha256": "647df11a2bd36d8a0f7e853adce90f83979f0957993fa410f92bbb09ffb004a9",
+          "mask_a_sha256": "6765492d687238d77148f661415b24d27841a152a3044e5729610cdddfd3abf4",
+          "mask_b_sha256": "3ec7c61ec25083cecf8690382219b5acf8699f271f33d99812c6260622cc8237"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "pixel_sha256": "b4bd49a1d28ce769129b7acd7ddaa5897a62908257751fefde00d0a268dff680",
+          "mask_a_sha256": "7e8815e06e914aafb9732a218eec47fee7b37835cacb190388e4a02597adf02b",
+          "mask_b_sha256": "d060ffaa93d168beeebf947953807502d0e4582243726dd1e00827a5c9ac9639"
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 4,
+      "source": "021",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/021_left.jpg",
+        "third_party/visibility_fresh/inputs/021_right.jpg"
+      ],
+      "input_sha256": [
+        "acda3e7aa5a499e20989227158cbffc2f09bbf23ff58b759e5f4657e629f85a7",
+        "7f9a2a9cf2c08c93d8716341d55704cd8987cd0935b4471293a986ca0d3c5ca9"
+      ],
+      "H": [
+        [
+          1.0485492919831985,
+          -0.022381750500591966,
+          -424.17428184566114
+        ],
+        [
+          -0.022379715453844987,
+          1.0067253793442072,
+          10.967119203603668
+        ],
+        [
+          -2.4666044875297808e-05,
+          9.931976552771879e-06,
+          1.0092064997625134
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.06766589747251785,
+            30.852738846133988,
+            0.7990568725155754,
+            0.08396085527196614
+          ],
+          "pixel_sha256": "4dae3505fa25fd1393426e89b629bdcf09297b7892b36f5080f76ac4e64ec10e",
+          "mask_a_sha256": "55d2400aaead19ded13dfb2cdc1dcfdbefb9a07101af8e2ff37a911dd4667279",
+          "mask_b_sha256": "a0f76d7d5cd5d911a092b3707f6477cff3222c12d989ddde148bcafb2f3ce630"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "pixel_sha256": "a940cb799cb62a0d61bf5643c4e8016b37b40e7a896f176953f5d129adc80fcb",
+          "mask_a_sha256": "c68f47cbf66837a7b2636b10166261ac76e73cdb2a7702cf548704739e325838",
+          "mask_b_sha256": "a7bdd92e7ec93be7da6bdac6532952da39b508132b33d874d12c9cb079a30d88"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.04726089312767501,
+            32.0218609870548,
+            0.8363099876128145,
+            0.04526895431742192
+          ],
+          "pixel_sha256": "dd9afe6798f78601fd5ba5728f1e2a8e17015ad70aaae146d895e74c44a04ada",
+          "mask_a_sha256": "785b6e1aa5c322f46c5d52161cbac4329f080f7f1ef677be0cc66cfa0a0fba20",
+          "mask_b_sha256": "56a8b58d03d3434761e3c2be990ac8214dbfdc4932db17af91dcfe7809da9bc5"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "pixel_sha256": "a940cb799cb62a0d61bf5643c4e8016b37b40e7a896f176953f5d129adc80fcb",
+          "mask_a_sha256": "c68f47cbf66837a7b2636b10166261ac76e73cdb2a7702cf548704739e325838",
+          "mask_b_sha256": "a7bdd92e7ec93be7da6bdac6532952da39b508132b33d874d12c9cb079a30d88"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.06625314287715563,
+            30.94340416685254,
+            0.802113582821725,
+            0.07886899191201628
+          ],
+          "pixel_sha256": "d4697c2b751377a968c442700476bf26777e1c332de9b81b790e6844906cd033",
+          "mask_a_sha256": "a60a186bbe3504c5467fe5ef38c6ceaa6d045c0a2f87a9f443da04071e5bcb03",
+          "mask_b_sha256": "5b0fcc8210298d1821746c3cb30e808ec5834c9a013b7f9836759764a6231e53"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "pixel_sha256": "a940cb799cb62a0d61bf5643c4e8016b37b40e7a896f176953f5d129adc80fcb",
+          "mask_a_sha256": "c68f47cbf66837a7b2636b10166261ac76e73cdb2a7702cf548704739e325838",
+          "mask_b_sha256": "a7bdd92e7ec93be7da6bdac6532952da39b508132b33d874d12c9cb079a30d88"
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 5,
+      "source": "023",
+      "inputs": [
+        "third_party/visibility_fresh/inputs/023_left.jpg",
+        "third_party/visibility_fresh/inputs/023_right.jpg"
+      ],
+      "input_sha256": [
+        "94dbfefae3cf412bd6e97c6318ea700d1536d5510bc80146fe616b298df5d689",
+        "e8596864082921d81aaea725c53ff18c14facb38bffa05d41ad31eaf128990c0"
+      ],
+      "H": [
+        [
+          1.0291439113210783,
+          -0.0001959365269145549,
+          -104.24114281179008
+        ],
+        [
+          -0.0001741156812159239,
+          1.0024684520315905,
+          30.114733391411384
+        ],
+        [
+          1.919766350537671e-05,
+          1.8595521256371804e-05,
+          0.9848313944405432
+        ]
+      ],
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.05248619591178608,
+            29.698630839749672,
+            0.7965492524707328,
+            0.11798394978677322
+          ],
+          "pixel_sha256": "10f03a6b52a66c98b59e91d5b1188bbbac44dee33cc4639bbd81dad8da1939ef",
+          "mask_a_sha256": "57fb7d9932b238abf4a5de976e78c454a66d896166198b1bca57fe640af8e216",
+          "mask_b_sha256": "b39923ac4f593754519fc0d25340f667bab30a6a54add477d084fedf6794a669"
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.051080145515572516,
+            29.917914506679686,
+            0.8125315857815048,
+            0.10364633037334485
+          ],
+          "pixel_sha256": "d72cb507be532b83c21e144c5fee3180fc309d1b2353625d56ad499f3c273f95",
+          "mask_a_sha256": "6500c531359ef24261514b09f2fa8311204ab0636dea8f1d3ed905bc851a4e6b",
+          "mask_b_sha256": "5209b3f1ac8d366b4b93c0fce6492d293bcadc134a49765eb79f6485d6d37580"
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.052362944141319846,
+            29.720117594063748,
+            0.8027907361480393,
+            0.10784410214544086
+          ],
+          "pixel_sha256": "750ab898ea9ec949f530b3533ada2547b1bb13b25b953a037fda8271a4c8ee09",
+          "mask_a_sha256": "d7f1c4fd0464fe9c4d50838199dab299eeb643a3109bb1024860d6aefcda9a88",
+          "mask_b_sha256": "7eac7aada6e34d7d69236fdb09d8591a64ba772a98f41acbc1955d4e6cf151aa"
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "pixel_sha256": "239fba308fb6f2fe94f3c1cab9afc271365b95fe2d373e3c1f233447a1e1f4f8",
+          "mask_a_sha256": "b8736c41f7cbde6bbd528f9146b5bd50e9a09d46ea933f0ca52d2df010004edf",
+          "mask_b_sha256": "39083ef505207f42528838b80d955733de9ca0488f2532a8bd97b2009e5cef2c"
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.05357445976638602,
+            29.510542303782387,
+            0.7944349067900056,
+            0.11843783450593169
+          ],
+          "pixel_sha256": "f020797f4be3f2d7bcf7bfb0df59e1a3bec07a36eee3c84cf1fdc08844d2cc3b",
+          "mask_a_sha256": "4b60853288223c518b0d9527f281f10a0048a65c4262c3e5cb1a88aaf8fc3271",
+          "mask_b_sha256": "1cb1ba56199b2b1c18ab9ca914ab73989024d05518749a375d6fc811148f5f97"
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "pixel_sha256": "239fba308fb6f2fe94f3c1cab9afc271365b95fe2d373e3c1f233447a1e1f4f8",
+          "mask_a_sha256": "b8736c41f7cbde6bbd528f9146b5bd50e9a09d46ea933f0ca52d2df010004edf",
+          "mask_b_sha256": "39083ef505207f42528838b80d955733de9ca0488f2532a8bd97b2009e5cef2c"
+        }
+      ]
+    }
+  ]
+}
