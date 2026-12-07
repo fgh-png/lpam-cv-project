@@ -36,7 +36,8 @@ our complete-overlap gate. Changing the penalty weight cannot fix that gate.
 - Image Processing Toolbox and Computer Vision Toolbox24.2.
 - Pinned upstream LPAM, including the supplied Windows MEX files, and
   **VLFeat0.9.21**. Source rebuild of the MEX files has not been verified.
-- Python3.10+ for fetching/analysis: `python -m pip install -r requirements-analysis.txt`.
+- Python3.13 for the tested locked analysis environment. Fetching itself uses
+  only Python's standard library.
 
 No CUDA GPU or rented GPU server is required. MATLAB/toolbox licenses are not
 distributed. Respect all [third-party notices](docs/THIRD_PARTY_NOTICES.md).
@@ -52,6 +53,8 @@ source hashes and test references are included instead.
 Run from this repository root:
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-analysis-lock.txt
 powershell -File scripts/Fetch-Upstream.ps1
 powershell -File scripts/Fetch-VLFeat.ps1
 python scripts/fetch_visibility_fresh_inputs.py
