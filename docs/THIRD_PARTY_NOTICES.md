@@ -11,6 +11,10 @@ This is a student reproduction and extension, not the authors' official repo.
 - VLFeat 0.9.21: https://www.vlfeat.org/ . Retain its bundled COPYING file.
 - Example scenes are acquired with upstream; no new ownership is asserted.
   Preview figures are derived from these experiments and credited to LPAM.
+- Additional public validation images are from the Parallax-tolerant Image
+  Stitching dataset: https://web.cecs.pdx.edu/~fliu/project/stitch/dataset.html .
+  Raw validation images are fetched separately; selected derived comparisons
+  identify their source IDs and do not assert new image ownership.
 - MATLAB and its toolboxes require a valid MathWorks license and are not
   included. Precompiled MEX files are fetched with upstream; they are not
   represented as locally rebuilt binaries.

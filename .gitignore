@@ -1,5 +1,9 @@
 results/
 third_party/
+.venv/
+assets/local_structure/
+assets/geometry_selection*/
+assets/geometry_visibility*/
 *.log
 *.asv
 *.mexw64

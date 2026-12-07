@@ -16,9 +16,9 @@ history. This replaces the early regional-prototype checklist.
 | Score validity | All30 fresh outputs reconstructed; high-overlap audit | PSNR near-zero sensitivity; official scoring preserved |
 | Failures | Pair20 distortion, pair9 tradeoff, fresh015 car, invalid support | Mask-aware support is future work |
 | Code entry | run_project(left,right,output_dir,method) | Visibility default; no learned weights |
-| Clean replay |25-pair/six-method runner and output references | See DELIVERY_VERIFICATION.md for completion status |
-| Repeated timing | All20 three-method benchmark, three repetitions | See DELIVERY_VERIFICATION.md; not paper Table4 |
-| GitHub | Public repository, delivery branch prepared | Main synchronization follows completed verification |
+| Clean replay | 25 pairs/six methods, all150 comparisons passed | Same installed OS/MATLAB; see DELIVERY_VERIFICATION.md |
+| Repeated timing | All20, three methods, three repetitions; all180 outputs checked | Correction only; not end-to-end or paper Table4 |
+| GitHub | Main-method documentation, ablations, failures and verification included | Large dependencies/data/results are fetched or generated locally |
 | English report | Not generated at user request | PDF, real member details and final submission pending |
 
 The teacher imposes no numerical PSNR/SSIM threshold or exact paper-table

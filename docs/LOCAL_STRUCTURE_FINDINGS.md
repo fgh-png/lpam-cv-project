@@ -31,4 +31,4 @@ The next useful development experiment is **geometry-aware candidate ranking aga
 
 These five independent pairs must not be reused to tune the new rule and then described as untouched validation. Any new algorithm informed by these findings needs fresh independent inputs. No new algorithm or geometry penalty has been implemented in this audit.
 
-Artifacts: [numeric audit](../analysis/local_structure_audit.json), [domain table](LOCAL_STRUCTURE_AUDIT.md), [all crop sheets](../assets/local_structure/).
+Artifacts: [numeric audit](../analysis/local_structure_audit.json), [domain table](LOCAL_STRUCTURE_AUDIT.md). Full crop sheets are generated locally under `assets/local_structure/`; selected release comparisons are committed under `assets/release/`.

@@ -7,6 +7,8 @@ files=[]
 for folder,exts in [('matlab',{'.m'}),('scripts',{'.py','.ps1'}),('configs',{'.json'}),('docs',{'.md'})]:
     files += [f for f in (root/folder).rglob('*')if f.is_file()and f.suffix in exts]
 files += [f for f in (root/'analysis').glob('*.json')if not f.name.endswith('_manifest.json')]
+files += list((root/'analysis').glob('release_timing_*_v1.csv'))
+files += list((root/'assets/release').glob('*.svg'))
 files += [root/f for f in ['README.md','.gitignore','.gitattributes','requirements-analysis.txt','requirements-analysis-lock.txt','source_manifest.json']]
 files=sorted(set(files));records=[{'path':f.relative_to(root).as_posix(),'sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'bytes':f.stat().st_size}for f in files]
 if args.binary:

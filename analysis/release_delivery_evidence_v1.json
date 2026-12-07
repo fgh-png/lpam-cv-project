@@ -1,0 +1,2693 @@
+{
+  "status": "completed",
+  "tested_github_commit": "7fb244aad21bdab8a153104e072fa0fd974fa998",
+  "clean_source": "GitHub fixed-commit ZIP after Git transport reset; all171 delivered text files matched local published SHA256 before adding dependencies.",
+  "pairs": 25,
+  "methods_per_pair": 6,
+  "comparisons": 150,
+  "maximum_metric_error": 7.105427357601002e-15,
+  "maximum_H_error": 0,
+  "all_decoded_pixel_and_mask_hashes_match": true,
+  "upstream_files_verified": 141,
+  "dependency_paths": {
+    "run_project": "matlab/run_project.m",
+    "prepare_project_pair": "matlab/prepare_project_pair.m",
+    "apply_project_method": "matlab/apply_project_method.m",
+    "geometry_visibility_lpam": "matlab/geometry_visibility_lpam.m",
+    "mexDenseSIFT": "third_party/LPAM_seam-cutting-main/SIFTflow/mexDenseSIFT/mexDenseSIFT.mexw64",
+    "mexDiscreteFlow": "third_party/LPAM_seam-cutting-main/SIFTflow/mexDiscreteFlow/mexDiscreteFlow.mexw64",
+    "graphCutMex": "third_party/LPAM_seam-cutting-main/maxflow-v3.03.src/graphCutMex.mexw64",
+    "vl_sift": "third_party/vlfeat-0.9.21/toolbox/mex/mexw64/vl_sift.mexw64",
+    "homoRANSAC": "third_party/LPAM_seam-cutting-main/homoRANSAC.m"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.22621-SP0",
+    "python": "3.13.15",
+    "cpu": "AMD Ryzen 7 7840H with Radeon 780M Graphics",
+    "logical_processors": 16,
+    "scope": "Same installed MATLAB/toolboxes and OS; new GitHub commit source export, downloaded third-party/data, fresh Python venv. Pip wheel download cache may be reused."
+  },
+  "timing": {
+    "scope": "All20 native development pairs; serial correction only including candidate scoring and required geometry; excludes registration, initial seam, final evaluation, IO. One warmup per method on pair4; cyclic method order. Same installed MATLAB/toolboxes, normal desktop scheduling.",
+    "repeats": 3,
+    "runs": 180,
+    "summary": {
+      "lpam": {
+        "mean_of_pair_medians_seconds": 3.5355844049999994,
+        "median_of_pair_medians_seconds": 3.126712
+      },
+      "seam_only": {
+        "mean_of_pair_medians_seconds": 8.6906395,
+        "median_of_pair_medians_seconds": 7.68943685
+      },
+      "visibility": {
+        "mean_of_pair_medians_seconds": 8.820464285000002,
+        "median_of_pair_medians_seconds": 7.90423165
+      }
+    },
+    "pairs": [
+      {
+        "pair": 1,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 3.9581815,
+        "q25_seconds": 3.9152527499999996,
+        "q75_seconds": 4.06698135,
+        "minimum_seconds": 3.872324,
+        "maximum_seconds": 4.1757812
+      },
+      {
+        "pair": 1,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 14.3585572,
+        "q25_seconds": 14.3583419,
+        "q75_seconds": 14.48524055,
+        "minimum_seconds": 14.3581266,
+        "maximum_seconds": 14.6119239
+      },
+      {
+        "pair": 1,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 14.8064074,
+        "q25_seconds": 14.790040999999999,
+        "q75_seconds": 14.8527434,
+        "minimum_seconds": 14.7736746,
+        "maximum_seconds": 14.8990794
+      },
+      {
+        "pair": 2,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 4.2024642,
+        "q25_seconds": 4.1954591,
+        "q75_seconds": 4.21925435,
+        "minimum_seconds": 4.188454,
+        "maximum_seconds": 4.2360445
+      },
+      {
+        "pair": 2,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 12.5143978,
+        "q25_seconds": 12.421033,
+        "q75_seconds": 12.5605327,
+        "minimum_seconds": 12.3276682,
+        "maximum_seconds": 12.6066676
+      },
+      {
+        "pair": 2,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 12.9055094,
+        "q25_seconds": 12.68480435,
+        "q75_seconds": 12.93222605,
+        "minimum_seconds": 12.4640993,
+        "maximum_seconds": 12.9589427
+      },
+      {
+        "pair": 3,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 2.9910263,
+        "q25_seconds": 2.97710035,
+        "q75_seconds": 3.1313444,
+        "minimum_seconds": 2.9631744,
+        "maximum_seconds": 3.2716625
+      },
+      {
+        "pair": 3,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 5.3696443,
+        "q25_seconds": 5.32329075,
+        "q75_seconds": 5.4912258000000005,
+        "minimum_seconds": 5.2769372,
+        "maximum_seconds": 5.6128073
+      },
+      {
+        "pair": 3,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 5.5894298,
+        "q25_seconds": 5.5426061,
+        "q75_seconds": 5.61823055,
+        "minimum_seconds": 5.4957824,
+        "maximum_seconds": 5.6470313
+      },
+      {
+        "pair": 4,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 3.1443046,
+        "q25_seconds": 3.1274402500000003,
+        "q75_seconds": 3.17230805,
+        "minimum_seconds": 3.1105759,
+        "maximum_seconds": 3.2003115
+      },
+      {
+        "pair": 4,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 11.7418458,
+        "q25_seconds": 11.508728999999999,
+        "q75_seconds": 12.03328075,
+        "minimum_seconds": 11.2756122,
+        "maximum_seconds": 12.3247157
+      },
+      {
+        "pair": 4,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 11.5115428,
+        "q25_seconds": 11.427765050000001,
+        "q75_seconds": 12.0897868,
+        "minimum_seconds": 11.3439873,
+        "maximum_seconds": 12.6680308
+      },
+      {
+        "pair": 5,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 3.9888077,
+        "q25_seconds": 3.9507068,
+        "q75_seconds": 4.33194225,
+        "minimum_seconds": 3.9126059,
+        "maximum_seconds": 4.6750768
+      },
+      {
+        "pair": 5,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 4.259699,
+        "q25_seconds": 4.166468,
+        "q75_seconds": 4.38653905,
+        "minimum_seconds": 4.073237,
+        "maximum_seconds": 4.5133791
+      },
+      {
+        "pair": 5,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 4.3724367,
+        "q25_seconds": 4.33383695,
+        "q75_seconds": 4.729426,
+        "minimum_seconds": 4.2952372,
+        "maximum_seconds": 5.0864153
+      },
+      {
+        "pair": 6,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 2.8959025,
+        "q25_seconds": 2.89491665,
+        "q75_seconds": 2.90187495,
+        "minimum_seconds": 2.8939308,
+        "maximum_seconds": 2.9078474
+      },
+      {
+        "pair": 6,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 12.0138276,
+        "q25_seconds": 11.85690455,
+        "q75_seconds": 12.31693765,
+        "minimum_seconds": 11.6999815,
+        "maximum_seconds": 12.6200477
+      },
+      {
+        "pair": 6,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 12.334896,
+        "q25_seconds": 12.164542749999999,
+        "q75_seconds": 12.4707433,
+        "minimum_seconds": 11.9941895,
+        "maximum_seconds": 12.6065906
+      },
+      {
+        "pair": 7,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 7.6652668,
+        "q25_seconds": 7.650162,
+        "q75_seconds": 8.0331173,
+        "minimum_seconds": 7.6350572,
+        "maximum_seconds": 8.4009678
+      },
+      {
+        "pair": 7,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 8.2147408,
+        "q25_seconds": 8.0599501,
+        "q75_seconds": 8.25509395,
+        "minimum_seconds": 7.9051594,
+        "maximum_seconds": 8.2954471
+      },
+      {
+        "pair": 7,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 8.3780627,
+        "q25_seconds": 8.2916281,
+        "q75_seconds": 8.4869109,
+        "minimum_seconds": 8.2051935,
+        "maximum_seconds": 8.5957591
+      },
+      {
+        "pair": 8,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 6.8225457,
+        "q25_seconds": 6.81768425,
+        "q75_seconds": 6.9085301,
+        "minimum_seconds": 6.8128228,
+        "maximum_seconds": 6.9945145
+      },
+      {
+        "pair": 8,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 7.1641329,
+        "q25_seconds": 7.12389395,
+        "q75_seconds": 7.17719655,
+        "minimum_seconds": 7.083655,
+        "maximum_seconds": 7.1902602
+      },
+      {
+        "pair": 8,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 7.4304006,
+        "q25_seconds": 7.304881,
+        "q75_seconds": 7.5295296,
+        "minimum_seconds": 7.1793614,
+        "maximum_seconds": 7.6286586
+      },
+      {
+        "pair": 9,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 1.5263664,
+        "q25_seconds": 1.508371,
+        "q75_seconds": 1.533915,
+        "minimum_seconds": 1.4903756,
+        "maximum_seconds": 1.5414636
+      },
+      {
+        "pair": 9,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 3.0915921,
+        "q25_seconds": 3.07284325,
+        "q75_seconds": 3.0934616000000004,
+        "minimum_seconds": 3.0540944,
+        "maximum_seconds": 3.0953311
+      },
+      {
+        "pair": 9,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 3.1213279,
+        "q25_seconds": 3.09848665,
+        "q75_seconds": 3.1446502499999998,
+        "minimum_seconds": 3.0756454,
+        "maximum_seconds": 3.1679726
+      },
+      {
+        "pair": 10,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 1.4088598,
+        "q25_seconds": 1.4000095,
+        "q75_seconds": 1.5586254,
+        "minimum_seconds": 1.3911592,
+        "maximum_seconds": 1.708391
+      },
+      {
+        "pair": 10,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 1.6180981,
+        "q25_seconds": 1.59768785,
+        "q75_seconds": 1.65725145,
+        "minimum_seconds": 1.5772776,
+        "maximum_seconds": 1.6964048
+      },
+      {
+        "pair": 10,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 1.7645929,
+        "q25_seconds": 1.6720201000000001,
+        "q75_seconds": 1.8650235,
+        "minimum_seconds": 1.5794473,
+        "maximum_seconds": 1.9654541
+      },
+      {
+        "pair": 11,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 2.2740654,
+        "q25_seconds": 2.25422005,
+        "q75_seconds": 2.29363895,
+        "minimum_seconds": 2.2343747,
+        "maximum_seconds": 2.3132125
+      },
+      {
+        "pair": 11,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 4.9761342,
+        "q25_seconds": 4.97131375,
+        "q75_seconds": 4.9884086,
+        "minimum_seconds": 4.9664933,
+        "maximum_seconds": 5.000683
+      },
+      {
+        "pair": 11,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 5.04624,
+        "q25_seconds": 5.0333758,
+        "q75_seconds": 5.0783707499999995,
+        "minimum_seconds": 5.0205116,
+        "maximum_seconds": 5.1105015
+      },
+      {
+        "pair": 12,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 4.6597333,
+        "q25_seconds": 4.617687800000001,
+        "q75_seconds": 4.6711355999999995,
+        "minimum_seconds": 4.5756423,
+        "maximum_seconds": 4.6825379
+      },
+      {
+        "pair": 12,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 18.9386978,
+        "q25_seconds": 18.89047055,
+        "q75_seconds": 18.95378225,
+        "minimum_seconds": 18.8422433,
+        "maximum_seconds": 18.9688667
+      },
+      {
+        "pair": 12,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 18.8511897,
+        "q25_seconds": 18.7782387,
+        "q75_seconds": 19.022211,
+        "minimum_seconds": 18.7052877,
+        "maximum_seconds": 19.1932323
+      },
+      {
+        "pair": 13,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 0.0954957,
+        "q25_seconds": 0.09327740000000001,
+        "q75_seconds": 0.09687405,
+        "minimum_seconds": 0.0910591,
+        "maximum_seconds": 0.0982524
+      },
+      {
+        "pair": 13,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 0.0920625,
+        "q25_seconds": 0.09099305,
+        "q75_seconds": 0.09251110000000001,
+        "minimum_seconds": 0.0899236,
+        "maximum_seconds": 0.0929597
+      },
+      {
+        "pair": 13,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 0.193171,
+        "q25_seconds": 0.1931114,
+        "q75_seconds": 0.19865125,
+        "minimum_seconds": 0.1930518,
+        "maximum_seconds": 0.2041315
+      },
+      {
+        "pair": 14,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 4.2451621,
+        "q25_seconds": 4.2449347,
+        "q75_seconds": 4.2524914,
+        "minimum_seconds": 4.2447073,
+        "maximum_seconds": 4.2598207
+      },
+      {
+        "pair": 14,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 14.2083417,
+        "q25_seconds": 14.18209495,
+        "q75_seconds": 14.2280538,
+        "minimum_seconds": 14.1558482,
+        "maximum_seconds": 14.2477659
+      },
+      {
+        "pair": 14,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 14.4096332,
+        "q25_seconds": 14.37193635,
+        "q75_seconds": 14.4446111,
+        "minimum_seconds": 14.3342395,
+        "maximum_seconds": 14.479589
+      },
+      {
+        "pair": 15,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 7.5139172,
+        "q25_seconds": 7.4906774,
+        "q75_seconds": 7.5320239,
+        "minimum_seconds": 7.4674376,
+        "maximum_seconds": 7.5501306
+      },
+      {
+        "pair": 15,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 17.0056347,
+        "q25_seconds": 16.958070550000002,
+        "q75_seconds": 17.05596285,
+        "minimum_seconds": 16.9105064,
+        "maximum_seconds": 17.106291
+      },
+      {
+        "pair": 15,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 17.0460441,
+        "q25_seconds": 16.99178355,
+        "q75_seconds": 17.0882826,
+        "minimum_seconds": 16.937523,
+        "maximum_seconds": 17.1305211
+      },
+      {
+        "pair": 16,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 4.488993,
+        "q25_seconds": 4.48600565,
+        "q75_seconds": 4.49953625,
+        "minimum_seconds": 4.4830183,
+        "maximum_seconds": 4.5100795
+      },
+      {
+        "pair": 16,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 11.0764625,
+        "q25_seconds": 11.00721115,
+        "q75_seconds": 11.162130399999999,
+        "minimum_seconds": 10.9379598,
+        "maximum_seconds": 11.2477983
+      },
+      {
+        "pair": 16,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 11.1057301,
+        "q25_seconds": 11.07480355,
+        "q75_seconds": 11.1130212,
+        "minimum_seconds": 11.043877,
+        "maximum_seconds": 11.1203123
+      },
+      {
+        "pair": 17,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 3.1091194,
+        "q25_seconds": 3.1013601,
+        "q75_seconds": 3.1271199000000003,
+        "minimum_seconds": 3.0936008,
+        "maximum_seconds": 3.1451204
+      },
+      {
+        "pair": 17,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 14.2950826,
+        "q25_seconds": 14.2690873,
+        "q75_seconds": 14.31680315,
+        "minimum_seconds": 14.243092,
+        "maximum_seconds": 14.3385237
+      },
+      {
+        "pair": 17,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 14.3740488,
+        "q25_seconds": 14.3709734,
+        "q75_seconds": 14.50509495,
+        "minimum_seconds": 14.367898,
+        "maximum_seconds": 14.6361411
+      },
+      {
+        "pair": 18,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 1.7062384,
+        "q25_seconds": 1.7050713,
+        "q75_seconds": 1.7217850000000001,
+        "minimum_seconds": 1.7039042,
+        "maximum_seconds": 1.7373316
+      },
+      {
+        "pair": 18,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 1.9152871,
+        "q25_seconds": 1.9097257,
+        "q75_seconds": 1.9331523499999999,
+        "minimum_seconds": 1.9041643,
+        "maximum_seconds": 1.9510176
+      },
+      {
+        "pair": 18,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 1.988596,
+        "q25_seconds": 1.96285375,
+        "q75_seconds": 1.99170595,
+        "minimum_seconds": 1.9371115,
+        "maximum_seconds": 1.9948159
+      },
+      {
+        "pair": 19,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 2.0336658,
+        "q25_seconds": 2.02832265,
+        "q75_seconds": 2.05590885,
+        "minimum_seconds": 2.0229795,
+        "maximum_seconds": 2.0781519
+      },
+      {
+        "pair": 19,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 4.6158534,
+        "q25_seconds": 4.6119977,
+        "q75_seconds": 4.6351739,
+        "minimum_seconds": 4.608142,
+        "maximum_seconds": 4.6544944
+      },
+      {
+        "pair": 19,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 4.6919205,
+        "q25_seconds": 4.68946125,
+        "q75_seconds": 4.6931154500000005,
+        "minimum_seconds": 4.687002,
+        "maximum_seconds": 4.6943104
+      },
+      {
+        "pair": 20,
+        "method": "lpam",
+        "repeats": 3,
+        "median_seconds": 1.9815723,
+        "q25_seconds": 1.9671303500000001,
+        "q75_seconds": 1.9978684000000002,
+        "minimum_seconds": 1.9526884,
+        "maximum_seconds": 2.0141645
+      },
+      {
+        "pair": 20,
+        "method": "seam_only",
+        "repeats": 3,
+        "median_seconds": 6.3426979,
+        "q25_seconds": 6.33180635,
+        "q75_seconds": 6.4395785,
+        "minimum_seconds": 6.3209148,
+        "maximum_seconds": 6.5364591
+      },
+      {
+        "pair": 20,
+        "method": "visibility",
+        "repeats": 3,
+        "median_seconds": 6.4881061,
+        "q25_seconds": 6.4634222,
+        "q75_seconds": 6.48919055,
+        "minimum_seconds": 6.4387383,
+        "maximum_seconds": 6.490275
+      }
+    ]
+  },
+  "public_entry_smoke": {
+    "status": "completed",
+    "method": "visibility",
+    "metrics": [
+      0.052197612869285606,
+      29.802812147638846,
+      0.8054654784962622,
+      0.10409377886506327
+    ],
+    "seconds": {
+      "input_io": 0.0123198,
+      "registration": 2.227997,
+      "initial_seam": 1.9973182,
+      "correction": 17.3308996,
+      "final_evaluation": 0.2087374,
+      "output_image_io": 0.2760562
+    }
+  },
+  "raw_validation_sha256": "ee22021c1bdaa0433d6587b2e49bfc5b67a08f009eb626ab239f37e227291451",
+  "raw_timing_sha256": "0b0de276b2483a103aa13c9c06772e8f5bba3f81d2c949412219affbf107421f",
+  "verification_pairs": [
+    {
+      "dataset": "development",
+      "id": 1,
+      "source": "1",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0880128061764531,
+            27.82775786359746,
+            0.7433348134173817,
+            0.11527573881564827
+          ],
+          "max_metric_error": 8.881784197001252e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08899591151338739,
+            28.27823540595928,
+            0.7581730013389041,
+            0.11822606480732921
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.08899591151338739,
+            28.27823540595928,
+            0.7581730013389041,
+            0.11822606480732921
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08826652142493294,
+            28.257108417304647,
+            0.7681898486911808,
+            0.11022907163197482
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 2,
+      "source": "2",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.064247539688212,
+            32.33227945159689,
+            0.8241351008581257,
+            0.03904583364244316
+          ],
+          "max_metric_error": 1.1102230246251565e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.06090757424183863,
+            32.62847403652995,
+            0.837878250319478,
+            0.036238850223217746
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0606259353176226,
+            32.69660704391729,
+            0.8299148348613001,
+            0.03641334681513099
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.06090757424183863,
+            32.62847403652995,
+            0.837878250319478,
+            0.036238850223217746
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.061662743505719514,
+            32.56242053370418,
+            0.8282258203683213,
+            0.03612494203901158
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.061662743505719514,
+            32.56242053370418,
+            0.8282258203683213,
+            0.03612494203901158
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 3,
+      "source": "3",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.10692502136579389,
+            24.561849677979062,
+            0.7153628477709523,
+            0.1194921118387652
+          ],
+          "max_metric_error": 2.220446049250313e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.10456251884082882,
+            24.862731591027494,
+            0.7325467036294072,
+            0.10330519105219252
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 4,
+      "source": "4",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.061560955123943925,
+            28.286637480800785,
+            0.730188772765755,
+            0.14960715462401347
+          ],
+          "max_metric_error": 1.1102230246251565e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.057564481511216826,
+            28.852787935674087,
+            0.759951827293873,
+            0.13163832754649427
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.059552527343350314,
+            28.62592367320521,
+            0.7483370284560512,
+            0.1424497231149962
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.057564481511216826,
+            28.852787935674087,
+            0.759951827293873,
+            0.13163832754649427
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.05918773309073007,
+            28.64181781515184,
+            0.7457844417688049,
+            0.1435638217592136
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.057869115412785534,
+            28.83651613253916,
+            0.7578389038183366,
+            0.1321441028602194
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 5,
+      "source": "5",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 6.661338147750939e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.0709907557318536,
+            29.10079400452622,
+            0.7515459159701428,
+            0.04443088509265988
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 6,
+      "source": "6",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.12551888020835028,
+            21.221265301299017,
+            0.604995840309564,
+            0.21090052093253342
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.10513141917686933,
+            23.116879055808877,
+            0.6762730878271817,
+            0.16370909337759448
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.11765209305525372,
+            22.10193161047178,
+            0.6477626690149252,
+            0.1800280428018263
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.10533975317210638,
+            23.052340821777825,
+            0.678484029664749,
+            0.1627029075145246
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 7,
+      "source": "7",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 1.1102230246251565e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1691165334178091,
+            19.161575825857167,
+            0.5444131263309021,
+            0.12413518046438864
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 8,
+      "source": "8",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.19010720336850162,
+            19.74280749445189,
+            0.4377731886156484,
+            0.24639943988917265
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.16693688295551257,
+            21.341311455211464,
+            0.46621430193632196,
+            0.16480215144719182
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 9,
+      "source": "9",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.03641184224905749,
+            34.57228801975043,
+            0.9260223740258382,
+            0.041613626044895165
+          ],
+          "max_metric_error": 1.3322676295501878e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.03929393436387472,
+            34.20228656189553,
+            0.922518560090806,
+            0.04120747019109848
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.03929393436387472,
+            34.20228656189553,
+            0.922518560090806,
+            0.04120747019109848
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.03595140382021319,
+            34.655344827939395,
+            0.9284051064468245,
+            0.03979496171273059
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 10,
+      "source": "10",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.14670010359715685,
+            23.04117042267081,
+            0.48414064573771354,
+            0.2400813928594722
+          ],
+          "max_metric_error": 1.6653345369377348e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1376142796837563,
+            24.399411557213732,
+            0.5531493829116872,
+            0.19769871162250058
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 11,
+      "source": "11",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.08626485854509831,
+            27.03314804818494,
+            0.7520385469255225,
+            0.21321679232186008
+          ],
+          "max_metric_error": 2.7755575615628914e-17,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08324455864655468,
+            27.310124941162098,
+            0.7649172079793088,
+            0.21245341670075923
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08341065152327996,
+            27.286641460536938,
+            0.7646331792056721,
+            0.20735951604138464
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08422613159142467,
+            27.242706670077414,
+            0.7635440832890705,
+            0.2150309689481638
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 12,
+      "source": "12",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.07712350906796021,
+            26.691232117233906,
+            0.8820276100989274,
+            0.055671221296922736
+          ],
+          "max_metric_error": 7.105427357601002e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.07704278977848898,
+            26.704862822353927,
+            0.8836308471628807,
+            0.055100987589289906
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.07704278977848898,
+            26.704862822353927,
+            0.8836308471628807,
+            0.055100987589289906
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.07710073421192196,
+            26.68564648841732,
+            0.8824303784048197,
+            0.05644735128636887
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 13,
+      "source": "13",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 7.771561172376096e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.18122036859396298,
+            15.85590914085653,
+            0.7238706104670722,
+            0.04858139223319036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 14,
+      "source": "14",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.052747071810951784,
+            29.729262252041586,
+            0.7597616028734488,
+            0.1381819552676012
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.050085177533779265,
+            29.956908555216568,
+            0.7754550397768384,
+            0.14401807811254774
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.0493759730326906,
+            29.978452303685753,
+            0.774080180049336,
+            0.1383887726167821
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04974653320427664,
+            29.910569228540158,
+            0.7765866981720536,
+            0.13771414991891057
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.0493759730326906,
+            29.978452303685753,
+            0.774080180049336,
+            0.1383887726167821
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04974653320427664,
+            29.910569228540158,
+            0.7765866981720536,
+            0.13771414991891057
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 15,
+      "source": "15",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.01423163224902077,
+            43.789594262324826,
+            0.969841182463663,
+            0.008145750868461917
+          ],
+          "max_metric_error": 1.887379141862766e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.013514535970383093,
+            44.018432826460234,
+            0.9719769705242244,
+            0.007696590411837771
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.01372733433220326,
+            43.82507345647002,
+            0.9705197076411519,
+            0.007915739903227479
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.01354848430743892,
+            44.02001617837547,
+            0.9719685969091644,
+            0.007623605827236391
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.01372733433220326,
+            43.82507345647002,
+            0.9705197076411519,
+            0.007915739903227479
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.013493197834340272,
+            43.929635822313045,
+            0.971109682844853,
+            0.0077677372799765465
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 16,
+      "source": "16",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.0874738389559377,
+            25.704522194453443,
+            0.8281988142305025,
+            0.1313436419968224
+          ],
+          "max_metric_error": 2.220446049250313e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08498525202917151,
+            26.108361480728913,
+            0.8377944296962926,
+            0.12995249484744753
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09107838333339678,
+            25.327496354466458,
+            0.8255210971309024,
+            0.13511795110877634
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08498162809009963,
+            26.110247031864844,
+            0.8377192572730399,
+            0.13002832492106006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 17,
+      "source": "17",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.09557661437703822,
+            23.53426950757956,
+            0.6605410899621742,
+            0.0910434965276069
+          ],
+          "max_metric_error": 2.220446049250313e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.08812659896777221,
+            24.229738611506818,
+            0.7066745991896761,
+            0.07552684162116145
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.09003579723184559,
+            24.105305439592403,
+            0.7047153401592158,
+            0.07623573805390288
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.08945639616419286,
+            24.136006725963693,
+            0.7062571199291127,
+            0.07518945278033533
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09545457687597755,
+            23.487739598404158,
+            0.6723935882628281,
+            0.09500829451389256
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.08945639616419286,
+            24.136006725963693,
+            0.7062571199291127,
+            0.07518945278033533
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 18,
+      "source": "18",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 2.220446049250313e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.09504481306263701,
+            26.539452688562022,
+            0.7074891890650106,
+            0.12571856925419228
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 19,
+      "source": "19",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.12557574896800716,
+            21.76307000448762,
+            0.5908498062502813,
+            0.15812879778874803
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.12381049417787919,
+            21.889304001187877,
+            0.5956604943837145,
+            0.14993939493601227
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.12381049417787919,
+            21.889304001187877,
+            0.5956604943837145,
+            0.14993939493601227
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.1253908127828368,
+            21.792754319699977,
+            0.5952676445272447,
+            0.16017766848609807
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "development",
+      "id": 20,
+      "source": "20",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.08212243143571811,
+            27.56271352492469,
+            0.7727118658707804,
+            0.19576774695844365
+          ],
+          "max_metric_error": 7.771561172376096e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.0757780299212961,
+            27.999497805410076,
+            0.80141575922185,
+            0.159110237967652
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.07924411618783399,
+            28.285474655630857,
+            0.7989618601503174,
+            0.14972101218743997
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 1,
+      "source": "015",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.05098967996272393,
+            38.50551237387497,
+            0.76004875125416,
+            0.20601711278339196
+          ],
+          "max_metric_error": 2.220446049250313e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.044512408173065156,
+            55.57337272893365,
+            0.7831110873697269,
+            0.17040658050905036
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.04566728474264326,
+            37.98775127479842,
+            0.777678122257935,
+            0.19925832345983346
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.047539598074842634,
+            37.11686388792569,
+            0.7723160940414916,
+            0.20055044666733773
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04522570491067019,
+            41.21718564288126,
+            0.7814203780221196,
+            0.1932721620326145
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 2,
+      "source": "017",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.03252314257104813,
+            38.849949460030324,
+            0.8917493357278923,
+            0.11515239259576177
+          ],
+          "max_metric_error": 5.88418203051333e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.02574526623252738,
+            40.116844595986194,
+            0.9095030045213189,
+            0.10516770623690937
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 3,
+      "source": "019",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.11134722578986932,
+            23.080463003336973,
+            0.5305217020160886,
+            0.32167461458757207
+          ],
+          "max_metric_error": 5.551115123125783e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.1114462350095778,
+            23.84906853721728,
+            0.5565495991678799,
+            0.29236426745545935
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.11303520380829714,
+            22.838319811822682,
+            0.5365792902113307,
+            0.3201052114659653
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.11268409919619632,
+            23.735743296231778,
+            0.5558491505358703,
+            0.2978422251573754
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 4,
+      "source": "021",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.06766589747251785,
+            30.852738846133988,
+            0.799056872515575,
+            0.08396085527196619
+          ],
+          "max_metric_error": 4.440892098500626e-16,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.04726089312767501,
+            32.0218609870548,
+            0.8363099876128145,
+            0.04526895431742192
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.06625314287715563,
+            30.94340416685254,
+            0.802113582821725,
+            0.07886899191201628
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.04453915731964649,
+            32.33489474674692,
+            0.8464018917799826,
+            0.037490192957581006
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    },
+    {
+      "dataset": "fresh",
+      "id": 5,
+      "source": "023",
+      "H_max_error": 0,
+      "methods": [
+        {
+          "method": "lpam",
+          "metrics": [
+            0.05248619591178608,
+            29.698630839749672,
+            0.7965492524707314,
+            0.11798394978677319
+          ],
+          "max_metric_error": 1.4432899320127035e-15,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "seam_only",
+          "metrics": [
+            0.051080145515572516,
+            29.917914506679686,
+            0.8125315857815048,
+            0.10364633037334485
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "legacy",
+          "metrics": [
+            0.052362944141319846,
+            29.720117594063748,
+            0.8027907361480393,
+            0.10784410214544086
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "visibility",
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "topology",
+          "metrics": [
+            0.05357445976638602,
+            29.510542303782387,
+            0.7944349067900056,
+            0.11843783450593169
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        },
+        {
+          "method": "combined",
+          "metrics": [
+            0.052197612869285606,
+            29.802812147638846,
+            0.8054654784962622,
+            0.10409377886506327
+          ],
+          "max_metric_error": 0,
+          "pixel_parity_passed": true,
+          "mask_parity_passed": true
+        }
+      ]
+    }
+  ],
+  "tested_core_sha256": {
+    "matlab/project_setup.m": "369bee1f3b5c60f704c0cdd89bcaf98055c7a4c0a61c55e56b5c3ed6e8fd76a1",
+    "matlab/prepare_project_pair.m": "8f5e99a0ba698b1849bfdbc6425735ad5d4a94d928c94e019c8dd4073c0ede56",
+    "matlab/apply_project_method.m": "f1092ef91f079040464a745237af091233c57684c8ba5545fd17160eb6048316",
+    "matlab/run_project.m": "52beb1c4ffd758c3046277288ea4386c15363c410cfe65ad904878fcb06022c2",
+    "matlab/pixel_sha256.m": "68cea4ecce99682589cfbfb3fc7e75d25959035c1a0811bdd0b38b5304458d2e",
+    "matlab/run_release_validation.m": "5473a47e52d69e5d70f02f2e5e4d4107bef6cd7ad26399cd20843cca3f61d52d",
+    "matlab/benchmark_release.m": "b1ef30b8b9c0779e6df07d533ed19f39f90c9358196cd58184a55429f1c45b39",
+    "matlab/geometry_visibility_lpam.m": "118148be3d36a0b86ae15ca1c1168cbff47c4663bb3f8f213bf9c08e4e63329c",
+    "matlab/geometry_map_diagnostics.m": "da352b546e3c1aae7acd1bb8bf1891fda93080ba712386f3d9c5fb5f9ee50e78",
+    "matlab/aggressive_expansion_lpam.m": "063a2efe65081055439a0b067dca3ac9c26409d322c53da4cbe8402a4de3721e",
+    "matlab/realign_context_boundary.m": "37b99072289d127cf068495f866960f4b7e181c25b2b58d298b07c82497c1398",
+    "matlab/panorama_seam_ssim_fast.m": "4b00a47846afe8958de05e95f79a10955b62057e7f819ce792eb670fe7b9e80e",
+    "matlab/register_texture_vlfeat.m": "5fe485f01d218c3ad52cce80de2ca91ec0ebe3c18a35db1eb20abff7ace7b2d1",
+    "configs/main_method_v1.json": "1aaf27e2de704042e4fb88e03ba134f567b00af4d5a8a220540ed2eeb021f9ec",
+    "configs/release_reference_v1.json": "7b66989cd671f92e6ff53aed61c94f85472ed167839769df95d85ba1af4091fb",
+    "configs/geometry_selection_v1.json": "b7ffefc254192556d3abb48443fb0316a9f51ac84137ce8a26d7271053523592",
+    "configs/geometry_visibility_v2.json": "4719dafc418c2d0ff593d57d6bacf665046cde944839a73415516e405c7197aa",
+    "configs/aggressive_expansion_v1.json": "76084d1ae869fd02c7d0f42e65cf79732aba3f0b60e58fb15f74467f856717ac"
+  }
+}
